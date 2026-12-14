@@ -1,50 +1,99 @@
 ---
-title: "Juan Hernández Guizar"
-image: "images/Professional Picture Option 1.jpg"
-about:
-  template: trestles
-  links:
-    - icon: envelope
-      href: mailto:jhernandezguizar@ucsd.edu
-    - icon: linkedin
-      href: https://www.linkedin.com/in/juancarloshernandez8b7/
+pagetitle: "Juan Hernández Guizar"
+description: "Aerospace systems engineer and digital twin lead at Blue Origin. Explore projects in aerospace, technology education and artificial intelligence."
+page-layout: custom
+title-block-style: none
+navbar: false
+page-footer: false
+toc: false
+anchor-sections: false
+css: home.css
+resources:
+  - images/home/*
 ---
 
-**Juan Hernández Guizar** is an aerospace systems engineer at **[Blue Origin](https://www.blueorigin.com/)** leading digital twin and model-based systems engineering initiatives for advanced space programs. He combines systems modeling and digital transformation with a focus on technical excellence. Inclusive leadership and community-building are central to his approach.
-
-## Education
-
-**[UC San Diego](https://www.ucsd.edu/)** | San Diego, CA  
-[M.S. in Business Analytics](https://rady.ucsd.edu/programs/ms-business-analytics/) (Dec 2025)
-
-**[UC Merced](https://www.ucmerced.edu/)** | Merced, CA  
-B.S. in Mechanical Engineering (May 2018)
-
-## Experience
-
-::: {.home-experience-entry}
-
-**[Blue Origin](https://www.blueorigin.com/) | Digital Twin Lead, Advanced Systems**\
-El Segundo, CA | 2022 – Present
-
-Lead digital ecosystem initiatives and systems modeling for [Blue Origin's aerobrake](https://x.com/davill/status/1991294431446856116?t=mScDfhmBt8OWp4pM5gRJBA&s=19). Previously Aerospace Systems Engineer II and III.
-
-:::
-
-::: {.home-experience-entry}
-
-**[Mercury Systems](https://www.mrcy.com/) | Systems Engineering Manager**\
-Torrance, CA | 2021 – 2022
-
-Managed **10 engineers** across multiple aerospace programs. Previously Senior Systems Engineer.
-
-:::
-
-::: {.home-experience-entry}
-
-**[Rockwell Collins](https://www.rtx.com/collinsaerospace/) | Systems Engineer**\
-Cedar Rapids, IA | 2018 – 2021  
-
-Scrum Master and test lead for **[Embraer](https://www.embraer.com/)** and **[Airbus](https://www.airbus.com/en)** platforms.
-
-:::
+```{=html}
+<main class="j-site" id="quarto-document-content"><div id="home"></div>
+  <section class="j-hero level2" id="intro">
+    <img src="images/home/orbital-sunrise.jpg" alt="" class="j-horizon">
+    <div class="j-mist"></div>
+    <header>
+      <a href="#home" class="j-mark" aria-label="Home">JHG<span>.</span></a>
+      <button class="j-menu" aria-expanded="false" aria-controls="jhg-nav" aria-label="Menu" hidden><i class="bi bi-list" aria-hidden="true"></i></button>
+      <nav id="jhg-nav" aria-label="Main">
+        <a href="#home">Home</a><a href="#projects">Projects</a><a href="#about">About</a><a href="Resume.html">Résumé</a>
+        <a href="#contact" class="j-connect">Contact <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+      </nav>
+    </header>
+    <div class="j-intro">
+      <div class="j-eyebrow"><b></b>Aerospace systems engineer</div>
+      <h1>Juan <br>Hernández Guizar<span>.</span></h1>
+      <p>I lead digital twin initiatives at <strong><a href="https://www.blueorigin.com/">Blue Origin</a></strong>. I use systems models and data to help engineering teams make decisions.</p>
+      <div class="j-actions">
+        <a class="j-main" href="#projects">Explore my work <i class="bi bi-arrow-down" aria-hidden="true"></i></a>
+        <a class="j-res" href="Resume.html">View résumé <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+      </div>
+    </div>
+    <a class="j-source" href="https://images.nasa.gov/details/iss063e058598">Orbital sunrise &nbsp; / &nbsp; NASA · ISS063-E-058598</a>
+  </section>
+  <section class="j-work level2" id="projects">
+    <div class="j-bar"><h2>Selected work</h2><a href="portfolio.html">All projects <i class="bi bi-arrow-right" aria-hidden="true"></i></a></div>
+    <div class="j-grid">
+      <a class="j-tile" href="portfolio/uc-merced-projects/index.html#aiaa-design-build-fly-competition">
+        <span class="j-image j-plane"><img src="images/home/flight-test.jpg" alt="UC Merced's aircraft during a flight test"></span>
+        <small>Aerospace · UC Merced</small>
+        <span class="j-title">Design Build Fly <i class="bi bi-arrow-up-right" aria-hidden="true"></i></span>
+        <span class="j-desc">From CAD models to flight tests with our student team.</span>
+      </a>
+      <a class="j-tile" href="portfolio/crea-circuitos-youtube/index.html">
+        <span class="j-image j-lab"><img src="images/home/led-lab.jpg" alt="The Spanish-language LED lab on Crea Circuitos"></span>
+        <small>Education · Web development</small>
+        <span class="j-title">Crea Circuitos <i class="bi bi-arrow-up-right" aria-hidden="true"></i></span>
+        <span class="j-desc">A first electronics lesson in Spanish, right in the browser.</span>
+      </a>
+      <a class="j-tile" href="portfolio/dungeons-dragons-nlp/index.html">
+        <span class="j-image j-ai"><img src="images/home/dd-assistant.jpg" alt="Dragon and die emblem of the D&D team"></span>
+        <small>Artificial intelligence · RAG</small>
+        <span class="j-title">D&amp;D AI Assistant <i class="bi bi-arrow-up-right" aria-hidden="true"></i></span>
+        <span class="j-desc">How we tested an assistant for tricky questions about game rules.</span>
+      </a>
+    </div>
+  </section>
+  <section class="j-about level2" id="about">
+    <div id="education">
+      <img loading="lazy" class="j-photo" src="images/home/portrait.jpg" alt="Juan Hernández Guizar"><h2>About me</h2>
+      <p>I earned a B.S. in mechanical engineering at <a href="https://www.ucmerced.edu/">UC Merced</a> in 2018 and an <a href="https://rady.ucsd.edu/programs/ms-business-analytics/">M.S. in business analytics</a> at <a href="https://www.ucsd.edu/">UC San Diego</a> in 2025. I also build tools in Spanish to help people try electronics for the first time.</p>
+    </div>
+    <div class="j-path" id="experience">
+      <h2>Experience</h2>
+      <div><span class="dates">2022 — Present</span><b><a href="https://www.blueorigin.com/">Blue Origin</a></b><p>Digital Twin Lead, Advanced Systems · El Segundo, CA</p><p>Previously Aerospace Systems Engineer II and III.</p></div>
+      <div><span class="dates">2021 — 2022</span><b><a href="https://www.mrcy.com/">Mercury Systems</a></b><p>Systems Engineering Manager · Torrance, CA</p><p>Managed 10 engineers. Previously Senior Systems Engineer.</p></div>
+      <div><span class="dates">2018 — 2021</span><b><a href="https://www.rtx.com/collinsaerospace/">Rockwell Collins</a></b><p>Systems Engineer · Cedar Rapids, IA</p><p>Scrum Master and test lead for Embraer and Airbus platforms.</p></div>
+    </div>
+  </section>
+  <footer id="contact">
+    <h2>Let’s connect<span>.</span></h2>
+    <div class="j-actions">
+      <a href="mailto:jhernandezguizar@ucsd.edu">Email <i class="bi bi-envelope" aria-hidden="true"></i></a>
+      <a href="https://www.linkedin.com/in/juancarloshernandez8b7/">LinkedIn <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+    </div>
+  </footer>
+</main>
+<script>
+const menuButton = document.querySelector('.j-menu');
+const mainNav = document.getElementById('jhg-nav');
+function setMenuOpen(open) {
+  menuButton.setAttribute('aria-expanded', String(open));
+  mainNav.classList.toggle('j-open', open);
+}
+menuButton.addEventListener('click', () => setMenuOpen(!mainNav.classList.contains('j-open')));
+mainNav.addEventListener('click', () => setMenuOpen(false));
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && mainNav.classList.contains('j-open')) {
+    setMenuOpen(false);
+    menuButton.focus();
+  }
+});
+menuButton.hidden = false;
+</script>
+```
