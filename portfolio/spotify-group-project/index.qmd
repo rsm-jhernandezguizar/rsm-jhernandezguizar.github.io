@@ -12,12 +12,25 @@ Can audio features distinguish a charting song from a comparison track? Our team
 
 ## My contribution
 
-I wrote a Python script to collect data from Spotify’s API and automated daily CSV exports with GitHub Actions. We also used historical data from Kaggle. The daily collection has since stopped.
+I wrote a Python script to collect data from Spotify’s API and used GitHub Actions to save daily snapshots as CSV files. The daily collection has since stopped.
 
-I trained a logistic regression model using seven audio features, including tempo, energy and danceability. Since the chart data contained only Top 50 tracks, I generated simulated examples for the comparison group.
+## Where the data came from
+
+The team gathered ten years of monthly Top 50 audio features from Kaggle and economic indicators such as unemployment and inflation from FRED. For the classifier, I used U.S. chart data from October 29 to November 26, 2024.
+
+I trained a logistic regression model using seven audio features, including tempo, energy and danceability. The chart observations were real. Because the dataset included only charting tracks, I simulated the comparison group.
 
 ## What the test showed
 
-The model correctly classified 361 of 363 Top 50 observations and 350 of 363 simulated examples in the validation set. The simulation limits what we can conclude. To test whether the model could identify future hits, I would need real songs from outside the chart and a later period reserved for testing.
+The classifier correctly identified 361 of 363 real Top 50 observations. It also labeled 13 simulated examples as Top 50 tracks.
+
+| Data source | Predicted Top 50 | Predicted outside Top 50 |
+|:-------------------|---------------:|----------------------:|
+| Real Top 50 | 361 | 2 |
+| Simulated | 13 | 350 |
+
+: Classification results for 726 validation examples
+
+This test measures how well the model separated chart observations from the simulated group. To test whether it could identify future hits, I would need real songs from outside the chart and a later period reserved for testing.
 
 [Read about the data sources](https://rsm-aburda.github.io/MGTA-452-Final-Project/project-data.html) · [Explore the team’s findings](https://rsm-aburda.github.io/MGTA-452-Final-Project/findings.html)

@@ -315,27 +315,6 @@
     "text": "What comes next\nI outlined improvements to retrieval and response time in the project roadmap. Caching frequent answers was one proposal for future work."
   },
   {
-    "objectID": "portfolio/spotify-group-project/index.html",
-    "href": "portfolio/spotify-group-project/index.html",
-    "title": "Spotify Music Trends & Predictive Analytics",
-    "section": "",
-    "text": "Can audio features distinguish a charting song from a comparison track? Our team explored Spotify’s Top 50 in the United States and Mexico. I developed the predictive analysis for the U.S. data and presented my models to the team and the class.\nExplore Spotify Predictive Analytics · View the notebook directly"
-  },
-  {
-    "objectID": "portfolio/spotify-group-project/index.html#my-contribution",
-    "href": "portfolio/spotify-group-project/index.html#my-contribution",
-    "title": "Spotify Music Trends & Predictive Analytics",
-    "section": "My contribution",
-    "text": "My contribution\nI wrote a Python script to collect data from Spotify’s API and automated daily CSV exports with GitHub Actions. We also used historical data from Kaggle. The daily collection has since stopped.\nI trained a logistic regression model using seven audio features, including tempo, energy and danceability. Since the chart data contained only Top 50 tracks, I generated simulated examples for the comparison group."
-  },
-  {
-    "objectID": "portfolio/spotify-group-project/index.html#what-the-test-showed",
-    "href": "portfolio/spotify-group-project/index.html#what-the-test-showed",
-    "title": "Spotify Music Trends & Predictive Analytics",
-    "section": "What the test showed",
-    "text": "What the test showed\nThe model correctly classified 361 of 363 Top 50 observations and 350 of 363 simulated examples in the validation set. The simulation limits what we can conclude. To test whether the model could identify future hits, I would need real songs from outside the chart and a later period reserved for testing.\nRead about the data sources · Explore the team’s findings"
-  },
-  {
     "objectID": "portfolio/business-analytics-studies/index.html",
     "href": "portfolio/business-analytics-studies/index.html",
     "title": "Business Analytics Case Studies",
@@ -362,6 +341,34 @@
     "title": "Business Analytics Case Studies",
     "section": "Key Skills Demonstrated",
     "text": "Key Skills Demonstrated\n\nStatistical Modeling: Regression analysis, generalized linear models, Bayesian methods\nExperimental Design: A/B testing, causal inference, randomized controlled trials\nMachine Learning: Clustering, classification, model selection and validation\nProgramming: Python (pandas, scikit-learn, statsmodels, matplotlib)\nBusiness Application: Translating analytical findings into actionable insights\n\n\nThese case studies represent comprehensive analytical work completed as part of graduate-level business analytics training, demonstrating both technical depth and practical business acumen."
+  },
+  {
+    "objectID": "portfolio/spotify-group-project/index.html",
+    "href": "portfolio/spotify-group-project/index.html",
+    "title": "Spotify Music Trends & Predictive Analytics",
+    "section": "",
+    "text": "Can audio features distinguish a charting song from a comparison track? Our team explored Spotify’s Top 50 in the United States and Mexico. I developed the predictive analysis for the U.S. data and presented my models to the team and the class.\nExplore Spotify Predictive Analytics · View the notebook directly"
+  },
+  {
+    "objectID": "portfolio/spotify-group-project/index.html#my-contribution",
+    "href": "portfolio/spotify-group-project/index.html#my-contribution",
+    "title": "Spotify Music Trends & Predictive Analytics",
+    "section": "My contribution",
+    "text": "My contribution\nI wrote a Python script to collect data from Spotify’s API and used GitHub Actions to save daily snapshots as CSV files. The daily collection has since stopped."
+  },
+  {
+    "objectID": "portfolio/spotify-group-project/index.html#where-the-data-came-from",
+    "href": "portfolio/spotify-group-project/index.html#where-the-data-came-from",
+    "title": "Spotify Music Trends & Predictive Analytics",
+    "section": "Where the data came from",
+    "text": "Where the data came from\nThe team gathered ten years of monthly Top 50 audio features from Kaggle and economic indicators such as unemployment and inflation from FRED. For the classifier, I used U.S. chart data from October 29 to November 26, 2024.\nI trained a logistic regression model using seven audio features, including tempo, energy and danceability. The chart observations were real. Because the dataset included only charting tracks, I simulated the comparison group."
+  },
+  {
+    "objectID": "portfolio/spotify-group-project/index.html#what-the-test-showed",
+    "href": "portfolio/spotify-group-project/index.html#what-the-test-showed",
+    "title": "Spotify Music Trends & Predictive Analytics",
+    "section": "What the test showed",
+    "text": "What the test showed\nThe classifier correctly identified 361 of 363 real Top 50 observations. It also labeled 13 simulated examples as Top 50 tracks.\n\nClassification results for 726 validation examples\n\n\nData source\nPredicted Top 50\nPredicted outside Top 50\n\n\n\n\nReal Top 50\n361\n2\n\n\nSimulated\n13\n350\n\n\n\nThis test measures how well the model separated chart observations from the simulated group. To test whether it could identify future hits, I would need real songs from outside the chart and a later period reserved for testing.\nRead about the data sources · Explore the team’s findings"
   },
   {
     "objectID": "portfolio.html",

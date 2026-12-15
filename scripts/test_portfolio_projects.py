@@ -58,7 +58,10 @@ class PortfolioProjectsTest(unittest.TestCase):
         for route in ("index.html", "Resume.html"):
             page = (DOCS / route).read_text(encoding="utf-8")
             self.assertIn(f'mailto:{data["email"]}', page)
-            self.assertNotIn("dash.blinq.me", page)
+            self.assertNotIn("blinq.me", page)
+            self.assertIn(f'href="{data["linkedin"]}"', page)
+        self.assertEqual(data["linkedin_label"], "LinkedIn")
+        self.assertFalse((source / "juan_hernandez_resume.pdf").exists())
         pdf = "Juan_Hernandez_Guizar_Resume.pdf"
         self.assertEqual((source / pdf).read_bytes(), (DOCS / "resume_files" / pdf).read_bytes())
 

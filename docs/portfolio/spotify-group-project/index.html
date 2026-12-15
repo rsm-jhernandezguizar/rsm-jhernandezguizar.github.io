@@ -121,6 +121,7 @@ ul.task-list li input[type="checkbox"] {
    
   <ul>
   <li><a href="#my-contribution" id="toc-my-contribution" class="nav-link active" data-scroll-target="#my-contribution">My contribution</a></li>
+  <li><a href="#where-the-data-came-from" id="toc-where-the-data-came-from" class="nav-link" data-scroll-target="#where-the-data-came-from">Where the data came from</a></li>
   <li><a href="#what-the-test-showed" id="toc-what-the-test-showed" class="nav-link" data-scroll-target="#what-the-test-showed">What the test showed</a></li>
   </ul>
 </nav>
@@ -168,12 +169,39 @@ ul.task-list li input[type="checkbox"] {
 <p><a href="https://rsm-aburda.github.io/MGTA-452-Final-Project/spotify-top-50.html">Explore Spotify Predictive Analytics</a> · <a href="https://rsm-aburda.github.io/MGTA-452-Final-Project/Predictive_Model%20(1).html">View the notebook directly</a></p>
 <section id="my-contribution" class="level2">
 <h2 class="anchored" data-anchor-id="my-contribution">My contribution</h2>
-<p>I wrote a Python script to collect data from Spotify’s API and automated daily CSV exports with GitHub Actions. We also used historical data from Kaggle. The daily collection has since stopped.</p>
-<p>I trained a logistic regression model using seven audio features, including tempo, energy and danceability. Since the chart data contained only Top 50 tracks, I generated simulated examples for the comparison group.</p>
+<p>I wrote a Python script to collect data from Spotify’s API and used GitHub Actions to save daily snapshots as CSV files. The daily collection has since stopped.</p>
+</section>
+<section id="where-the-data-came-from" class="level2">
+<h2 class="anchored" data-anchor-id="where-the-data-came-from">Where the data came from</h2>
+<p>The team gathered ten years of monthly Top 50 audio features from Kaggle and economic indicators such as unemployment and inflation from FRED. For the classifier, I used U.S. chart data from October 29 to November 26, 2024.</p>
+<p>I trained a logistic regression model using seven audio features, including tempo, energy and danceability. The chart observations were real. Because the dataset included only charting tracks, I simulated the comparison group.</p>
 </section>
 <section id="what-the-test-showed" class="level2">
 <h2 class="anchored" data-anchor-id="what-the-test-showed">What the test showed</h2>
-<p>The model correctly classified 361 of 363 Top 50 observations and 350 of 363 simulated examples in the validation set. The simulation limits what we can conclude. To test whether the model could identify future hits, I would need real songs from outside the chart and a later period reserved for testing.</p>
+<p>The classifier correctly identified 361 of 363 real Top 50 observations. It also labeled 13 simulated examples as Top 50 tracks.</p>
+<table class="caption-top table">
+<caption>Classification results for 726 validation examples</caption>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Data source</th>
+<th style="text-align: right;">Predicted Top 50</th>
+<th style="text-align: right;">Predicted outside Top 50</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Real Top 50</td>
+<td style="text-align: right;">361</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Simulated</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">350</td>
+</tr>
+</tbody>
+</table>
+<p>This test measures how well the model separated chart observations from the simulated group. To test whether it could identify future hits, I would need real songs from outside the chart and a later period reserved for testing.</p>
 <p><a href="https://rsm-aburda.github.io/MGTA-452-Final-Project/project-data.html">Read about the data sources</a> · <a href="https://rsm-aburda.github.io/MGTA-452-Final-Project/findings.html">Explore the team’s findings</a></p>
 
 

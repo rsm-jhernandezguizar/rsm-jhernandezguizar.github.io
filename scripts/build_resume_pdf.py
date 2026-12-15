@@ -93,7 +93,7 @@ def para(text, style=BODY):
 def row(left, right, *, right_width=97, left_style=BODY, right_url=None):
     right_text = escape(right)
     if right_url:
-        right_text = f'<link href="{escape(right_url, quote=True)}">{right_text}</link>'
+        right_text = f'<link href="{escape(right_url, quote=True)}" color="#155777"><u>{right_text}</u></link>'
     if left_style is BULLET:
         table = Table(
             [[para("\u2022"), para(left), para(right_text, RIGHT)]],
@@ -124,7 +124,7 @@ def make_story(data):
     story = [row(
         escape(data["name"]),
         data["linkedin_label"],
-        right_width=260,
+        right_width=100,
         left_style=TITLE,
         right_url=data["linkedin"],
     )]
@@ -197,6 +197,14 @@ def build(output, font_dir=None):
     if len(reader.pages) != 1:
         raise ValueError(f"Expected one page, generated {len(reader.pages)}; review layout.")
     text = reader.pages[0].extract_text()
+    links = {
+        ref.get_object().get("/A", {}).get("/URI")
+        for ref in reader.pages[0].get("/Annots", [])
+    }
+    if data["linkedin_label"] not in text or "linkedin.com/" in text.lower():
+        raise ValueError("Use a short, visible LinkedIn label in the header.")
+    if not {data["linkedin"], "mailto:" + data["email"]}.issubset(links):
+        raise ValueError("Check the résumé contact links.")
     company_dates = compact_dates(data["blue_origin"]["company_dates"])
     for expected in (data["blue_origin"]["role"], data["blue_origin"]["level"], company_dates):
         if expected not in text:
