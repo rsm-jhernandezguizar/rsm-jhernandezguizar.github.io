@@ -1,17 +1,19 @@
-# Editable PDF résumé
+# Résumé download and editable draft
 
 The current downloadable file is `Juan_Hernandez_Guizar_Resume.pdf`. The December 2025 download has been retired. Link to the current PDF wherever a résumé is needed.
 
-## Rebuild
+The current download is the original PDF supplied by the author. Preserve its bytes in both `resume_files/` and `docs/resume_files/`. The JSON and generator describe an alternative draft. Changes to that draft require separate approval before replacing the download.
+
+## Build a draft for review
 
 1. Edit `resume-content.json`; retain only author-confirmed facts and scope.
 2. Install `reportlab` and `pypdf` in a Python virtual environment. The generator embeds installed Times New Roman fonts on macOS/Windows or Liberation Serif on Linux; `--font-dir` selects a custom font directory. Do not commit proprietary font files.
 3. From the repository root, run `python scripts/build_resume_pdf.py`.
 4. Render and visually inspect the resulting one-page PDF before committing it.
 
-The generator creates `output/pdf/Juan_Hernandez_Guizar_Resume.pdf` and copies the candidate to the source and `docs/` download paths. Review it before publishing. The HTML résumé remains in `Resume.qmd`; keep its title and download link aligned when making changes. The public PDF adds internships and affiliations. The draft retains author-approved experience and program figures from the previous public résumé. Verify how savings were measured before release. Keep personal phone numbers and work email out of both versions.
+The generator only writes the draft to `output/pdf/Juan_Hernandez_Guizar_Resume.pdf` by default. The HTML résumé remains in `Resume.qmd`.
 
-## Revision evidence
+## Revision evidence for the editable draft
 
 - On 15 November 2026, the author confirmed the current function **Digital Twin Lead, Advanced Systems** and formal level **Aerospace Systems Engineer Sr (4)**.
 - At the author's request, display the current level as **Aerospace Systems Engineer IV (Senior)**, consistent with the earlier II and III levels.

@@ -1,9 +1,8 @@
-"""Rebuild the one-page PDF résumé from its editable, reviewed content."""
+"""Build a draft PDF for review without replacing the author-supplied download."""
 
 import argparse
 import json
 import re
-import shutil
 from html import escape
 from pathlib import Path
 
@@ -180,6 +179,9 @@ def make_story(data):
 
 
 def build(output, font_dir=None):
+    downloads = (ROOT / "resume_files" / NAME, ROOT / "docs/resume_files" / NAME)
+    if output.resolve() in {path.resolve() for path in downloads}:
+        raise ValueError("Choose a draft output path outside the approved résumé downloads.")
     register_fonts(font_dir)
     data = json.loads((ROOT / "resume_files/resume-content.json").read_text())
     output.parent.mkdir(parents=True, exist_ok=True)
@@ -228,11 +230,6 @@ def build(output, font_dir=None):
     )
     if text.count("\u2022") != expected_bullets:
         raise ValueError("Missing or malformed bullet points; review PDF text extraction.")
-    # Keep the source and the published download identical.
-    for target in (ROOT / "resume_files" / NAME, ROOT / "docs/resume_files" / NAME):
-        target.parent.mkdir(parents=True, exist_ok=True)
-        if target.resolve() != output.resolve():
-            shutil.copy2(output, target)
     print(f"Generated and checked: {output} (1 page)")
 
 

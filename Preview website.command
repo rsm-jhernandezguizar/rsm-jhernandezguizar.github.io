@@ -1,3 +1,3 @@
 #!/bin/zsh
 cd -- "$(dirname -- "$0")" || exit 1
-python3 scripts/preview.py
+python3 scripts/preview.py --skip-render --port 8769
