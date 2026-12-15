@@ -1,6 +1,6 @@
 # Editable PDF résumé
 
-The current downloadable file is `Juan_Hernandez_Guizar_Resume.pdf`. The dated 2025 PDF remains unchanged as an archive.
+The current downloadable file is `Juan_Hernandez_Guizar_Resume.pdf`. The December 2025 download has been retired. Link to the current PDF wherever a résumé is needed.
 
 ## Rebuild
 

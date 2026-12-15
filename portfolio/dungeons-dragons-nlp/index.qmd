@@ -1,12 +1,18 @@
 ---
 title: "D&D AI Assistant"
-description: "How we tested a rules assistant on 21 questions, from spell details to ambiguous situations at the table."
+description: "I designed the system architecture and set the team’s goals for a Dungeons & Dragons assistant."
 image: /images/dungeons-and-dragons.jpg
 date: 2025-10-15
 author: Juan Hernández Guizar
 ---
 
-A player casts *Silence*. How far does the spell reach, how long does it last, and what does the player need to cast it? Our team built an assistant to help Dungeons & Dragons players answer questions like these without interrupting the game.
+A player casts *Silence*. How far does the spell reach, and how long does it last? We built an assistant to help players find answers without stopping the game.
+
+## My contribution
+
+As the project architect, I set the team’s vision and goals and designed the system end to end. The [🏗️ Architecture Overview](https://rsm-jhernandezguizar.github.io/MGTA415_Unstructured_Fellowship/#architecture-overview) shows how a question moves through the system.
+
+[Explore the project website](https://rsm-jhernandezguizar.github.io/MGTA415_Unstructured_Fellowship/) · [View the system diagram](https://rsm-jhernandezguizar.github.io/MGTA415_Unstructured_Fellowship/images/250805_Architecture.png)
 
 ::: {.callout-note title="Watch the recorded demo"}
 We took the live chatbot offline to avoid ongoing hosting costs. [Watch the team’s demo on YouTube](https://www.youtube.com/watch?v=Sip9krNIcF4) or [read the project report](https://rsm-jhernandezguizar.github.io/MGTA415_Unstructured_Fellowship/Final.html).
@@ -20,6 +26,6 @@ Our [evaluation](https://rsm-jhernandezguizar.github.io/MGTA415_Unstructured_Fel
 
 [See the evaluation results](https://rsm-jhernandezguizar.github.io/MGTA415_Unstructured_Fellowship/Final.html#chatbot-evaluation-graph)
 
-## My contribution
+## What comes next
 
-I updated the system architecture diagram and the [project roadmap](https://rsm-jhernandezguizar.github.io/MGTA415_Unstructured_Fellowship/Roadmap.html). The roadmap proposes ways to improve retrieval and reduce response times, including caching. Those ideas remain future work.
+I outlined improvements to retrieval and response time in the [project roadmap](https://rsm-jhernandezguizar.github.io/MGTA415_Unstructured_Fellowship/Roadmap.html). Caching frequent answers was one proposal for future work.

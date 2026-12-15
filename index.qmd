@@ -55,7 +55,7 @@ resources:
         <span class="j-image j-ai"><img src="images/home/dd-assistant.jpg" alt="Dragon and die emblem of the D&D team"></span>
         <small>Artificial intelligence · RAG</small>
         <span class="j-title">D&amp;D AI Assistant <i class="bi bi-arrow-up-right" aria-hidden="true"></i></span>
-        <span class="j-desc">How we tested an assistant for tricky questions about game rules.</span>
+        <span class="j-desc">I designed the architecture for an assistant that answers rules questions.</span>
       </a>
     </div>
   </section>

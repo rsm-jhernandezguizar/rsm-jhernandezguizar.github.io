@@ -8,7 +8,7 @@
 
 <meta name="author" content="Juan Hernández Guizar">
 <meta name="dcterms.date" content="2025-10-15">
-<meta name="description" content="How we tested a rules assistant on 21 questions, from spell details to ambiguous situations at the table.">
+<meta name="description" content="I designed the system architecture and set the team’s goals for a Dungeons &amp; Dragons assistant.">
 
 <title>D&amp;D AI Assistant – Juan Hernández Guizar</title>
 <style>
@@ -120,8 +120,9 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#how-we-tested-it" id="toc-how-we-tested-it" class="nav-link active" data-scroll-target="#how-we-tested-it">How we tested it</a></li>
-  <li><a href="#my-contribution" id="toc-my-contribution" class="nav-link" data-scroll-target="#my-contribution">My contribution</a></li>
+  <li><a href="#my-contribution" id="toc-my-contribution" class="nav-link active" data-scroll-target="#my-contribution">My contribution</a></li>
+  <li><a href="#how-we-tested-it" id="toc-how-we-tested-it" class="nav-link" data-scroll-target="#how-we-tested-it">How we tested it</a></li>
+  <li><a href="#what-comes-next" id="toc-what-comes-next" class="nav-link" data-scroll-target="#what-comes-next">What comes next</a></li>
   </ul>
 </nav>
     </div>
@@ -135,7 +136,7 @@ ul.task-list li input[type="checkbox"] {
 
 <div>
   <div class="description">
-    How we tested a rules assistant on 21 questions, from spell details to ambiguous situations at the table.
+    I designed the system architecture and set the team’s goals for a Dungeons &amp; Dragons assistant.
   </div>
 </div>
 
@@ -164,7 +165,11 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>A player casts <em>Silence</em>. How far does the spell reach, how long does it last, and what does the player need to cast it? Our team built an assistant to help Dungeons &amp; Dragons players answer questions like these without interrupting the game.</p>
+<p>A player casts <em>Silence</em>. How far does the spell reach, and how long does it last? We built an assistant to help players find answers without stopping the game.</p>
+<section id="my-contribution" class="level2">
+<h2 class="anchored" data-anchor-id="my-contribution">My contribution</h2>
+<p>As the project architect, I set the team’s vision and goals and designed the system end to end. The <a href="https://rsm-jhernandezguizar.github.io/MGTA415_Unstructured_Fellowship/#architecture-overview">🏗️ Architecture Overview</a> shows how a question moves through the system.</p>
+<p><a href="https://rsm-jhernandezguizar.github.io/MGTA415_Unstructured_Fellowship/">Explore the project website</a> · <a href="https://rsm-jhernandezguizar.github.io/MGTA415_Unstructured_Fellowship/images/250805_Architecture.png">View the system diagram</a></p>
 <div class="callout callout-style-default callout-note callout-titled" title="Watch the recorded demo">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -178,15 +183,16 @@ Watch the recorded demo
 <p>We took the live chatbot offline to avoid ongoing hosting costs. <a href="https://www.youtube.com/watch?v=Sip9krNIcF4">Watch the team’s demo on YouTube</a> or <a href="https://rsm-jhernandezguizar.github.io/MGTA415_Unstructured_Fellowship/Final.html">read the project report</a>.</p>
 </div>
 </div>
+</section>
 <section id="how-we-tested-it" class="level2">
 <h2 class="anchored" data-anchor-id="how-we-tested-it">How we tested it</h2>
 <p>We used LangChain to retrieve relevant passages before generating a response, a technique known as retrieval-augmented generation (RAG). CrewAI coordinated specialized agents for tasks such as looking up rules and recalling lore.</p>
 <p>Our <a href="https://rsm-jhernandezguizar.github.io/MGTA415_Unstructured_Fellowship/Final.html#chatbot-evaluation-criteria">evaluation</a> covered seven categories with three prompts each. A spell lookup tests whether the assistant can find exact details. A question about a made-up creature tests whether the assistant challenges a false premise. We also tested questions that required combining several rules or interpreting an ambiguous request.</p>
 <p><a href="https://rsm-jhernandezguizar.github.io/MGTA415_Unstructured_Fellowship/Final.html#chatbot-evaluation-graph">See the evaluation results</a></p>
 </section>
-<section id="my-contribution" class="level2">
-<h2 class="anchored" data-anchor-id="my-contribution">My contribution</h2>
-<p>I updated the system architecture diagram and the <a href="https://rsm-jhernandezguizar.github.io/MGTA415_Unstructured_Fellowship/Roadmap.html">project roadmap</a>. The roadmap proposes ways to improve retrieval and reduce response times, including caching. Those ideas remain future work.</p>
+<section id="what-comes-next" class="level2">
+<h2 class="anchored" data-anchor-id="what-comes-next">What comes next</h2>
+<p>I outlined improvements to retrieval and response time in the <a href="https://rsm-jhernandezguizar.github.io/MGTA415_Unstructured_Fellowship/Roadmap.html">project roadmap</a>. Caching frequent answers was one proposal for future work.</p>
 
 
 </section>

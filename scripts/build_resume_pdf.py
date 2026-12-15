@@ -218,7 +218,7 @@ def build(output, font_dir=None):
     )
     if text.count("\u2022") != expected_bullets:
         raise ValueError("Missing or malformed bullet points; review PDF text extraction.")
-    # The dated PDFs remain unchanged archives. Only this stable URL is current.
+    # Keep the source and the published download identical.
     for target in (ROOT / "resume_files" / NAME, ROOT / "docs/resume_files" / NAME):
         target.parent.mkdir(parents=True, exist_ok=True)
         if target.resolve() != output.resolve():

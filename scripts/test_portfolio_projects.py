@@ -61,3 +61,13 @@ class PortfolioProjectsTest(unittest.TestCase):
             self.assertNotIn("dash.blinq.me", page)
         pdf = "Juan_Hernandez_Guizar_Resume.pdf"
         self.assertEqual((source / pdf).read_bytes(), (DOCS / "resume_files" / pdf).read_bytes())
+
+    def test_project_evidence_and_retired_resume(self):
+        for path, destination in (
+            ("portfolio/dungeons-dragons-nlp/index.html", "https://rsm-jhernandezguizar.github.io/MGTA415_Unstructured_Fellowship/#architecture-overview"),
+            ("portfolio/spotify-group-project/index.html", "https://rsm-aburda.github.io/MGTA-452-Final-Project/spotify-top-50.html"),
+        ):
+            with self.subTest(path=path):
+                self.assertIn(f'href="{destination}"', (DOCS / path).read_text(encoding="utf-8"))
+        for root in (ROOT, DOCS):
+            self.assertFalse((root / "resume_files/251229_JHG_Resume.pdf").exists())

@@ -1,21 +1,23 @@
 ---
 title: "Spotify Music Trends & Predictive Analytics"
-description: "What did our model miss when it predicted tempo and mood in Spotify’s Top 50?"
+description: "I built and presented a classifier that compared Spotify Top 50 tracks with simulated examples."
 image: /images/spotify-project.jpg
 date: 2025-12-10
 author: Juan Hernández Guizar
 ---
 
-Our team studied how the sound of Spotify’s Top 50 changed over time. We compared audio features across the United States and Mexico and checked how closely our model’s predictions tracked the observed values.
+Can audio features distinguish a charting song from a comparison track? Our team explored Spotify’s Top 50 in the United States and Mexico. I developed the predictive analysis for the U.S. data and presented my models to the team and the class.
 
-## What we found
-
-The model tracked danceability and energy closely. It tended to smooth out sudden swings in tempo and valence, a measure of how positive a track sounds. Looking at the peaks and dips revealed errors that were easy to miss when looking at the overall trend.
-
-[Compare predicted and observed values](https://rsm-aburda.github.io/MGTA-452-Final-Project/Predictive_Model%20(1).html) · [Explore the team’s findings](https://rsm-aburda.github.io/MGTA-452-Final-Project/findings.html)
+[Explore Spotify Predictive Analytics](https://rsm-aburda.github.io/MGTA-452-Final-Project/spotify-top-50.html) · [View the notebook directly](https://rsm-aburda.github.io/MGTA-452-Final-Project/Predictive_Model%20(1).html)
 
 ## My contribution
 
-For SpotifyTop50, I wrote a Python script to collect Top 50 data from Spotify’s API and set up a GitHub Actions workflow to save daily snapshots as CSV files. The project also used historical data from Kaggle. The scheduled collection has since been turned off.
+I wrote a Python script to collect data from Spotify’s API and automated daily CSV exports with GitHub Actions. We also used historical data from Kaggle. The daily collection has since stopped.
 
-[Read about the data sources](https://rsm-aburda.github.io/MGTA-452-Final-Project/project-data.html)
+I trained a logistic regression model using seven audio features, including tempo, energy and danceability. Since the chart data contained only Top 50 tracks, I generated simulated examples for the comparison group.
+
+## What the test showed
+
+The model correctly classified 361 of 363 Top 50 observations and 350 of 363 simulated examples in the validation set. The simulation limits what we can conclude. To test whether the model could identify future hits, I would need real songs from outside the chart and a later period reserved for testing.
+
+[Read about the data sources](https://rsm-aburda.github.io/MGTA-452-Final-Project/project-data.html) · [Explore the team’s findings](https://rsm-aburda.github.io/MGTA-452-Final-Project/findings.html)

@@ -175,34 +175,6 @@
     "text": "6. Discussion\nIf we consider these results as if they came from a real conjoint study (i.e. not knowing the “true” simulation values), we can interpret the parameter estimates in practical terms. We observe that \\(\\beta_{\\text{Netflix}}\\) (approximately 0.94) is larger than \\(\\beta_{\\text{Prime}}\\) (about 0.50). This indicates that, on average, consumers in the study derive more utility from the Netflix brand than from Amazon Prime, with Hulu as the baseline (zero effect). In other words, Netflix is the most preferred streaming brand among the three, and Amazon Prime is also preferred to Hulu but less so than Netflix. The negative \\(\\beta_{\\text{Ads}} \\approx -0.73\\) confirms that including advertisements substantially lowers consumer utility compared to an ad-free experience. Similarly, \\(\\beta_{\\text{Price}}\\) is about -0.10, meaning higher price has a negative effect on choice probability (which makes intuitive sense – consumers prefer cheaper options, all else equal).\n\nIt is important to note that \\(\\beta_{\\text{Price}}\\) being negative is not only sensible, but we can also quantify its meaning: a one-unit increase in utility is equivalent to about $10 in price (since \\(1/0.10 = 10\\)). Therefore, the brand coefficient for Netflix (0.94) can be interpreted as Netflix providing roughly $9–$10 worth of added value to consumers relative to Hulu, and Prime’s brand value is about $5 relative to Hulu. Likewise, having ads (\\(\\beta_{\\text{Ads}} \\approx -0.73\\)) imposes a disutility roughly equivalent to $7–$8 per month in price. These insights are very useful for business decisions – for instance, they indicate how much more a company could potentially charge for a Netflix-branded service (or how much discount would be required to compensate for including ads).\nFinally, how would we extend this to a multi-level (random-parameter) model? In a multi-level or hierarchical Bayesian conjoint model, we acknowledge that different consumers may have different preference parameters. Instead of one \\(\\beta\\) vector for the whole population, we assume each individual \\(i\\) has their own \\(\\beta_i\\), drawn from a population distribution (for example, \\(\\beta_i \\sim \\mathcal{N}(\\mu, \\Sigma)\\)). To simulate data from such a model, we would first draw each respondent’s true part-worths from a specified distribution (with some mean and variance to represent preference heterogeneity), and then use those individual-level \\(\\beta_i\\) to simulate each person’s choices. To estimate a hierarchical model, we would need to introduce additional layers in our estimation procedure – essentially estimating both the individual-level \\(\\beta_i\\) for each respondent and the hyperparameters (like the mean vector \\(\\mu\\) and covariance \\(\\Sigma\\) of the population distribution). This could be done via hierarchical Bayesian methods (where we would add Gibbs sampling or more complex MCMC steps to sample each \\(\\beta_i\\) and the hyperparameters) or via simulated maximum likelihood (also known as a mixed logit approach). In essence, the key change is moving from a fixed-effects MNL (one common \\(\\beta\\) for all) to a random-effects MNL where each consumer has their own \\(\\beta\\) drawn from a higher-level distribution. This addition would capture the real-world preference heterogeneity we expect in conjoint analysis, at the cost of a more complex simulation and estimation process.\nIn this blog, we successfully implemented and compared maximum likelihood and Bayesian estimation for a multinomial logit conjoint model. Both approaches recovered the true part-worth parameters closely, reinforcing our understanding of MNL. From a business perspective, the results highlight clear patterns: brand matters (Netflix holds a strong advantage over competitors), ads are detrimental to user utility, and price sensitivity is significant. These findings imply that a streaming service can command a premium for a stronger brand or no-ad experience, whereas introducing ads or raising prices must be balanced against the substantial utility loss. By quantifying these trade-offs, conjoint analysis provides valuable guidance for product design and pricing strategy in the streaming industry."
   },
   {
-    "objectID": "portfolio/business-analytics-studies/index.html",
-    "href": "portfolio/business-analytics-studies/index.html",
-    "title": "Business Analytics Case Studies",
-    "section": "",
-    "text": "A collection of case studies from advanced business analytics coursework, demonstrating proficiency in statistical modeling, experimental design, and quantitative analysis across diverse business contexts.\nThese projects showcase various analytical techniques applied to real-world business problems, from fundraising optimization to consumer preference modeling."
-  },
-  {
-    "objectID": "portfolio/business-analytics-studies/index.html#overview",
-    "href": "portfolio/business-analytics-studies/index.html#overview",
-    "title": "Business Analytics Case Studies",
-    "section": "",
-    "text": "A collection of case studies from advanced business analytics coursework, demonstrating proficiency in statistical modeling, experimental design, and quantitative analysis across diverse business contexts.\nThese projects showcase various analytical techniques applied to real-world business problems, from fundraising optimization to consumer preference modeling."
-  },
-  {
-    "objectID": "portfolio/business-analytics-studies/index.html#case-studies",
-    "href": "portfolio/business-analytics-studies/index.html#case-studies",
-    "title": "Business Analytics Case Studies",
-    "section": "Case Studies",
-    "text": "Case Studies\n\n📊 Fundraising Campaign Effectiveness\nReplication study of matching grant strategies (Karlan & List, 2007)\nAnalysis of a large-scale field experiment testing the effectiveness of different fundraising letter treatments. Explores how matching grants influence donor behavior and contribution amounts.\nTechniques: A/B testing, hypothesis testing, experimental design, causal inference\n\n\n\n📈 Patent Success & Airbnb Demand Analysis\nPoisson and negative binomial regression case studies\nTwo complementary studies: analyzing factors that influence patent applications and modeling Airbnb listing demand patterns using count data regression models.\nTechniques: Poisson regression, negative binomial regression, count data models, overdispersion analysis\n\n\n\n🎬 Streaming Service Consumer Preferences\nConjoint analysis and multinomial logit modeling\nInvestigation of consumer preferences for streaming service features (brand, pricing, ads) using conjoint analysis to understand utility functions and willingness to pay.\nTechniques: Conjoint analysis, multinomial logit (MNL) models, maximum likelihood estimation, Bayesian MCMC\n\n\n\n🔍 Clustering & Classification Methods\nK-means clustering and machine learning applications\nExploration of unsupervised and supervised learning techniques, including customer segmentation and predictive classification using various machine learning algorithms.\nTechniques: K-means clustering, classification algorithms, model evaluation, cross-validation"
-  },
-  {
-    "objectID": "portfolio/business-analytics-studies/index.html#key-skills-demonstrated",
-    "href": "portfolio/business-analytics-studies/index.html#key-skills-demonstrated",
-    "title": "Business Analytics Case Studies",
-    "section": "Key Skills Demonstrated",
-    "text": "Key Skills Demonstrated\n\nStatistical Modeling: Regression analysis, generalized linear models, Bayesian methods\nExperimental Design: A/B testing, causal inference, randomized controlled trials\nMachine Learning: Clustering, classification, model selection and validation\nProgramming: Python (pandas, scikit-learn, statsmodels, matplotlib)\nBusiness Application: Translating analytical findings into actionable insights\n\n\nThese case studies represent comprehensive analytical work completed as part of graduate-level business analytics training, demonstrating both technical depth and practical business acumen."
-  },
-  {
     "objectID": "portfolio/crea-circuitos-youtube/index.html",
     "href": "portfolio/crea-circuitos-youtube/index.html",
     "title": "Crea Circuitos",
@@ -243,27 +215,6 @@
     "title": "1% cada día",
     "section": "How I built it",
     "text": "How I built it\n\nWhy I built it this way\nI wanted to make it easier to keep an exercise routine on busy days. Starting with today’s session keeps the next step clear, and manual logging means a workout can count even when I didn’t follow the plan. The name reflects that intent: build consistency through small steps, not a promise of a measurable daily gain.\n\n\nImplementation and AI assistance\nI chose an installable web app so I could use it from my phone without distributing it through an app store.\n\nReact keeps the interface in step with changes: starting a timed session, logging an exercise, or editing the weekly plan updates what the user sees. Components let me reuse controls across those screens.\nTypeScript gives exercise definitions, workout records, and weekly plans explicit shapes. It catches mismatched fields during development, before a change reaches the app. It does not validate stored data by itself.\nVite and GitLab Pages separate the build from hosting. Vite supports local development and packages the browser assets; GitLab Pages serves the result without an application server for the interface.\n\nWithout a connected account, IndexedDB stores records in the browser. A service worker caches the interface so it can reopen offline after an initial online load.\nI used AI assistance to refine the exercise flow, implement features, and develop checks for behavior such as manual logging. The AI supported development; it does not choose the workouts.\nThe public link opens the interface, not my account or exercise history."
-  },
-  {
-    "objectID": "index.html#intro",
-    "href": "index.html#intro",
-    "title": "Juan Hernández Guizar.",
-    "section": "",
-    "text": "JHG.\n      \n      \n        HomeProjectsAboutRésumé\n        Contact \n      \n    \n    \n      Aerospace systems engineer\n      Juan Hernández Guizar.\n      I lead digital twin and model-based systems engineering initiatives at Blue Origin. I use systems models and data to help engineering teams make decisions.\n      \n        Explore my work \n        View résumé \n      \n    \n    Orbital sunrise   /   NASA · ISS063-E-058598"
-  },
-  {
-    "objectID": "index.html#projects",
-    "href": "index.html#projects",
-    "title": "Juan Hernández Guizar.",
-    "section": "Selected work",
-    "text": "Selected workAll projects \n    \n      \n        \n        Aerospace · UC Merced\n        Design Build Fly \n        From CAD models to flight tests with our student team.\n      \n      \n        \n        Education · Web development\n        Crea Circuitos \n        A first electronics lesson in Spanish, right in the browser.\n      \n      \n        \n        Artificial intelligence · RAG\n        D&D AI Assistant \n        How we tested an assistant for tricky questions about game rules."
-  },
-  {
-    "objectID": "index.html#about",
-    "href": "index.html#about",
-    "title": "Juan Hernández Guizar.",
-    "section": "About me",
-    "text": "About me\n      I earned a B.S. in mechanical engineering at UC Merced in 2018 and an M.S. in business analytics at UC San Diego in 2025. I also build tools in Spanish to help people try electronics for the first time.\n    \n    \n      Experience\n      2022 — PresentBlue OriginDigital Twin Lead, Advanced Systems · El Segundo, CAPromoted from Aerospace Systems Engineer II to III and then IV (Senior).\n      2021 — 2022Mercury SystemsSystems Engineering Manager · Torrance, CAManaged 10 engineers. Previously Senior Systems Engineer.\n      2018 — 2021Rockwell CollinsSystems Engineer · Cedar Rapids, IAScrum Master and test lead for Embraer and Airbus platforms."
   },
   {
     "objectID": "Resume.html",
@@ -315,11 +266,39 @@
     "text": "Portfolio Highlights\n\nBusiness Analytics Case Studies: Statistical modeling, experimental design, and quantitative analysis across fundraising optimization, consumer preference modeling, and market analysis\nMachine Learning Applications: Clustering, classification, natural language processing, and predictive modeling\nData Visualization: Interactive dashboards and reports for business decision-making\n\nView Full Portfolio →\n\n\n\nFor a downloadable version:\n\n  Download PDF Resume \n\n\nLast updated: December 14, 2026"
   },
   {
+    "objectID": "index.html#intro",
+    "href": "index.html#intro",
+    "title": "Juan Hernández Guizar.",
+    "section": "",
+    "text": "JHG.\n      \n      \n        HomeProjectsAboutRésumé\n        Contact \n      \n    \n    \n      Aerospace systems engineer\n      Juan Hernández Guizar.\n      I lead digital twin and model-based systems engineering initiatives at Blue Origin. I use systems models and data to help engineering teams make decisions.\n      \n        Explore my work \n        View résumé \n      \n    \n    Orbital sunrise   /   NASA · ISS063-E-058598"
+  },
+  {
+    "objectID": "index.html#projects",
+    "href": "index.html#projects",
+    "title": "Juan Hernández Guizar.",
+    "section": "Selected work",
+    "text": "Selected workAll projects \n    \n      \n        \n        Aerospace · UC Merced\n        Design Build Fly \n        From CAD models to flight tests with our student team.\n      \n      \n        \n        Education · Web development\n        Crea Circuitos \n        A first electronics lesson in Spanish, right in the browser.\n      \n      \n        \n        Artificial intelligence · RAG\n        D&D AI Assistant \n        I designed the architecture for an assistant that answers rules questions."
+  },
+  {
+    "objectID": "index.html#about",
+    "href": "index.html#about",
+    "title": "Juan Hernández Guizar.",
+    "section": "About me",
+    "text": "About me\n      I earned a B.S. in mechanical engineering at UC Merced in 2018 and an M.S. in business analytics at UC San Diego in 2025. I also build tools in Spanish to help people try electronics for the first time.\n    \n    \n      Experience\n      2022 — PresentBlue OriginDigital Twin Lead, Advanced Systems · El Segundo, CAPromoted from Aerospace Systems Engineer II to III and then IV (Senior).\n      2021 — 2022Mercury SystemsSystems Engineering Manager · Torrance, CAManaged 10 engineers. Previously Senior Systems Engineer.\n      2018 — 2021Rockwell CollinsSystems Engineer · Cedar Rapids, IAScrum Master and test lead for Embraer and Airbus platforms."
+  },
+  {
     "objectID": "portfolio/dungeons-dragons-nlp/index.html",
     "href": "portfolio/dungeons-dragons-nlp/index.html",
     "title": "D&D AI Assistant",
     "section": "",
-    "text": "A player casts Silence. How far does the spell reach, how long does it last, and what does the player need to cast it? Our team built an assistant to help Dungeons & Dragons players answer questions like these without interrupting the game."
+    "text": "A player casts Silence. How far does the spell reach, and how long does it last? We built an assistant to help players find answers without stopping the game."
+  },
+  {
+    "objectID": "portfolio/dungeons-dragons-nlp/index.html#my-contribution",
+    "href": "portfolio/dungeons-dragons-nlp/index.html#my-contribution",
+    "title": "D&D AI Assistant",
+    "section": "My contribution",
+    "text": "My contribution\nAs the project architect, I set the team’s vision and goals and designed the system end to end. The 🏗️ Architecture Overview shows how a question moves through the system.\nExplore the project website · View the system diagram\n\n\n\n\n\n\nWatch the recorded demo\n\n\n\nWe took the live chatbot offline to avoid ongoing hosting costs. Watch the team’s demo on YouTube or read the project report."
   },
   {
     "objectID": "portfolio/dungeons-dragons-nlp/index.html#how-we-tested-it",
@@ -329,38 +308,66 @@
     "text": "How we tested it\nWe used LangChain to retrieve relevant passages before generating a response, a technique known as retrieval-augmented generation (RAG). CrewAI coordinated specialized agents for tasks such as looking up rules and recalling lore.\nOur evaluation covered seven categories with three prompts each. A spell lookup tests whether the assistant can find exact details. A question about a made-up creature tests whether the assistant challenges a false premise. We also tested questions that required combining several rules or interpreting an ambiguous request.\nSee the evaluation results"
   },
   {
-    "objectID": "portfolio/dungeons-dragons-nlp/index.html#my-contribution",
-    "href": "portfolio/dungeons-dragons-nlp/index.html#my-contribution",
+    "objectID": "portfolio/dungeons-dragons-nlp/index.html#what-comes-next",
+    "href": "portfolio/dungeons-dragons-nlp/index.html#what-comes-next",
     "title": "D&D AI Assistant",
-    "section": "My contribution",
-    "text": "My contribution\nI updated the system architecture diagram and the project roadmap. The roadmap proposes ways to improve retrieval and reduce response times, including caching. Those ideas remain future work."
+    "section": "What comes next",
+    "text": "What comes next\nI outlined improvements to retrieval and response time in the project roadmap. Caching frequent answers was one proposal for future work."
   },
   {
     "objectID": "portfolio/spotify-group-project/index.html",
     "href": "portfolio/spotify-group-project/index.html",
     "title": "Spotify Music Trends & Predictive Analytics",
     "section": "",
-    "text": "Our team studied how the sound of Spotify’s Top 50 changed over time. We compared audio features across the United States and Mexico and checked how closely our model’s predictions tracked the observed values."
-  },
-  {
-    "objectID": "portfolio/spotify-group-project/index.html#what-we-found",
-    "href": "portfolio/spotify-group-project/index.html#what-we-found",
-    "title": "Spotify Music Trends & Predictive Analytics",
-    "section": "What we found",
-    "text": "What we found\nThe model tracked danceability and energy closely. It tended to smooth out sudden swings in tempo and valence, a measure of how positive a track sounds. Looking at the peaks and dips revealed errors that were easy to miss when looking at the overall trend.\nCompare predicted and observed values · Explore the team’s findings"
+    "text": "Can audio features distinguish a charting song from a comparison track? Our team explored Spotify’s Top 50 in the United States and Mexico. I developed the predictive analysis for the U.S. data and presented my models to the team and the class.\nExplore Spotify Predictive Analytics · View the notebook directly"
   },
   {
     "objectID": "portfolio/spotify-group-project/index.html#my-contribution",
     "href": "portfolio/spotify-group-project/index.html#my-contribution",
     "title": "Spotify Music Trends & Predictive Analytics",
     "section": "My contribution",
-    "text": "My contribution\nFor SpotifyTop50, I wrote a Python script to collect Top 50 data from Spotify’s API and set up a GitHub Actions workflow to save daily snapshots as CSV files. The project also used historical data from Kaggle. The scheduled collection has since been turned off.\nRead about the data sources"
+    "text": "My contribution\nI wrote a Python script to collect data from Spotify’s API and automated daily CSV exports with GitHub Actions. We also used historical data from Kaggle. The daily collection has since stopped.\nI trained a logistic regression model using seven audio features, including tempo, energy and danceability. Since the chart data contained only Top 50 tracks, I generated simulated examples for the comparison group."
+  },
+  {
+    "objectID": "portfolio/spotify-group-project/index.html#what-the-test-showed",
+    "href": "portfolio/spotify-group-project/index.html#what-the-test-showed",
+    "title": "Spotify Music Trends & Predictive Analytics",
+    "section": "What the test showed",
+    "text": "What the test showed\nThe model correctly classified 361 of 363 Top 50 observations and 350 of 363 simulated examples in the validation set. The simulation limits what we can conclude. To test whether the model could identify future hits, I would need real songs from outside the chart and a later period reserved for testing.\nRead about the data sources · Explore the team’s findings"
+  },
+  {
+    "objectID": "portfolio/business-analytics-studies/index.html",
+    "href": "portfolio/business-analytics-studies/index.html",
+    "title": "Business Analytics Case Studies",
+    "section": "",
+    "text": "I completed these four studies in MGTA 495, Marketing Analytics, at UC San Diego in spring 2025. They explore how matching grants affect donations, how to model counts, how people weigh subscription features and how to classify observations."
+  },
+  {
+    "objectID": "portfolio/business-analytics-studies/index.html#overview",
+    "href": "portfolio/business-analytics-studies/index.html#overview",
+    "title": "Business Analytics Case Studies",
+    "section": "",
+    "text": "I completed these four studies in MGTA 495, Marketing Analytics, at UC San Diego in spring 2025. They explore how matching grants affect donations, how to model counts, how people weigh subscription features and how to classify observations."
+  },
+  {
+    "objectID": "portfolio/business-analytics-studies/index.html#case-studies",
+    "href": "portfolio/business-analytics-studies/index.html#case-studies",
+    "title": "Business Analytics Case Studies",
+    "section": "Case Studies",
+    "text": "Case Studies\n\n📊 Fundraising Campaign Effectiveness\nReplication study of matching grant strategies (Karlan & List, 2007)\nAnalysis of a large-scale field experiment testing the effectiveness of different fundraising letter treatments. Explores how matching grants influence donor behavior and contribution amounts.\nTechniques: A/B testing, hypothesis testing, experimental design, causal inference\n\n\n\n📈 Patent Success & Airbnb Demand Analysis\nPoisson and negative binomial regression case studies\nTwo complementary studies: analyzing factors that influence patent applications and modeling Airbnb listing demand patterns using count data regression models.\nTechniques: Poisson regression, negative binomial regression, count data models, overdispersion analysis\n\n\n\n🎬 Streaming Service Consumer Preferences\nConjoint analysis and multinomial logit modeling\nInvestigation of consumer preferences for streaming service features (brand, pricing, ads) using conjoint analysis to understand utility functions and willingness to pay.\nTechniques: Conjoint analysis, multinomial logit (MNL) models, maximum likelihood estimation, Bayesian MCMC\n\n\n\n🔍 Clustering & Classification Methods\nK-means clustering and machine learning applications\nExploration of unsupervised and supervised learning techniques, including customer segmentation and predictive classification using various machine learning algorithms.\nTechniques: K-means clustering, classification algorithms, model evaluation, cross-validation"
+  },
+  {
+    "objectID": "portfolio/business-analytics-studies/index.html#key-skills-demonstrated",
+    "href": "portfolio/business-analytics-studies/index.html#key-skills-demonstrated",
+    "title": "Business Analytics Case Studies",
+    "section": "Key Skills Demonstrated",
+    "text": "Key Skills Demonstrated\n\nStatistical Modeling: Regression analysis, generalized linear models, Bayesian methods\nExperimental Design: A/B testing, causal inference, randomized controlled trials\nMachine Learning: Clustering, classification, model selection and validation\nProgramming: Python (pandas, scikit-learn, statsmodels, matplotlib)\nBusiness Application: Translating analytical findings into actionable insights\n\n\nThese case studies represent comprehensive analytical work completed as part of graduate-level business analytics training, demonstrating both technical depth and practical business acumen."
   },
   {
     "objectID": "portfolio.html",
     "href": "portfolio.html",
     "title": "Portfolio",
     "section": "",
-    "text": "Live projects: Crea Circuitos · 1% cada día\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCrea Circuitos\n\n\n\n\n\nA Spanish-language learning site for first projects in electronics, Arduino, and AI.\n\n\n\n\n\nNov 24, 2026\n\n\nJuan Hernández Guizar\n\n\n\n\n\n\n\n\n\n\n\n\n1% cada día\n\n\n\n\n\nA mobile-first web app for fitting short exercise sessions into a daily routine.\n\n\n\n\n\nNov 24, 2026\n\n\nJuan Hernández Guizar\n\n\n\n\n\n\n\n\n\n\n\n\nSpotify Music Trends & Predictive Analytics\n\n\n\n\n\nWhat did our model miss when it predicted tempo and mood in Spotify’s Top 50?\n\n\n\n\n\nDec 10, 2025\n\n\nJuan Hernández Guizar\n\n\n\n\n\n\n\n\n\n\n\n\nD&D AI Assistant\n\n\n\n\n\nHow we tested a rules assistant on 21 questions, from spell details to ambiguous situations at the table.\n\n\n\n\n\nOct 15, 2025\n\n\nJuan Hernández Guizar\n\n\n\n\n\n\n\n\n\n\n\n\nBusiness Analytics Case Studies\n\n\n\n\n\nStatistical modeling and experimental design explorations\n\n\n\n\n\nJun 1, 2025\n\n\nJuan Hernández Guizar\n\n\n\n\n\n\n\n\n\n\n\n\nUC Merced Undergraduate Research & Projects\n\n\n\n\n\nMechanical engineering projects and research from undergraduate studies\n\n\n\n\n\nMay 1, 2018\n\n\nJuan Hernández Guizar\n\n\n\n\n\n\nNo matching items"
+    "text": "Live projects: Crea Circuitos · 1% cada día\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCrea Circuitos\n\n\n\n\n\nA Spanish-language learning site for first projects in electronics, Arduino, and AI.\n\n\n\n\n\nNov 24, 2026\n\n\nJuan Hernández Guizar\n\n\n\n\n\n\n\n\n\n\n\n\n1% cada día\n\n\n\n\n\nA mobile-first web app for fitting short exercise sessions into a daily routine.\n\n\n\n\n\nNov 24, 2026\n\n\nJuan Hernández Guizar\n\n\n\n\n\n\n\n\n\n\n\n\nSpotify Music Trends & Predictive Analytics\n\n\n\n\n\nI built and presented a classifier that compared Spotify Top 50 tracks with simulated examples.\n\n\n\n\n\nDec 10, 2025\n\n\nJuan Hernández Guizar\n\n\n\n\n\n\n\n\n\n\n\n\nD&D AI Assistant\n\n\n\n\n\nI designed the system architecture and set the team’s goals for a Dungeons & Dragons assistant.\n\n\n\n\n\nOct 15, 2025\n\n\nJuan Hernández Guizar\n\n\n\n\n\n\n\n\n\n\n\n\nBusiness Analytics Case Studies\n\n\n\n\n\nStatistical modeling and experimental design explorations\n\n\n\n\n\nJun 1, 2025\n\n\nJuan Hernández Guizar\n\n\n\n\n\n\n\n\n\n\n\n\nUC Merced Undergraduate Research & Projects\n\n\n\n\n\nMechanical engineering projects and research from undergraduate studies\n\n\n\n\n\nMay 1, 2018\n\n\nJuan Hernández Guizar\n\n\n\n\n\n\nNo matching items"
   }
 ]
