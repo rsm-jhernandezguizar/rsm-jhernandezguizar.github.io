@@ -2,7 +2,7 @@
 
 The current downloadable file is `Juan_Hernandez_Guizar_Resume.pdf`. The December 2025 download has been retired. Link to the current PDF wherever a résumé is needed.
 
-The current download is the original PDF supplied by the author. Preserve its bytes in both `resume_files/` and `docs/resume_files/`. The JSON and generator describe an alternative draft. Changes to that draft require separate approval before replacing the download.
+The approved download keeps the original PDF body from Experience through Education. Only the header changed to use Portfolio, LinkedIn and Gmail. Preserve its bytes in both `resume_files/` and `docs/resume_files/`. The JSON and generator describe an alternative draft. Changes to that draft require separate approval before replacing the download.
 
 ## Build a draft for review
 
