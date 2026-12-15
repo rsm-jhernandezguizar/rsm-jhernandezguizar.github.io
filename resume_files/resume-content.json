@@ -15,7 +15,7 @@
     "level_start": "07/2026",
     "earlier_roles": "Earlier roles: Aerospace Systems Engineer III (03/2025 - 07/2026); Aerospace Systems Engineer II (10/2022 - 03/2025).",
     "bullets": [
-      "Lead digital twin initiatives for advanced space programs. Reported savings from enterprise digital ecosystem work range from $750,000 to over $2 million per quarter.",
+      "Lead digital twin initiatives for advanced space programs. Across the enterprise digital ecosystem initiative, reported quarterly savings range from $750,000 to over $2 million.",
       "Lead MBSE for Blue Origin’s aerobrake, modeling system architecture, interfaces and safety analyses in Cameo.",
       "Develop AI applications for the Advanced Concepts &amp; Enterprise Engineering team.",
       "Serve as a Bar Raiser and lead hiring teams through interview preparation and candidate debriefs."
@@ -101,5 +101,6 @@
       ]
     }
   ],
+  "portfolio_label": "Portfolio",
   "portfolio": "https://rsm-jhernandezguizar.github.io/"
 }

@@ -90,18 +90,16 @@ def para(text, style=BODY):
     return Paragraph(text, style, bulletText="\u2022" if style is BULLET else None)
 
 
-def row(left, right, *, right_width=97, left_style=BODY, right_url=None):
-    right_text = escape(right)
-    if right_url:
-        right_text = f'<link href="{escape(right_url, quote=True)}" color="#155777"><u>{right_text}</u></link>'
+def row(left, right, *, right_width=97, left_style=BODY):
+    right_cell = right if isinstance(right, Paragraph) else para(escape(right), RIGHT)
     if left_style is BULLET:
         table = Table(
-            [[para("\u2022"), para(left), para(right_text, RIGHT)]],
+            [[para("\u2022"), para(left), right_cell]],
             colWidths=[18, CONTENT_WIDTH - right_width - 18, right_width],
         )
     else:
         table = Table(
-            [[para(left, left_style), para(right_text, RIGHT)]],
+            [[para(left, left_style), right_cell]],
             colWidths=[CONTENT_WIDTH - right_width, right_width],
         )
     table.setStyle(TABLE_STYLE)
@@ -120,23 +118,22 @@ def section(title):
     ]
 
 
+def header_link(label, url):
+    return f'<link href="{escape(url, quote=True)}" color="#155777"><u>{escape(label)}</u></link>'
+
+
 def make_story(data):
-    story = [row(
-        escape(data["name"]),
-        data["linkedin_label"],
-        right_width=100,
-        left_style=TITLE,
-        right_url=data["linkedin"],
-    )]
-    # Keep the original compact header while preserving working contact links.
+    links = " &nbsp;·&nbsp; ".join([
+        header_link(data["portfolio_label"], data["portfolio"]),
+        header_link(data["linkedin_label"], data["linkedin"]),
+    ])
+    story = [row(escape(data["name"]), para(links, RIGHT), right_width=150, left_style=TITLE)]
     story.append(HRFlowable(width="100%", thickness=0.5, color=colors.black))
     contacts = Table([[
         para(escape(data["location"])),
-        para(f'<link href="{escape(data["portfolio"], quote=True)}" color="#155777">'
-             f'{escape(data["portfolio"].split("://")[-1].rstrip("/"))}</link>'),
         para(f'<link href="mailto:{escape(data["email"], quote=True)}">'
              f'{escape(data["email"])}</link>', RIGHT),
-    ]], colWidths=[150, CONTENT_WIDTH - 320, 170])
+    ]], colWidths=[CONTENT_WIDTH - 170, 170])
     contacts.setStyle(TABLE_STYLE)
     story.append(contacts)
     story.extend(section("EXPERIENCE"))
@@ -194,7 +191,20 @@ def build(output, font_dir=None):
         author="Juan Hernández Guizar", subject="Professional resume",
         pageCompression=1,
     )
-    doc.build(make_story(data))
+
+    # Keep a readable address for paper copies without crowding the header.
+    domain = data["portfolio"].split("://")[-1].rstrip("/")
+
+    def draw_footer(canvas, _doc):
+        canvas.saveState()
+        canvas.setFont("ResumeSerif", 10)
+        canvas.setFillColor(colors.HexColor("#405463"))
+        canvas.drawCentredString(WIDTH / 2, 24, domain)
+        half_width = canvas.stringWidth(domain, "ResumeSerif", 10) / 2
+        canvas.linkURL(data["portfolio"], (WIDTH / 2 - half_width, 21, WIDTH / 2 + half_width, 33))
+        canvas.restoreState()
+
+    doc.build(make_story(data), onFirstPage=draw_footer)
     reader = PdfReader(output)
     if len(reader.pages) != 1:
         raise ValueError(f"Expected one page, generated {len(reader.pages)}; review layout.")
@@ -203,6 +213,8 @@ def build(output, font_dir=None):
         ref.get_object().get("/A", {}).get("/URI")
         for ref in reader.pages[0].get("/Annots", [])
     }
+    if data["portfolio_label"] not in text or text.count(domain) != 1:
+        raise ValueError("Check the portfolio link label and the printed address.")
     if data["linkedin_label"] not in text or "linkedin.com/" in text.lower():
         raise ValueError("Use a short, visible LinkedIn label in the header.")
     if not {data["portfolio"], data["linkedin"], "mailto:" + data["email"]}.issubset(links):
