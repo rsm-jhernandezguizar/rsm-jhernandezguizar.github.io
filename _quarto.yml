@@ -10,13 +10,20 @@ website:
   title: "Juan Hernández Guizar"
   favicon: favicon.png
   navbar:
+    title: JHG
     left:
-      - href: index.qmd
-        text: '<i class="bi bi-house"></i> Home'
-      - href: Resume.qmd
-        text: '<i class="bi bi-newspaper"></i> Resume'
-      - href: portfolio.qmd
-        text: '<i class="bi bi-bar-chart"></i> Portfolio'
+      - text: Home
+        href: index.qmd
+      - text: Experience
+        href: index.qmd#experience
+      - text: Projects
+        href: portfolio.qmd
+      - text: About
+        href: index.qmd#about
+      - text: Résumé
+        href: Resume.qmd
+      - text: Contact
+        href: index.qmd#contact
   page-footer:
     center: "© 2026 Juan Hernández Guizar"
 

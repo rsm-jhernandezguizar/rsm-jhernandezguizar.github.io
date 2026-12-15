@@ -43,16 +43,8 @@ body {
 }
 
 .j-site {
-  --ink: light-dark(#101d31, #f0f5fb);
-  --mut: light-dark(#47586d, #afc0d5);
-  --page: light-dark(#fff, #0e1828);
-  --paper: light-dark(#f0f4f8, #172338);
-  --edge: light-dark(#d7dee7, #344257);
-  --link: light-dark(#0959ae, #82dcff);
-  --pop: #6ce6fa;
-  --pad: 6.2cqw;
-  --sans: "Helvetica Neue", Arial, sans-serif;
   position: relative;
+  --pad: 6.2cqw;
   font: 400 15px/1.5 var(--sans);
   background: var(--page);
   color: var(--ink);
@@ -94,7 +86,7 @@ body {
 .j-hero {
   isolation: isolate;
   position: relative;
-  background: #06111f;
+  background: var(--navy);
   color: #fff;
   overflow: hidden;
 }
@@ -352,8 +344,8 @@ body {
 }
 .j-about {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 9cqw;
+  grid-template-columns: 1.28fr 1fr;
+  gap: 7cqw;
   background: var(--paper);
 }
 .j-photo {
@@ -362,6 +354,10 @@ body {
   clip-path: circle(46%);
   object-fit: cover;
   margin-bottom: 12px;
+}
+.j-site .j-path .j-programs {
+  font-size: .95rem;
+  margin-block: .5rem;
 }
 .j-path div {
   padding: 17px 0;

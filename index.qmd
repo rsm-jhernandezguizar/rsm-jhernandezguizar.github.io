@@ -21,7 +21,7 @@ resources:
       <a href="#home" class="j-mark" aria-label="Home">JHG<span>.</span></a>
       <button class="j-menu" aria-expanded="false" aria-controls="jhg-nav" aria-label="Menu" hidden><i class="bi bi-list" aria-hidden="true"></i></button>
       <nav id="jhg-nav" aria-label="Main">
-        <a href="#home">Home</a><a href="#projects">Projects</a><a href="#about">About</a><a href="Resume.html">Résumé</a>
+        <a href="#home">Home</a><a href="#experience">Experience</a><a href="portfolio.html">Projects</a><a href="#about">About</a><a href="Resume.html">Résumé</a>
         <a href="#contact" class="j-connect">Contact <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
       </nav>
     </header>
@@ -35,6 +35,18 @@ resources:
       </div>
     </div>
     <a class="j-source" href="https://images.nasa.gov/details/iss063e058598">Orbital sunrise &nbsp; / &nbsp; NASA · ISS063-E-058598</a>
+  </section>
+  <section class="j-about level2" id="experience">
+    <div class="j-path">
+      <h2>Experience</h2>
+      <div><span class="dates">2022 — Present</span><b><a href="https://www.blueorigin.com/">Blue Origin</a></b><p>Digital Twin Lead, Advanced Systems · El Segundo, CA</p><p>Promoted from Aerospace Systems Engineer II to III and then IV (Senior).</p></div>
+      <div><span class="dates">2021 — 2022</span><b><a href="https://www.mrcy.com/">Mercury Systems</a></b><p>Systems Engineering Manager · Torrance, CA</p><p>Grew the Systems Engineering team from 6 to 10 engineers across three programs. Automated updates cut time spent in status meetings by an estimated 75%.</p><p class="j-programs">Aviation Mission Common Server ($30M), JARVIS ($40M) and L-3 Helmet-Mounted / Degraded Visual Environment ($10M).</p><p>Previously Senior Systems Engineer.</p></div>
+      <div><span class="dates">2018 — 2021</span><b><a href="https://www.rtx.com/collinsaerospace/">Rockwell Collins</a></b><p>Systems Engineer · Cedar Rapids, IA</p><p>Scrum Master and test lead for Embraer and Airbus platforms.</p></div>
+    </div>
+    <div id="about">
+      <img id="education" loading="lazy" class="j-photo" src="images/home/portrait.jpg" alt="Juan Hernández Guizar"><h2>About me</h2>
+      <p>I earned a B.S. in mechanical engineering at <a href="https://www.ucmerced.edu/">UC Merced</a> in 2018 and an <a href="https://rady.ucsd.edu/programs/ms-business-analytics/">M.S. in business analytics</a> at <a href="https://www.ucsd.edu/">UC San Diego</a> in 2025. I also build tools in Spanish to help people try electronics for the first time.</p>
+    </div>
   </section>
   <section class="j-work level2" id="projects">
     <div class="j-bar"><h2>Selected work</h2><a href="portfolio.html">All projects <i class="bi bi-arrow-right" aria-hidden="true"></i></a></div>
@@ -57,18 +69,6 @@ resources:
         <span class="j-title">D&amp;D AI Assistant <i class="bi bi-arrow-up-right" aria-hidden="true"></i></span>
         <span class="j-desc">I designed the architecture for an assistant that answers rules questions.</span>
       </a>
-    </div>
-  </section>
-  <section class="j-about level2" id="about">
-    <div id="education">
-      <img loading="lazy" class="j-photo" src="images/home/portrait.jpg" alt="Juan Hernández Guizar"><h2>About me</h2>
-      <p>I earned a B.S. in mechanical engineering at <a href="https://www.ucmerced.edu/">UC Merced</a> in 2018 and an <a href="https://rady.ucsd.edu/programs/ms-business-analytics/">M.S. in business analytics</a> at <a href="https://www.ucsd.edu/">UC San Diego</a> in 2025. I also build tools in Spanish to help people try electronics for the first time.</p>
-    </div>
-    <div class="j-path" id="experience">
-      <h2>Experience</h2>
-      <div><span class="dates">2022 — Present</span><b><a href="https://www.blueorigin.com/">Blue Origin</a></b><p>Digital Twin Lead, Advanced Systems · El Segundo, CA</p><p>Promoted from Aerospace Systems Engineer II to III and then IV (Senior).</p></div>
-      <div><span class="dates">2021 — 2022</span><b><a href="https://www.mrcy.com/">Mercury Systems</a></b><p>Systems Engineering Manager · Torrance, CA</p><p>Hired six engineers in about six months and led a team of 10. Previously Senior Systems Engineer.</p></div>
-      <div><span class="dates">2018 — 2021</span><b><a href="https://www.rtx.com/collinsaerospace/">Rockwell Collins</a></b><p>Systems Engineer · Cedar Rapids, IA</p><p>Scrum Master and test lead for Embraer and Airbus platforms.</p></div>
     </div>
   </section>
   <footer id="contact">

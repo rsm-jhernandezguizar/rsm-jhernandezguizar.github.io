@@ -221,7 +221,7 @@
     "href": "index.html#intro",
     "title": "Juan Hernández Guizar.",
     "section": "",
-    "text": "JHG.\n      \n      \n        HomeProjectsAboutRésumé\n        Contact \n      \n    \n    \n      Aerospace systems engineer\n      Juan Hernández Guizar.\n      I lead digital twin and model-based systems engineering initiatives at Blue Origin. I use systems models and data to help engineering teams make decisions.\n      \n        Explore my work \n        View résumé \n      \n    \n    Orbital sunrise   /   NASA · ISS063-E-058598"
+    "text": "JHG.\n      \n      \n        HomeExperienceProjectsAboutRésumé\n        Contact \n      \n    \n    \n      Aerospace systems engineer\n      Juan Hernández Guizar.\n      I lead digital twin and model-based systems engineering initiatives at Blue Origin. I use systems models and data to help engineering teams make decisions.\n      \n        Explore my work \n        View résumé \n      \n    \n    Orbital sunrise   /   NASA · ISS063-E-058598"
   },
   {
     "objectID": "index.html#projects",
@@ -231,11 +231,11 @@
     "text": "Selected workAll projects \n    \n      \n        \n        Aerospace · UC Merced\n        Design Build Fly \n        From CAD models to flight tests with our student team.\n      \n      \n        \n        Education · Web development\n        Crea Circuitos \n        A first electronics lesson in Spanish, right in the browser.\n      \n      \n        \n        Artificial intelligence · RAG\n        D&D AI Assistant \n        I designed the architecture for an assistant that answers rules questions."
   },
   {
-    "objectID": "index.html#about",
-    "href": "index.html#about",
+    "objectID": "index.html#experience",
+    "href": "index.html#experience",
     "title": "Juan Hernández Guizar.",
-    "section": "About me",
-    "text": "About me\n      I earned a B.S. in mechanical engineering at UC Merced in 2018 and an M.S. in business analytics at UC San Diego in 2025. I also build tools in Spanish to help people try electronics for the first time.\n    \n    \n      Experience\n      2022 — PresentBlue OriginDigital Twin Lead, Advanced Systems · El Segundo, CAPromoted from Aerospace Systems Engineer II to III and then IV (Senior).\n      2021 — 2022Mercury SystemsSystems Engineering Manager · Torrance, CAHired six engineers in about six months and led a team of 10. Previously Senior Systems Engineer.\n      2018 — 2021Rockwell CollinsSystems Engineer · Cedar Rapids, IAScrum Master and test lead for Embraer and Airbus platforms."
+    "section": "Experience",
+    "text": "Experience\n      2022 — PresentBlue OriginDigital Twin Lead, Advanced Systems · El Segundo, CAPromoted from Aerospace Systems Engineer II to III and then IV (Senior).\n      2021 — 2022Mercury SystemsSystems Engineering Manager · Torrance, CAGrew the Systems Engineering team from 6 to 10 engineers across three programs. Automated updates cut time spent in status meetings by an estimated 75%.Aviation Mission Common Server ($30M), JARVIS ($40M) and L-3 Helmet-Mounted / Degraded Visual Environment ($10M).Previously Senior Systems Engineer.\n      2018 — 2021Rockwell CollinsSystems Engineer · Cedar Rapids, IAScrum Master and test lead for Embraer and Airbus platforms.\n    \n    \n      About me\n      I earned a B.S. in mechanical engineering at UC Merced in 2018 and an M.S. in business analytics at UC San Diego in 2025. I also build tools in Spanish to help people try electronics for the first time."
   },
   {
     "objectID": "portfolio/dungeons-dragons-nlp/index.html",

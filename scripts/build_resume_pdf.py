@@ -192,19 +192,7 @@ def build(output, font_dir=None):
         pageCompression=1,
     )
 
-    # Keep a readable address for paper copies without crowding the header.
-    domain = data["portfolio"].split("://")[-1].rstrip("/")
-
-    def draw_footer(canvas, _doc):
-        canvas.saveState()
-        canvas.setFont("ResumeSerif", 10)
-        canvas.setFillColor(colors.HexColor("#405463"))
-        canvas.drawCentredString(WIDTH / 2, 24, domain)
-        half_width = canvas.stringWidth(domain, "ResumeSerif", 10) / 2
-        canvas.linkURL(data["portfolio"], (WIDTH / 2 - half_width, 21, WIDTH / 2 + half_width, 33))
-        canvas.restoreState()
-
-    doc.build(make_story(data), onFirstPage=draw_footer)
+    doc.build(make_story(data))
     reader = PdfReader(output)
     if len(reader.pages) != 1:
         raise ValueError(f"Expected one page, generated {len(reader.pages)}; review layout.")
@@ -213,8 +201,8 @@ def build(output, font_dir=None):
         ref.get_object().get("/A", {}).get("/URI")
         for ref in reader.pages[0].get("/Annots", [])
     }
-    if data["portfolio_label"] not in text or text.count(domain) != 1:
-        raise ValueError("Check the portfolio link label and the printed address.")
+    if data["portfolio_label"] not in text or data["portfolio"].split("://")[-1].rstrip("/") in text:
+        raise ValueError("Use only the linked Portfolio label in the résumé.")
     if data["linkedin_label"] not in text or "linkedin.com/" in text.lower():
         raise ValueError("Use a short, visible LinkedIn label in the header.")
     if not {data["portfolio"], data["linkedin"], "mailto:" + data["email"]}.issubset(links):
