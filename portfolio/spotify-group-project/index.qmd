@@ -10,7 +10,7 @@ What do songs in Spotify’s Top 50 have in common? Our team compared the U.S. a
 
 I analyzed the U.S. charts and presented my findings to our team and class.
 
-[Explore the team’s analysis](https://rsm-aburda.github.io/MGTA-452-Final-Project/spotify-top-50.html)
+[Explore the team’s analysis](https://rsm-jhernandezguizar.github.io/MGTA-452-Final-Project/spotify-top-50.html)
 
 ## My contribution
 
@@ -20,7 +20,7 @@ I compared how often songs and artists appeared on each country’s chart. For t
 
 ## What I tested
 
-I explored the data with linear regression. For the [classification experiment](https://rsm-aburda.github.io/MGTA-452-Final-Project/Predictive_Model%20(1).html), I used **logistic regression** to answer a yes-or-no question. Could seven audio features, including tempo, energy and danceability, tell us whether a song was in the U.S. Top 50?
+I tried linear regression to explore whether a song would reach the U.S. Top 50. The outcome had only two possibilities, in or out, so **logistic regression** was a natural fit for the [classification experiment](https://rsm-jhernandezguizar.github.io/MGTA-452-Final-Project/Predictive_Model%20(1).html). I used seven audio features, including tempo, energy and danceability.
 
 We had real chart entries but lacked comparable data for songs outside the Top 50. I simulated audio features for the second group so I could test the model.
 
@@ -37,4 +37,6 @@ The model correctly identified 361 of the 363 real chart entries in the validati
 
 The model may have picked up clues from how I simulated the comparison group. To test whether it can predict future hits, I’d make predictions for a new set of real songs, then check which ones actually reached the Top 50.
 
-[Read about the data sources](https://rsm-aburda.github.io/MGTA-452-Final-Project/project-data.html) · [Explore the team’s findings](https://rsm-aburda.github.io/MGTA-452-Final-Project/findings.html)
+[Meet the team](https://rsm-jhernandezguizar.github.io/MGTA-452-Final-Project/team.html) · [Read about the data sources](https://rsm-jhernandezguizar.github.io/MGTA-452-Final-Project/project-data.html) · [Explore the team’s findings](https://rsm-jhernandezguizar.github.io/MGTA-452-Final-Project/findings.html)
+
+[View the project and its contributors on GitHub](https://github.com/rsm-jhernandezguizar/MGTA-452-Final-Project)
