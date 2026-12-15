@@ -72,11 +72,12 @@ Earlier roles: **Aerospace Systems Engineer III** (03/25 – 07/26); **Aerospace
 
 Earlier role: **Senior Systems Engineer** (05/21 – 02/22).
 
-- **Team leadership:** Managed a **team of 10** supporting three aerospace programs with budgets of $30 million, $40 million and $10 million.
+- **Team leadership:** Hired six engineers in about six months and led a **team of 10**.
+- **Automation:** Automated updates between scheduling and project management tools, reducing time spent in meetings by an **estimated 75%**.
+- **Program scope:** Supported three aerospace programs with budgets of $30 million, $40 million and $10 million.
 - **Requirements and verification:** Oversaw systems requirements development, verification, and validation.
-- **Program coordination:** Worked with program management and customers to support delivery commitments.
-- **Process improvement:** Improved engineering workflows to support team efficiency and product quality.
 - **Technical oversight:** Led technical reviews and risk-mitigation activities.
+- **Program coordination:** Worked with program management and customers to support delivery commitments.
 
 ### **[Rockwell Collins](https://www.rtx.com/collinsaerospace/)** | 05/18 – 05/21
 

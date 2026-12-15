@@ -34,7 +34,7 @@ BODY = ParagraphStyle(
 )
 RIGHT = ParagraphStyle("Right", parent=BODY, alignment=TA_RIGHT)
 BULLET = ParagraphStyle(
-    "Bullet", parent=BODY, leftIndent=18, firstLineIndent=0, bulletIndent=0,
+    "Bullet", parent=BODY, leading=13, leftIndent=18, firstLineIndent=0, bulletIndent=0,
     bulletFontName="ResumeSerif", bulletFontSize=11,
 )
 HEADING = ParagraphStyle("Heading", parent=BODY, fontName="ResumeSerif-Bold")
