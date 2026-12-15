@@ -1,11 +1,10 @@
 {
-  "name": "JUAN HERNANDEZ GUIZAR",
+  "name": "JUAN HERNÁNDEZ GUIZAR",
   "location": "Los Ángeles, CA",
-  "phone": "(323) 523-1042",
-  "email": "jhernandezguizar@rady.ucsd.edu",
-  "linkedin": "https://www.linkedin.com/in/juancarloshernandez8b7",
+  "email": "juanhg.email@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/juancarloshernandez8b7/",
   "linkedin_label": "www.linkedin.com/in/juancarloshernandez8b7",
-  "updated": "2026-11-15",
+  "updated": "2026-12-14",
   "blue_origin": {
     "company": "Blue Origin",
     "location": "El Segundo, CA",
@@ -16,10 +15,9 @@
     "level_start": "07/2026",
     "earlier_roles": "Earlier roles: Aerospace Systems Engineer III (03/2025 - 07/2026); Aerospace Systems Engineer II (10/2022 - 03/2025).",
     "bullets": [
-      "Spearhead enterprise-level Digital Ecosystem (DE) initiatives resulting in cost savings from $750k to $2M+ per quarter.",
-      "Lead MBSE on <link href=\"https://x.com/davill/status/1991294431446856116?t=mScDfhmBt8OWp4pM5gRJBA&amp;s=19\" color=\"#35677a\"><u>Blue Origin's aerobrake</u></link>, developing and presenting artifacts such as the FHA, FTA, STPA, CONOPS, system architecture, ICD, and BOM / MEL in Dassault Systèmes Cameo.",
-      "Drive use-case-specific Artificial Intelligence (AI) solutions for the Advanced Concepts &amp; Enterprise Engineering team.",
-      "Lead interview pre-briefs and debriefs and participate as a Bar Raiser to assess whether candidates raise the bar for Blue Origin."
+      "Lead digital twin and model-based systems engineering (MBSE) initiatives for advanced space programs.",
+      "Connect system architecture to engineering models in Cameo to help teams evaluate design decisions.",
+      "Apply data analysis to engineering workflows and work with teams across disciplines."
     ]
   },
   "experience": [
@@ -27,21 +25,13 @@
       "role": "Systems Engineering Manager",
       "company": "Mercury Systems",
       "location": "Torrance, CA",
-      "dates": "02/2022 - 10/2022",
+      "dates": "05/2021 - 10/2022",
       "bullets": [
-        "Led a team of 10 direct reports supporting systems engineering scope in the Aviation Mission Common Server ($30M), JARVIS ($40M), and L-3 Helmet Mounted / Degraded Visual Environment ($10M) programs.",
-        "Spearheaded automated integrations between scheduling and project management tools to reduce status sync meetings by 75%.",
-        "Expanded the Systems Engineering team from 6 full-time engineers to 12 (100% growth) to align with business needs."
-      ]
-    },
-    {
-      "role": "Senior Systems Engineer",
-      "company": "Mercury Systems",
-      "location": "Torrance, CA",
-      "dates": "05/2021 - 02/2022",
-      "bullets": [
-        "Test lead, Scrum Master, and lead systems engineer on mission computer, power conversion, and data transfer programs."
-      ]
+        "Managed a team of 10 engineers across multiple aerospace programs.",
+        "Oversaw requirements development, verification and validation. Led technical reviews and coordinated delivery with program managers and customers.",
+        "Automated updates between scheduling and project management tools to reduce meetings."
+      ],
+      "earlier_role": "Earlier role: Senior Systems Engineer (05/2021 - 02/2022)."
     },
     {
       "role": "Systems Engineer",
@@ -49,16 +39,17 @@
       "location": "Cedar Rapids, IA",
       "dates": "05/2018 - 05/2021",
       "bullets": [
-        "Test lead, Scrum Master, Cost Account Manager, and systems engineer for <link href=\"https://www.embraer.com/\" color=\"#35677a\"><u>Embraer C-390</u></link> and <link href=\"https://www.airbus.com/en\" color=\"#35677a\"><u>Airbus C-295</u></link> platforms."
+        "Served as test lead for Embraer and Airbus integration programs and as Scrum Master for avionics teams.",
+        "Developed flight control requirements and test procedures. Worked with international teams to troubleshoot integration issues."
       ]
     },
     {
       "role": "Mechanical Engineer Intern",
       "company": "Northrop Grumman",
-      "location": "Whiteman Air Force Base, MO",
+      "location": "Missouri",
       "dates": "10/2017 - 12/2017",
       "bullets": [
-        "Performed classified survivability upgrades to the B-2 Spirit Bomber using Dassault Systèmes CATIA."
+        "Used Dassault Systèmes CATIA for mechanical engineering work."
       ]
     },
     {
@@ -67,7 +58,7 @@
       "location": "Cedar Rapids, IA",
       "dates": "06/2016 - 10/2017",
       "bullets": [
-        "Tested 500+ system requirements in the Systems Integration Laboratory (SIL) for the Embraer C-390 aircraft."
+        "Tested system requirements in the Systems Integration Laboratory."
       ]
     }
   ],

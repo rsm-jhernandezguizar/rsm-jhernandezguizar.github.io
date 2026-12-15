@@ -2,15 +2,15 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.7.5">
+<meta name="generator" content="quarto-1.6.43">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="author" content="Juan Hernández Guizar">
 <meta name="dcterms.date" content="2025-12-10">
-<meta name="description" content="Machine learning models for personalized music recommendations">
+<meta name="description" content="What did our model miss when it predicted tempo and mood in Spotify’s Top 50?">
 
-<title>Spotify Music Recommendation Analysis – Juan Hernández Guizar</title>
+<title>Spotify Music Trends &amp; Predictive Analytics – Juan Hernández Guizar</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -39,10 +39,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-ff4371ef257df69894857e99c6ad0d06.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-d4d76bf8491c20bad77d141916dc28e1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-f735cf07a6910d811a1cbb5bbbcb55bb.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-6bd9cfa162949bde0a231f530c97869d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -72,7 +72,7 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 
 
-<link rel="stylesheet" href="../../styles.css">
+<link rel="stylesheet" href="../../styles.5c1623bfe2c0.css">
 </head>
 
 <body class="nav-fixed">
@@ -120,14 +120,8 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#overview" id="toc-overview" class="nav-link active" data-scroll-target="#overview">Overview</a>
-  <ul class="collapse">
-  <li><a href="#project-highlights" id="toc-project-highlights" class="nav-link" data-scroll-target="#project-highlights">Project Highlights</a></li>
-  </ul></li>
-  <li><a href="#view-full-project" id="toc-view-full-project" class="nav-link" data-scroll-target="#view-full-project">View Full Project</a>
-  <ul class="collapse">
-  <li><a href="#key-technologies" id="toc-key-technologies" class="nav-link" data-scroll-target="#key-technologies">Key Technologies</a></li>
-  </ul></li>
+  <li><a href="#what-we-found" id="toc-what-we-found" class="nav-link active" data-scroll-target="#what-we-found">What we found</a></li>
+  <li><a href="#my-contribution" id="toc-my-contribution" class="nav-link" data-scroll-target="#my-contribution">My contribution</a></li>
   </ul>
 </nav>
     </div>
@@ -136,12 +130,12 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Spotify Music Recommendation Analysis</h1>
+<h1 class="title">Spotify Music Trends &amp; Predictive Analytics</h1>
 </div>
 
 <div>
   <div class="description">
-    Machine learning models for personalized music recommendations
+    What did our model miss when it predicted tempo and mood in Spotify’s Top 50?
   </div>
 </div>
 
@@ -170,36 +164,18 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="overview" class="level2">
-<h2 class="anchored" data-anchor-id="overview">Overview</h2>
-<p>This collaborative project explores music recommendation systems using Spotify data, applying advanced machine learning techniques to understand user preferences and improve playlist personalization.</p>
-<section id="project-highlights" class="level3">
-<h3 class="anchored" data-anchor-id="project-highlights">Project Highlights</h3>
-<ul>
-<li><strong>Collaborative Work</strong>: Group project showcasing teamwork and technical communication</li>
-<li><strong>Data-Driven Insights</strong>: Analysis of user listening patterns and music features</li>
-<li><strong>Machine Learning</strong>: Implementation of recommendation algorithms</li>
-<li><strong>Interactive Visualizations</strong>: Dynamic charts and dashboards for exploring results</li>
-</ul>
+<p>Our team studied how the sound of Spotify’s Top 50 changed over time. We compared audio features across the United States and Mexico and checked how closely our model’s predictions tracked the observed values.</p>
+<section id="what-we-found" class="level2">
+<h2 class="anchored" data-anchor-id="what-we-found">What we found</h2>
+<p>The model tracked danceability and energy closely. It tended to smooth out sudden swings in tempo and valence, a measure of how positive a track sounds. Looking at the peaks and dips revealed errors that were easy to miss when looking at the overall trend.</p>
+<p><a href="https://rsm-aburda.github.io/MGTA-452-Final-Project/Predictive_Model%20(1).html">Compare predicted and observed values</a> · <a href="https://rsm-aburda.github.io/MGTA-452-Final-Project/findings.html">Explore the team’s findings</a></p>
 </section>
-</section>
-<section id="view-full-project" class="level2">
-<h2 class="anchored" data-anchor-id="view-full-project">View Full Project</h2>
-<p>The complete analysis, including interactive visualizations and detailed methodology, is available at:</p>
-<p><strong><a href="https://rsm-aburda.github.io/MGTA-452-Final-Project/index.html">🎵 View Spotify Project Website</a></strong></p>
-<section id="key-technologies" class="level3">
-<h3 class="anchored" data-anchor-id="key-technologies">Key Technologies</h3>
-<ul>
-<li>Python for data analysis and modeling</li>
-<li>Machine learning libraries (scikit-learn, etc.)</li>
-<li>Interactive visualization frameworks</li>
-<li>Spotify API integration</li>
-</ul>
-<hr>
-<p><em>This project demonstrates collaborative analytics work and the application of machine learning to real-world recommendation systems.</em></p>
+<section id="my-contribution" class="level2">
+<h2 class="anchored" data-anchor-id="my-contribution">My contribution</h2>
+<p>For SpotifyTop50, I wrote a Python script to collect Top 50 data from Spotify’s API and set up a GitHub Actions workflow to save daily snapshots as CSV files. The project also used historical data from Kaggle. The scheduled collection has since been turned off.</p>
+<p><a href="https://rsm-aburda.github.io/MGTA-452-Final-Project/project-data.html">Read about the data sources</a></p>
 
 
-</section>
 </section>
 
 </main> <!-- /main -->

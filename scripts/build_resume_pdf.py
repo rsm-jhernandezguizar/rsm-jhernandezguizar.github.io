@@ -29,7 +29,7 @@ WIDTH, HEIGHT = 612, 792
 MARGIN = 36
 CONTENT_WIDTH = WIDTH - 2 * MARGIN
 BODY = ParagraphStyle(
-    "Body", fontName="ResumeSerif", fontSize=11, leading=12.25,
+    "Body", fontName="ResumeSerif", fontSize=11, leading=13.5,
     spaceBefore=0, spaceAfter=0,
 )
 RIGHT = ParagraphStyle("Right", parent=BODY, alignment=TA_RIGHT)
@@ -132,10 +132,9 @@ def make_story(data):
     story.append(HRFlowable(width="100%", thickness=0.5, color=colors.black))
     contacts = Table([[
         para(escape(data["location"])),
-        para(escape(data["phone"])),
         para(f'<link href="mailto:{escape(data["email"], quote=True)}">'
              f'{escape(data["email"])}</link>', RIGHT),
-    ]], colWidths=[235, 100, CONTENT_WIDTH - 335])
+    ]], colWidths=[CONTENT_WIDTH / 2] * 2)
     contacts.setStyle(TABLE_STYLE)
     story.append(contacts)
     story.extend(section("EXPERIENCE"))
@@ -157,7 +156,10 @@ def make_story(data):
             f'{escape(job["company"])}, {escape(job["location"])}',
             compact_dates(job["dates"]),
         )
-        story.append(KeepTogether([heading, *bullets(job["bullets"])]))
+        entry = [heading]
+        if job.get("earlier_role"):
+            entry.append(para(escape(compact_dates(job["earlier_role"]))))
+        story.append(KeepTogether([*entry, *bullets(job["bullets"])]))
     story.extend(section("SPECIALIZED SKILLS &amp; AWARDS"))
     story.extend(bullets(data["skills"]))
     story.extend(section("PROFESSIONAL AFFILIATIONS"))
@@ -186,8 +188,8 @@ def build(output, font_dir=None):
         # SimpleDocTemplate's frame adds 6 pt of padding inside these margins.
         str(output), pagesize=(WIDTH, HEIGHT), leftMargin=MARGIN - 6,
         rightMargin=MARGIN - 6, topMargin=29, bottomMargin=24,
-        title="Juan Hernandez Guizar - Resume",
-        author="Juan Hernandez Guizar", subject="Professional resume",
+        title="Juan Hernández Guizar - Resume",
+        author="Juan Hernández Guizar", subject="Professional resume",
         pageCompression=1,
     )
     doc.build(make_story(data))

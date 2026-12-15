@@ -6,7 +6,7 @@ title: ""
 
 **Aerospace Systems Engineer | Digital Twins & MBSE**
 
-<i class="bi bi-envelope"></i> [jhernandezguizar@ucsd.edu](mailto:jhernandezguizar@ucsd.edu) | <i class="bi bi-linkedin"></i> [LinkedIn](https://www.linkedin.com/in/juancarloshernandez8b7/)
+<i class="bi bi-envelope"></i> [juanhg.email@gmail.com](mailto:juanhg.email@gmail.com) | <i class="bi bi-linkedin"></i> [LinkedIn](https://www.linkedin.com/in/juancarloshernandez8b7/)
 
 ---
 
@@ -43,11 +43,13 @@ Juan is an aerospace systems engineer and technical leader specializing in digit
 
 :::
 
+Engineering level — **Aerospace Systems Engineer IV (Senior)**
+
 Earlier roles: **Aerospace Systems Engineer III** (03/25 – 07/26); **Aerospace Systems Engineer II** (10/22 – 03/25).
 
-- **Digital transformation:** Lead digital ecosystem initiatives for cislunar mission programs.
+- **Digital twins:** Lead digital twin initiatives for advanced space programs.
 - **MBSE:** Develop and implement model-based systems engineering frameworks.
-- **Systems modeling:** Support [Blue Origin's aerobrake](https://x.com/davill/status/1991294431446856116?t=mScDfhmBt8OWp4pM5gRJBA&s=19) technology through system models.
+- **Systems modeling:** Connect system architecture to engineering models to support design decisions.
 - **Cross-functional delivery:** Collaborate with teams developing advanced space exploration systems.
 - **Engineering analytics:** Apply data analysis to engineering workflows and decision-making.
 
@@ -63,7 +65,7 @@ Earlier roles: **Aerospace Systems Engineer III** (03/25 – 07/26); **Aerospace
 
 Earlier role: **Senior Systems Engineer** (05/21 – 02/22).
 
-- **Team leadership:** Managed **10 engineers** across multiple aerospace defense programs.
+- **Team leadership:** Managed **10 engineers** across multiple aerospace programs.
 - **Requirements and verification:** Oversaw systems requirements development, verification, and validation.
 - **Program coordination:** Worked with program management and customers to support delivery commitments.
 - **Process improvement:** Improved engineering workflows to support team efficiency and product quality.
@@ -79,7 +81,7 @@ Earlier role: **Senior Systems Engineer** (05/21 – 02/22).
 
 :::
 
-- **Agile delivery:** Served as Scrum Master for development teams on commercial aviation platforms.
+- **Agile delivery:** Served as Scrum Master for avionics development teams.
 - **Avionics verification:** Served as test lead for **[Embraer](https://www.embraer.com/)** and **[Airbus](https://www.airbus.com/en)** integration programs.
 - **Test development:** Developed test procedures and requirements for flight control systems.
 - **Systems integration:** Conducted integration testing and troubleshooting.
@@ -120,4 +122,4 @@ Earlier role: **Senior Systems Engineer** (05/21 – 02/22).
 
 ---
 
-_Last updated: November 15, 2026_
+_Last updated: December 14, 2026_

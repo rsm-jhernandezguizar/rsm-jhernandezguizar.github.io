@@ -1,40 +1,25 @@
 ---
-title: "The Fellowship of Unstructured Data"
-description: "NLP analysis of Dungeons & Dragons gameplay and storytelling"
+title: "D&D AI Assistant"
+description: "How we tested a rules assistant on 21 questions, from spell details to ambiguous situations at the table."
 image: /images/dungeons-and-dragons.jpg
 date: 2025-10-15
 author: Juan Hernández Guizar
 ---
 
-## Overview
+A player casts *Silence*. How far does the spell reach, how long does it last, and what does the player need to cast it? Our team built an assistant to help Dungeons & Dragons players answer questions like these without interrupting the game.
 
-An innovative application of natural language processing to analyze Dungeons & Dragons gameplay, exploring narrative patterns, character development, and storytelling dynamics through computational text analysis.
+::: {.callout-note title="Watch the recorded demo"}
+We took the live chatbot offline to avoid ongoing hosting costs. [Watch the team’s demo on YouTube](https://www.youtube.com/watch?v=Sip9krNIcF4) or [read the project report](https://rsm-jhernandezguizar.github.io/MGTA415_Unstructured_Fellowship/Final.html).
+:::
 
-### Project Highlights
+## How we tested it
 
-- **Unstructured Data Analysis**: Processing and analyzing free-form narrative text from D&D sessions
-- **NLP Techniques**: Topic modeling, sentiment analysis, and text classification
-- **Storytelling Insights**: Quantifying narrative patterns and character arcs
-- **Interactive Visualizations**: Dynamic exploration of campaign data and themes
+We used LangChain to retrieve relevant passages before generating a response, a technique known as retrieval-augmented generation (RAG). CrewAI coordinated specialized agents for tasks such as looking up rules and recalling lore.
 
-## Explore the Project
+Our [evaluation](https://rsm-jhernandezguizar.github.io/MGTA415_Unstructured_Fellowship/Final.html#chatbot-evaluation-criteria) covered seven categories with three prompts each. A spell lookup tests whether the assistant can find exact details. A question about a made-up creature tests whether the assistant challenges a false premise. We also tested questions that required combining several rules or interpreting an ambiguous request.
 
-The complete analysis, including methodology, visualizations, and findings, is available at:
+[See the evaluation results](https://rsm-jhernandezguizar.github.io/MGTA415_Unstructured_Fellowship/Final.html#chatbot-evaluation-graph)
 
-**[🎲 View The Fellowship of Unstructured Data Project](https://rsm-jhernandezguizar.github.io/MGTA415_Unstructured_Fellowship/)**
+## My contribution
 
-### Key Technologies
-
-- Natural Language Processing (NLP)
-- Python (NLTK, spaCy, transformers)
-- Topic modeling and text mining
-- Sentiment analysis
-- Interactive data visualization
-
-### Academic Context
-
-This project was developed as part of advanced analytics coursework, demonstrating the application of unstructured data analysis techniques to creative and unconventional datasets. It showcases how modern NLP methods can reveal patterns in narrative storytelling.
-
----
-
-*This project combines technical rigor with creative analysis, applying data science to the art of collaborative storytelling.*
+I updated the system architecture diagram and the [project roadmap](https://rsm-jhernandezguizar.github.io/MGTA415_Unstructured_Fellowship/Roadmap.html). The roadmap proposes ways to improve retrieval and reduce response times, including caching. Those ideas remain future work.

@@ -36,3 +36,28 @@ class PortfolioProjectsTest(unittest.TestCase):
                 self.assertIn('id="how-i-built-it"', page)
                 self.assertIn("Why I built it this way", page)
                 self.assertIn("I used AI assistance", page)
+
+    def test_public_project_links_and_search(self):
+        search = json.loads((DOCS / "search.json").read_text(encoding="utf-8"))
+        self.assertFalse(any("File_Conversion" in entry["href"] for entry in search))
+        self.assertTrue(any("Karlan" in entry["text"] for entry in search))
+        for project, link in (
+            ("dungeons-dragons-nlp", "https://www.youtube.com/watch?v=Sip9krNIcF4"),
+            ("spotify-group-project", "https://rsm-aburda.github.io/MGTA-452-Final-Project/findings.html"),
+        ):
+            route = f"portfolio/{project}/index.html"
+            page = (DOCS / route).read_text(encoding="utf-8")
+            self.assertIn(f'href="{link}"', page)
+            self.assertIn('id="my-contribution"', page)
+            self.assertTrue(any(entry["href"] == route for entry in search))
+
+    def test_current_resume_contact(self):
+        source = ROOT / "resume_files"
+        data = json.loads((source / "resume-content.json").read_text(encoding="utf-8"))
+        self.assertNotIn("phone", data)
+        for route in ("index.html", "Resume.html"):
+            page = (DOCS / route).read_text(encoding="utf-8")
+            self.assertIn(f'mailto:{data["email"]}', page)
+            self.assertNotIn("dash.blinq.me", page)
+        pdf = "Juan_Hernandez_Guizar_Resume.pdf"
+        self.assertEqual((source / pdf).read_bytes(), (DOCS / "resume_files" / pdf).read_bytes())

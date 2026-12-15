@@ -1,33 +1,5 @@
 [
   {
-    "objectID": "portfolio.html",
-    "href": "portfolio.html",
-    "title": "Portfolio",
-    "section": "",
-    "text": "Live projects: Crea Circuitos · 1% cada día\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCrea Circuitos\n\n\n\n\n\nA Spanish-language learning site for first projects in electronics, Arduino, and AI.\n\n\n\n\n\nNov 24, 2026\n\n\nJuan Hernández Guizar\n\n\n\n\n\n\n\n\n\n\n\n\n1% cada día\n\n\n\n\n\nA mobile-first web app for fitting short exercise sessions into a daily routine.\n\n\n\n\n\nNov 24, 2026\n\n\nJuan Hernández Guizar\n\n\n\n\n\n\n\n\n\n\n\n\nSpotify Music Recommendation Analysis\n\n\n\n\n\nMachine learning models for personalized music recommendations\n\n\n\n\n\nDec 10, 2025\n\n\nJuan Hernández Guizar\n\n\n\n\n\n\n\n\n\n\n\n\nThe Fellowship of Unstructured Data\n\n\n\n\n\nNLP analysis of Dungeons & Dragons gameplay and storytelling\n\n\n\n\n\nOct 15, 2025\n\n\nJuan Hernández Guizar\n\n\n\n\n\n\n\n\n\n\n\n\nBusiness Analytics Case Studies\n\n\n\n\n\nStatistical modeling and experimental design explorations\n\n\n\n\n\nJun 1, 2025\n\n\nJuan Hernández Guizar\n\n\n\n\n\n\n\n\n\n\n\n\nUC Merced Undergraduate Research & Projects\n\n\n\n\n\nMechanical engineering projects and research from undergraduate studies\n\n\n\n\n\nMay 1, 2018\n\n\nJuan Hernández Guizar\n\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "portfolio/spotify-group-project/index.html",
-    "href": "portfolio/spotify-group-project/index.html",
-    "title": "Spotify Music Recommendation Analysis",
-    "section": "",
-    "text": "This collaborative project explores music recommendation systems using Spotify data, applying advanced machine learning techniques to understand user preferences and improve playlist personalization.\n\n\n\nCollaborative Work: Group project showcasing teamwork and technical communication\nData-Driven Insights: Analysis of user listening patterns and music features\nMachine Learning: Implementation of recommendation algorithms\nInteractive Visualizations: Dynamic charts and dashboards for exploring results"
-  },
-  {
-    "objectID": "portfolio/spotify-group-project/index.html#overview",
-    "href": "portfolio/spotify-group-project/index.html#overview",
-    "title": "Spotify Music Recommendation Analysis",
-    "section": "",
-    "text": "This collaborative project explores music recommendation systems using Spotify data, applying advanced machine learning techniques to understand user preferences and improve playlist personalization.\n\n\n\nCollaborative Work: Group project showcasing teamwork and technical communication\nData-Driven Insights: Analysis of user listening patterns and music features\nMachine Learning: Implementation of recommendation algorithms\nInteractive Visualizations: Dynamic charts and dashboards for exploring results"
-  },
-  {
-    "objectID": "portfolio/spotify-group-project/index.html#view-full-project",
-    "href": "portfolio/spotify-group-project/index.html#view-full-project",
-    "title": "Spotify Music Recommendation Analysis",
-    "section": "View Full Project",
-    "text": "View Full Project\nThe complete analysis, including interactive visualizations and detailed methodology, is available at:\n🎵 View Spotify Project Website\n\nKey Technologies\n\nPython for data analysis and modeling\nMachine learning libraries (scikit-learn, etc.)\nInteractive visualization frameworks\nSpotify API integration\n\n\nThis project demonstrates collaborative analytics work and the application of machine learning to real-world recommendation systems."
-  },
-  {
     "objectID": "portfolio/uc-merced-projects/index.html",
     "href": "portfolio/uc-merced-projects/index.html",
     "title": "UC Merced Undergraduate Research & Projects",
@@ -133,55 +105,6 @@
     "text": "AirBnB Case Study\n\nIntroduction\nAirBnB is a popular platform for booking short-term rentals. In March 2017, students Annika Awad, Evan Lebo, and Anna Linden scraped of 40,000 Airbnb listings from New York City. The data include the following variables:\n\n\n\n\n\n\nVariable Definitions\n\n\n\n\n\n- `id` = unique ID number for each unit\n- `last_scraped` = date when information scraped\n- `host_since` = date when host first listed the unit on Airbnb\n- `days` = `last_scraped` - `host_since` = number of days the unit has been listed\n- `room_type` = Entire home/apt., Private room, or Shared room\n- `bathrooms` = number of bathrooms\n- `bedrooms` = number of bedrooms\n- `price` = price per night (dollars)\n- `number_of_reviews` = number of reviews for the unit on Airbnb\n- `review_scores_cleanliness` = a cleanliness score from reviews (1-10)\n- `review_scores_location` = a \"quality of location\" score from reviews (1-10)\n- `review_scores_value` = a \"quality of value\" score from reviews (1-10)\n- `instant_bookable` = \"t\" if instantly bookable, \"f\" if not\n\n\n\nWe treat number of reviews as a stand-in for bookings and begin by exploring the 40,628-listing Airbnb-NYC dataset (features include listing age days, room type, bedrooms, bathrooms, nightly price, review scores for cleanliness / location / value, and an instant-bookable flag).\n\nHandling missing values – 76 listings lack bedrooms, 160 lack bathrooms, and about 10,200 lack all three review-score variables.\nMost of those 10 k are listings with zero reviews (9,481 rows, ≈ 23 % of the data).\nWe drop any row with a missing predictor to keep modeling simple, which chiefly removes those zero-review listings and leaves 30,160 listings (all with ≥ 1 review).\nShould we keep the zero-review rows?\nIncluding them would preserve information on brand-new hosts but requires imputing their absent review scores or using a two-part model.\nFor this tutorial we exclude them, accepting a bit of bias in exchange for cleaner predictors; we flag that trade-off for future work.\nFeature transformations –\ninstant_bookable is recoded from 't'/'f' to 0 / 1.\nNightly price is extremely right-skewed, so we model log_price instead, which stabilises variance and gives a roughly bell-shaped histogram.\ndays remains in raw units (median ≈ 3 years; one outlier appears at 117 years!), and no further transforms are applied at this stage.\n\nNext, let’s inspect the distribution of our key variables:\n\n\n\n\n\n\n\n\n\nLeft plot: Distribution of the number of reviews per listing (for listings with ≥1 review). The histogram is extremely right-skewed. A large fraction of listings have only a handful of reviews – for example, the median is 8 reviews, and 75% have ≤26 reviews. A long tail of popular listings have many more reviews (the maximum in this subset is 421). This heavy-tailed count distribution suggests that modeling approaches for count data (like Poisson regression) or a log-transformation may be appropriate. Note: ~23% of listings had 0 reviews (not shown here, as they were dropped for modeling), indicating many very new or less-booked listings.\nRight plot: Distribution of nightly price, in USD (left), and distribution of log-transformed price (right) for NYC Airbnb listings. The raw price distribution is highly skewed with most listings in the $50–$200 range and a few extreme outliers (up to $10,000). We limited the x-axis to $500 in the left plot for clarity, but even within this range the mass is concentrated at lower prices. The log-scale (natural log) of price, shown on the right, is much more symmetric and bell-shaped. This confirms that a log transformation of price will likely make modeling easier: a unit change in log_price corresponds to a multiplicative change in actual price, and we expect a more linear relationship with outcome variables on that scale.\nWith the data cleaned and initial insights gathered, we proceed to model the number of reviews (as a proxy for bookings) using two approaches: Poisson regression for count data, and linear regression. The response variable will be the count of reviews. In the linear model, we will use a log transformation of reviews to account for skewness, whereas the Poisson model will use the count directly with a log link function.\n\n\nPoisson Model\nA log link makes each coefficient a multiplicative bump.\n\\[\n\\ell(\\beta)=\\sum_i\\Bigl(y_iX_i’\\beta-\\exp(X_i’\\beta)-\\ln(y_i!)\\Bigr)\n\\]\n\n\n================================================================================================\n                                   coef    std err          z      P&gt;|z|      [0.025      0.975]\n------------------------------------------------------------------------------------------------\nIntercept                        3.0166      0.019    156.966      0.000       2.979       3.054\nC(room_type)[T.Private room]     0.0874      0.003     25.854      0.000       0.081       0.094\nC(room_type)[T.Shared room]     -0.1033      0.009    -11.345      0.000      -0.121      -0.085\ndays                          5.056e-05   3.93e-07    128.807      0.000    4.98e-05    5.13e-05\nbedrooms                         0.0464      0.002     22.733      0.000       0.042       0.050\nbathrooms                       -0.1453      0.004    -38.805      0.000      -0.153      -0.138\nlog_price                        0.1309      0.003     45.347      0.000       0.125       0.137\nreview_scores_cleanliness        0.1088      0.001     72.531      0.000       0.106       0.112\nreview_scores_location          -0.0975      0.002    -58.982      0.000      -0.101      -0.094\nreview_scores_value             -0.0794      0.002    -43.513      0.000      -0.083      -0.076\ninstant                          0.3521      0.003    121.730      0.000       0.346       0.358\n================================================================================================\n\nIncidence-rate ratios (IRR)\n Intercept                       20.42\nC(room_type)[T.Private room]     1.09\nC(room_type)[T.Shared room]      0.90\ndays                             1.00\nbedrooms                         1.05\nbathrooms                        0.86\nlog_price                        1.14\nreview_scores_cleanliness        1.11\nreview_scores_location           0.91\nreview_scores_value              0.92\ninstant                          1.42\ndtype: float64\n\n\nAfter fitting the Poisson model we learn, in plain English, that switching on Instant Book is the single biggest lever: it lifts the expected review count by roughly 42 percent. A one-point bump in the cleanliness score nudges bookings up by about 11 percent, while each additional year on the platform adds a modest 1 to 2 percent of extra reviews. Bigger homes help at the margin—more bedrooms bring slightly more traffic—whereas adding bathrooms on top of the existing bedroom count appears to signal a pricier, slower-turnover property and nudges counts down. Price itself shows a small positive elasticity once value is controlled, and the classic room-type hierarchy (private &gt; entire place &gt; shared) persists but only at the ten-percent edge. In short, the Poisson coefficients translate into a story where convenience (Instant Book), visible quality (cleanliness), and sensible capacity win the day, while sheer luxury features do not automatically drive higher volume.\n\n\nLinear regression on log reviews\nWe now fit a linear regression model using the same set of predictors, to compare results and illustrate trade-offs. A direct linear model on the count of reviews would violate linearity and normality assumptions (since the outcome is non-negative and very skewed). Therefore, we use \\(\\log(\\text{number\\_of\\_reviews})\\) as the response. This means we are modeling the (natural) log of review count, which should yield coefficients that can be interpreted somewhat like elasticities (percent changes). Note that since we dropped zero-review listings, \\(\\log(\\text{reviews})\\) is defined (for 1 review, log = 0). Had we included zeros, we would need to add a small constant (e.g. log(review+1)) or use Tobit models, but we avoided that issue by excluding zeros earlier.\n\n\n================================================================================================\n                                   coef    std err          t      P&gt;|t|      [0.025      0.975]\n------------------------------------------------------------------------------------------------\nIntercept                        1.6229      0.126     12.857      0.000       1.375       1.870\nC(room_type)[T.Private room]    -0.0015      0.021     -0.071      0.944      -0.044       0.041\nC(room_type)[T.Shared room]     -0.0083      0.053     -0.157      0.875      -0.112       0.095\ndays                             0.0001   6.36e-06     18.050      0.000       0.000       0.000\nbedrooms                         0.0509      0.013      3.850      0.000       0.025       0.077\nbathrooms                       -0.1159      0.023     -5.069      0.000      -0.161      -0.071\nlog_price                        0.1509      0.019      8.158      0.000       0.115       0.187\nreview_scores_cleanliness        0.1364      0.009     15.003      0.000       0.119       0.154\nreview_scores_location          -0.1062      0.011     -9.629      0.000      -0.128      -0.085\nreview_scores_value             -0.0616      0.012     -5.141      0.000      -0.085      -0.038\ninstant                          0.3823      0.020     18.990      0.000       0.343       0.422\n================================================================================================\n\n\nThe linear model summary indicates an \\(R^2 = 0.036\\) (3.6%), meaning the predictors explain only a few percent of the variance in log-reviews. This is extremely low, highlighting that there is a lot of unexplained variability (no surprise given how many idiosyncratic factors affect a listing’s popularity). By contrast, the Poisson’s pseudo-\\(R^2\\) was much higher, but note that pseudo-\\(R^2\\) is not directly comparable to OLS \\(R^2\\) – they measure different things (deviance vs variance explained).\nQuick lift chart – turning coefficients into dollars\n\n\n\n\n\n\n\n\n\nAverage lift = 8.26 reviews over the period\n\n\nMost hosts could expect ~6–7 extra reviews (about +40 %) by flipping Instant Book on—substantial given the median listing only has 8.\n\n\nConclusion\nPutting everything together, hosts who activate Instant Book, keep their place immaculately clean, and offer a sensibly-sized listing at a price guests deem fair can expect materially more bookings—on the order of six to seven extra reviews (≈ 40 %) over the period analysed. Room-type differences are secondary, and charging a premium does not hurt as long as guests still feel the value is there. Because we removed zero-review rows, these insights apply to listings that have at least begun to attract guests; a full funnel analysis would model the “first-review” hurdle separately. Nonetheless, both the Poisson and log-linear models agree on the headline levers, giving us confidence that cleanliness and instant-booking convenience matter far more than whether the sofa faces north or the bath towels are monogrammed."
   },
   {
-    "objectID": "Resume.html",
-    "href": "Resume.html",
-    "title": "Juan Hernández Guizar",
-    "section": "",
-    "text": "Aerospace Systems Engineer | Digital Twins & MBSE\n jhernandezguizar@ucsd.edu |  LinkedIn"
-  },
-  {
-    "objectID": "Resume.html#juan-hernández-guizar",
-    "href": "Resume.html#juan-hernández-guizar",
-    "title": "Juan Hernández Guizar",
-    "section": "",
-    "text": "Aerospace Systems Engineer | Digital Twins & MBSE\n jhernandezguizar@ucsd.edu |  LinkedIn"
-  },
-  {
-    "objectID": "Resume.html#professional-summary",
-    "href": "Resume.html#professional-summary",
-    "title": "Juan Hernández Guizar",
-    "section": "Professional Summary",
-    "text": "Professional Summary\nJuan is an aerospace systems engineer and technical leader specializing in digital twins, model-based systems engineering (MBSE), and data-driven decision-making. His work at Blue Origin connects system architecture and engineering models to support advanced space programs. He combines a mechanical engineering background with graduate training in business analytics."
-  },
-  {
-    "objectID": "Resume.html#education",
-    "href": "Resume.html#education",
-    "title": "Juan Hernández Guizar",
-    "section": "Education",
-    "text": "Education\nUniversity of California, San Diego | San Diego, CA\nMaster of Science in Business Analytics | December 2025\n\nFocus: Statistical modeling, machine learning, experimental design, data visualization\nRelevant coursework: Advanced analytics, causal inference, optimization, database management\n\nUniversity of California, Merced | Merced, CA\nBachelor of Science in Mechanical Engineering | May 2018\n\nFocus: Systems design, thermodynamics, materials science"
-  },
-  {
-    "objectID": "Resume.html#professional-experience",
-    "href": "Resume.html#professional-experience",
-    "title": "Juan Hernández Guizar",
-    "section": "Professional Experience",
-    "text": "Professional Experience\n\nBlue Origin | 10/22 – Present\n\nDigital Twin Lead, Advanced Systems\nEl Segundo, CA\n\nEarlier roles: Aerospace Systems Engineer III (03/25 – 07/26); Aerospace Systems Engineer II (10/22 – 03/25).\n\nDigital transformation: Lead digital ecosystem initiatives for cislunar mission programs.\nMBSE: Develop and implement model-based systems engineering frameworks.\nSystems modeling: Support Blue Origin’s aerobrake technology through system models.\nCross-functional delivery: Collaborate with teams developing advanced space exploration systems.\nEngineering analytics: Apply data analysis to engineering workflows and decision-making.\n\n\n\nMercury Systems | 05/21 – 10/22\n\nSystems Engineering Manager\nTorrance, CA\n\nEarlier role: Senior Systems Engineer (05/21 – 02/22).\n\nTeam leadership: Managed 10 engineers across multiple aerospace defense programs.\nRequirements and verification: Oversaw systems requirements development, verification, and validation.\nProgram coordination: Worked with program management and customers to support delivery commitments.\nProcess improvement: Improved engineering workflows to support team efficiency and product quality.\nTechnical oversight: Led technical reviews and risk-mitigation activities.\n\n\n\nRockwell Collins | 05/18 – 05/21\n\nSystems Engineer\nCedar Rapids, IA · Now Collins Aerospace\n\n\nAgile delivery: Served as Scrum Master for development teams on commercial aviation platforms.\nAvionics verification: Served as test lead for Embraer and Airbus integration programs.\nTest development: Developed test procedures and requirements for flight control systems.\nSystems integration: Conducted integration testing and troubleshooting.\nInternational collaboration: Worked with teams across multiple time zones."
-  },
-  {
-    "objectID": "Resume.html#technical-skills",
-    "href": "Resume.html#technical-skills",
-    "title": "Juan Hernández Guizar",
-    "section": "Technical Skills",
-    "text": "Technical Skills\nProgramming & Data Analysis: Python, R, SQL, Jupyter, pandas, NumPy, scikit-learn\nAnalytics & Visualization: Tableau, Power BI, ggplot2, matplotlib, statistical modeling\nSystems Engineering: MBSE, SysML, requirements management, verification & validation\nTools & Platforms: Git, Quarto, VS Code, Jira, Confluence, Cameo Systems Modeler\nMethodologies: Agile/Scrum, experimental design, A/B testing, regression analysis, machine learning"
-  },
-  {
-    "objectID": "Resume.html#portfolio-highlights",
-    "href": "Resume.html#portfolio-highlights",
-    "title": "Juan Hernández Guizar",
-    "section": "Portfolio Highlights",
-    "text": "Portfolio Highlights\n\nBusiness Analytics Case Studies: Statistical modeling, experimental design, and quantitative analysis across fundraising optimization, consumer preference modeling, and market analysis\nMachine Learning Applications: Clustering, classification, natural language processing, and predictive modeling\nData Visualization: Interactive dashboards and reports for business decision-making\n\nView Full Portfolio →\n\n\n\nFor a downloadable version:\n\n  Download PDF Resume \n\n\nLast updated: November 15, 2026"
-  },
-  {
     "objectID": "archived-portfolio-items/clustering-classification/index.html",
     "href": "archived-portfolio-items/clustering-classification/index.html",
     "title": "Clustering & Classification Methods",
@@ -252,13 +175,6 @@
     "text": "6. Discussion\nIf we consider these results as if they came from a real conjoint study (i.e. not knowing the “true” simulation values), we can interpret the parameter estimates in practical terms. We observe that \\(\\beta_{\\text{Netflix}}\\) (approximately 0.94) is larger than \\(\\beta_{\\text{Prime}}\\) (about 0.50). This indicates that, on average, consumers in the study derive more utility from the Netflix brand than from Amazon Prime, with Hulu as the baseline (zero effect). In other words, Netflix is the most preferred streaming brand among the three, and Amazon Prime is also preferred to Hulu but less so than Netflix. The negative \\(\\beta_{\\text{Ads}} \\approx -0.73\\) confirms that including advertisements substantially lowers consumer utility compared to an ad-free experience. Similarly, \\(\\beta_{\\text{Price}}\\) is about -0.10, meaning higher price has a negative effect on choice probability (which makes intuitive sense – consumers prefer cheaper options, all else equal).\n\nIt is important to note that \\(\\beta_{\\text{Price}}\\) being negative is not only sensible, but we can also quantify its meaning: a one-unit increase in utility is equivalent to about $10 in price (since \\(1/0.10 = 10\\)). Therefore, the brand coefficient for Netflix (0.94) can be interpreted as Netflix providing roughly $9–$10 worth of added value to consumers relative to Hulu, and Prime’s brand value is about $5 relative to Hulu. Likewise, having ads (\\(\\beta_{\\text{Ads}} \\approx -0.73\\)) imposes a disutility roughly equivalent to $7–$8 per month in price. These insights are very useful for business decisions – for instance, they indicate how much more a company could potentially charge for a Netflix-branded service (or how much discount would be required to compensate for including ads).\nFinally, how would we extend this to a multi-level (random-parameter) model? In a multi-level or hierarchical Bayesian conjoint model, we acknowledge that different consumers may have different preference parameters. Instead of one \\(\\beta\\) vector for the whole population, we assume each individual \\(i\\) has their own \\(\\beta_i\\), drawn from a population distribution (for example, \\(\\beta_i \\sim \\mathcal{N}(\\mu, \\Sigma)\\)). To simulate data from such a model, we would first draw each respondent’s true part-worths from a specified distribution (with some mean and variance to represent preference heterogeneity), and then use those individual-level \\(\\beta_i\\) to simulate each person’s choices. To estimate a hierarchical model, we would need to introduce additional layers in our estimation procedure – essentially estimating both the individual-level \\(\\beta_i\\) for each respondent and the hyperparameters (like the mean vector \\(\\mu\\) and covariance \\(\\Sigma\\) of the population distribution). This could be done via hierarchical Bayesian methods (where we would add Gibbs sampling or more complex MCMC steps to sample each \\(\\beta_i\\) and the hyperparameters) or via simulated maximum likelihood (also known as a mixed logit approach). In essence, the key change is moving from a fixed-effects MNL (one common \\(\\beta\\) for all) to a random-effects MNL where each consumer has their own \\(\\beta\\) drawn from a higher-level distribution. This addition would capture the real-world preference heterogeneity we expect in conjoint analysis, at the cost of a more complex simulation and estimation process.\nIn this blog, we successfully implemented and compared maximum likelihood and Bayesian estimation for a multinomial logit conjoint model. Both approaches recovered the true part-worth parameters closely, reinforcing our understanding of MNL. From a business perspective, the results highlight clear patterns: brand matters (Netflix holds a strong advantage over competitors), ads are detrimental to user utility, and price sensitivity is significant. These findings imply that a streaming service can command a premium for a stronger brand or no-ad experience, whereas introducing ads or raising prices must be balanced against the substantial utility loss. By quantifying these trade-offs, conjoint analysis provides valuable guidance for product design and pricing strategy in the streaming industry."
   },
   {
-    "objectID": "Other/Assignment_1_Stuff/File_Conversion.html",
-    "href": "Other/Assignment_1_Stuff/File_Conversion.html",
-    "title": "Juan Hernández Guizar",
-    "section": "",
-    "text": "import pandas as pd\n\nkarlan_list_2007_csv = pd.read_stata(\"karlan_list_2007.dta\")\n\nkarlan_list_2007_csv.to_csv(\"karlan_list_2007_csv.csv\", index=False)"
-  },
-  {
     "objectID": "portfolio/business-analytics-studies/index.html",
     "href": "portfolio/business-analytics-studies/index.html",
     "title": "Business Analytics Case Studies",
@@ -292,27 +208,6 @@
     "title": "Crea Circuitos",
     "section": "",
     "text": "Visit Crea Circuitos · Watch the YouTube introduction"
-  },
-  {
-    "objectID": "portfolio/dungeons-dragons-nlp/index.html",
-    "href": "portfolio/dungeons-dragons-nlp/index.html",
-    "title": "The Fellowship of Unstructured Data",
-    "section": "",
-    "text": "An innovative application of natural language processing to analyze Dungeons & Dragons gameplay, exploring narrative patterns, character development, and storytelling dynamics through computational text analysis.\n\n\n\nUnstructured Data Analysis: Processing and analyzing free-form narrative text from D&D sessions\nNLP Techniques: Topic modeling, sentiment analysis, and text classification\nStorytelling Insights: Quantifying narrative patterns and character arcs\nInteractive Visualizations: Dynamic exploration of campaign data and themes"
-  },
-  {
-    "objectID": "portfolio/dungeons-dragons-nlp/index.html#overview",
-    "href": "portfolio/dungeons-dragons-nlp/index.html#overview",
-    "title": "The Fellowship of Unstructured Data",
-    "section": "",
-    "text": "An innovative application of natural language processing to analyze Dungeons & Dragons gameplay, exploring narrative patterns, character development, and storytelling dynamics through computational text analysis.\n\n\n\nUnstructured Data Analysis: Processing and analyzing free-form narrative text from D&D sessions\nNLP Techniques: Topic modeling, sentiment analysis, and text classification\nStorytelling Insights: Quantifying narrative patterns and character arcs\nInteractive Visualizations: Dynamic exploration of campaign data and themes"
-  },
-  {
-    "objectID": "portfolio/dungeons-dragons-nlp/index.html#explore-the-project",
-    "href": "portfolio/dungeons-dragons-nlp/index.html#explore-the-project",
-    "title": "The Fellowship of Unstructured Data",
-    "section": "Explore the Project",
-    "text": "Explore the Project\nThe complete analysis, including methodology, visualizations, and findings, is available at:\n🎲 View The Fellowship of Unstructured Data Project\n\nKey Technologies\n\nNatural Language Processing (NLP)\nPython (NLTK, spaCy, transformers)\nTopic modeling and text mining\nSentiment analysis\nInteractive data visualization\n\n\n\nAcademic Context\nThis project was developed as part of advanced analytics coursework, demonstrating the application of unstructured data analysis techniques to creative and unconventional datasets. It showcases how modern NLP methods can reveal patterns in narrative storytelling.\n\nThis project combines technical rigor with creative analysis, applying data science to the art of collaborative storytelling."
   },
   {
     "objectID": "portfolio/crea-circuitos-youtube/index.html#how-it-works",
@@ -354,7 +249,7 @@
     "href": "index.html#intro",
     "title": "Juan Hernández Guizar.",
     "section": "",
-    "text": "JHG.\n      \n      \n        HomeProjectsAboutRésumé\n        Contact \n      \n    \n    \n      Aerospace systems engineer\n      Juan Hernández Guizar.\n      I lead digital twin initiatives at Blue Origin. I use systems models and data to help engineering teams make decisions.\n      \n        Explore my work \n        View résumé \n      \n    \n    Orbital sunrise   /   NASA · ISS063-E-058598"
+    "text": "JHG.\n      \n      \n        HomeProjectsAboutRésumé\n        Contact \n      \n    \n    \n      Aerospace systems engineer\n      Juan Hernández Guizar.\n      I lead digital twin and model-based systems engineering initiatives at Blue Origin. I use systems models and data to help engineering teams make decisions.\n      \n        Explore my work \n        View résumé \n      \n    \n    Orbital sunrise   /   NASA · ISS063-E-058598"
   },
   {
     "objectID": "index.html#projects",
@@ -368,6 +263,104 @@
     "href": "index.html#about",
     "title": "Juan Hernández Guizar.",
     "section": "About me",
-    "text": "About me\n      I earned a B.S. in mechanical engineering at UC Merced in 2018 and an M.S. in business analytics at UC San Diego in 2025. I also build tools in Spanish to help people try electronics for the first time.\n    \n    \n      Experience\n      2022 — PresentBlue OriginDigital Twin Lead, Advanced Systems · El Segundo, CAPreviously Aerospace Systems Engineer II and III.\n      2021 — 2022Mercury SystemsSystems Engineering Manager · Torrance, CAManaged 10 engineers. Previously Senior Systems Engineer.\n      2018 — 2021Rockwell CollinsSystems Engineer · Cedar Rapids, IAScrum Master and test lead for Embraer and Airbus platforms."
+    "text": "About me\n      I earned a B.S. in mechanical engineering at UC Merced in 2018 and an M.S. in business analytics at UC San Diego in 2025. I also build tools in Spanish to help people try electronics for the first time.\n    \n    \n      Experience\n      2022 — PresentBlue OriginDigital Twin Lead, Advanced Systems · El Segundo, CAPromoted from Aerospace Systems Engineer II to III and then IV (Senior).\n      2021 — 2022Mercury SystemsSystems Engineering Manager · Torrance, CAManaged 10 engineers. Previously Senior Systems Engineer.\n      2018 — 2021Rockwell CollinsSystems Engineer · Cedar Rapids, IAScrum Master and test lead for Embraer and Airbus platforms."
+  },
+  {
+    "objectID": "Resume.html",
+    "href": "Resume.html",
+    "title": "Juan Hernández Guizar",
+    "section": "",
+    "text": "Aerospace Systems Engineer | Digital Twins & MBSE\n juanhg.email@gmail.com |  LinkedIn"
+  },
+  {
+    "objectID": "Resume.html#juan-hernández-guizar",
+    "href": "Resume.html#juan-hernández-guizar",
+    "title": "Juan Hernández Guizar",
+    "section": "",
+    "text": "Aerospace Systems Engineer | Digital Twins & MBSE\n juanhg.email@gmail.com |  LinkedIn"
+  },
+  {
+    "objectID": "Resume.html#professional-summary",
+    "href": "Resume.html#professional-summary",
+    "title": "Juan Hernández Guizar",
+    "section": "Professional Summary",
+    "text": "Professional Summary\nJuan is an aerospace systems engineer and technical leader specializing in digital twins, model-based systems engineering (MBSE), and data-driven decision-making. His work at Blue Origin connects system architecture and engineering models to support advanced space programs. He combines a mechanical engineering background with graduate training in business analytics."
+  },
+  {
+    "objectID": "Resume.html#education",
+    "href": "Resume.html#education",
+    "title": "Juan Hernández Guizar",
+    "section": "Education",
+    "text": "Education\nUniversity of California, San Diego | San Diego, CA\nMaster of Science in Business Analytics | December 2025\n\nFocus: Statistical modeling, machine learning, experimental design, data visualization\nRelevant coursework: Advanced analytics, causal inference, optimization, database management\n\nUniversity of California, Merced | Merced, CA\nBachelor of Science in Mechanical Engineering | May 2018\n\nFocus: Systems design, thermodynamics, materials science"
+  },
+  {
+    "objectID": "Resume.html#professional-experience",
+    "href": "Resume.html#professional-experience",
+    "title": "Juan Hernández Guizar",
+    "section": "Professional Experience",
+    "text": "Professional Experience\n\nBlue Origin | 10/22 – Present\n\nDigital Twin Lead, Advanced Systems\nEl Segundo, CA\n\nEngineering level — Aerospace Systems Engineer IV (Senior)\nEarlier roles: Aerospace Systems Engineer III (03/25 – 07/26); Aerospace Systems Engineer II (10/22 – 03/25).\n\nDigital twins: Lead digital twin initiatives for advanced space programs.\nMBSE: Develop and implement model-based systems engineering frameworks.\nSystems modeling: Connect system architecture to engineering models to support design decisions.\nCross-functional delivery: Collaborate with teams developing advanced space exploration systems.\nEngineering analytics: Apply data analysis to engineering workflows and decision-making.\n\n\n\nMercury Systems | 05/21 – 10/22\n\nSystems Engineering Manager\nTorrance, CA\n\nEarlier role: Senior Systems Engineer (05/21 – 02/22).\n\nTeam leadership: Managed 10 engineers across multiple aerospace programs.\nRequirements and verification: Oversaw systems requirements development, verification, and validation.\nProgram coordination: Worked with program management and customers to support delivery commitments.\nProcess improvement: Improved engineering workflows to support team efficiency and product quality.\nTechnical oversight: Led technical reviews and risk-mitigation activities.\n\n\n\nRockwell Collins | 05/18 – 05/21\n\nSystems Engineer\nCedar Rapids, IA · Now Collins Aerospace\n\n\nAgile delivery: Served as Scrum Master for avionics development teams.\nAvionics verification: Served as test lead for Embraer and Airbus integration programs.\nTest development: Developed test procedures and requirements for flight control systems.\nSystems integration: Conducted integration testing and troubleshooting.\nInternational collaboration: Worked with teams across multiple time zones."
+  },
+  {
+    "objectID": "Resume.html#technical-skills",
+    "href": "Resume.html#technical-skills",
+    "title": "Juan Hernández Guizar",
+    "section": "Technical Skills",
+    "text": "Technical Skills\nProgramming & Data Analysis: Python, R, SQL, Jupyter, pandas, NumPy, scikit-learn\nAnalytics & Visualization: Tableau, Power BI, ggplot2, matplotlib, statistical modeling\nSystems Engineering: MBSE, SysML, requirements management, verification & validation\nTools & Platforms: Git, Quarto, VS Code, Jira, Confluence, Cameo Systems Modeler\nMethodologies: Agile/Scrum, experimental design, A/B testing, regression analysis, machine learning"
+  },
+  {
+    "objectID": "Resume.html#portfolio-highlights",
+    "href": "Resume.html#portfolio-highlights",
+    "title": "Juan Hernández Guizar",
+    "section": "Portfolio Highlights",
+    "text": "Portfolio Highlights\n\nBusiness Analytics Case Studies: Statistical modeling, experimental design, and quantitative analysis across fundraising optimization, consumer preference modeling, and market analysis\nMachine Learning Applications: Clustering, classification, natural language processing, and predictive modeling\nData Visualization: Interactive dashboards and reports for business decision-making\n\nView Full Portfolio →\n\n\n\nFor a downloadable version:\n\n  Download PDF Resume \n\n\nLast updated: December 14, 2026"
+  },
+  {
+    "objectID": "portfolio/dungeons-dragons-nlp/index.html",
+    "href": "portfolio/dungeons-dragons-nlp/index.html",
+    "title": "D&D AI Assistant",
+    "section": "",
+    "text": "A player casts Silence. How far does the spell reach, how long does it last, and what does the player need to cast it? Our team built an assistant to help Dungeons & Dragons players answer questions like these without interrupting the game."
+  },
+  {
+    "objectID": "portfolio/dungeons-dragons-nlp/index.html#how-we-tested-it",
+    "href": "portfolio/dungeons-dragons-nlp/index.html#how-we-tested-it",
+    "title": "D&D AI Assistant",
+    "section": "How we tested it",
+    "text": "How we tested it\nWe used LangChain to retrieve relevant passages before generating a response, a technique known as retrieval-augmented generation (RAG). CrewAI coordinated specialized agents for tasks such as looking up rules and recalling lore.\nOur evaluation covered seven categories with three prompts each. A spell lookup tests whether the assistant can find exact details. A question about a made-up creature tests whether the assistant challenges a false premise. We also tested questions that required combining several rules or interpreting an ambiguous request.\nSee the evaluation results"
+  },
+  {
+    "objectID": "portfolio/dungeons-dragons-nlp/index.html#my-contribution",
+    "href": "portfolio/dungeons-dragons-nlp/index.html#my-contribution",
+    "title": "D&D AI Assistant",
+    "section": "My contribution",
+    "text": "My contribution\nI updated the system architecture diagram and the project roadmap. The roadmap proposes ways to improve retrieval and reduce response times, including caching. Those ideas remain future work."
+  },
+  {
+    "objectID": "portfolio/spotify-group-project/index.html",
+    "href": "portfolio/spotify-group-project/index.html",
+    "title": "Spotify Music Trends & Predictive Analytics",
+    "section": "",
+    "text": "Our team studied how the sound of Spotify’s Top 50 changed over time. We compared audio features across the United States and Mexico and checked how closely our model’s predictions tracked the observed values."
+  },
+  {
+    "objectID": "portfolio/spotify-group-project/index.html#what-we-found",
+    "href": "portfolio/spotify-group-project/index.html#what-we-found",
+    "title": "Spotify Music Trends & Predictive Analytics",
+    "section": "What we found",
+    "text": "What we found\nThe model tracked danceability and energy closely. It tended to smooth out sudden swings in tempo and valence, a measure of how positive a track sounds. Looking at the peaks and dips revealed errors that were easy to miss when looking at the overall trend.\nCompare predicted and observed values · Explore the team’s findings"
+  },
+  {
+    "objectID": "portfolio/spotify-group-project/index.html#my-contribution",
+    "href": "portfolio/spotify-group-project/index.html#my-contribution",
+    "title": "Spotify Music Trends & Predictive Analytics",
+    "section": "My contribution",
+    "text": "My contribution\nFor SpotifyTop50, I wrote a Python script to collect Top 50 data from Spotify’s API and set up a GitHub Actions workflow to save daily snapshots as CSV files. The project also used historical data from Kaggle. The scheduled collection has since been turned off.\nRead about the data sources"
+  },
+  {
+    "objectID": "portfolio.html",
+    "href": "portfolio.html",
+    "title": "Portfolio",
+    "section": "",
+    "text": "Live projects: Crea Circuitos · 1% cada día\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCrea Circuitos\n\n\n\n\n\nA Spanish-language learning site for first projects in electronics, Arduino, and AI.\n\n\n\n\n\nNov 24, 2026\n\n\nJuan Hernández Guizar\n\n\n\n\n\n\n\n\n\n\n\n\n1% cada día\n\n\n\n\n\nA mobile-first web app for fitting short exercise sessions into a daily routine.\n\n\n\n\n\nNov 24, 2026\n\n\nJuan Hernández Guizar\n\n\n\n\n\n\n\n\n\n\n\n\nSpotify Music Trends & Predictive Analytics\n\n\n\n\n\nWhat did our model miss when it predicted tempo and mood in Spotify’s Top 50?\n\n\n\n\n\nDec 10, 2025\n\n\nJuan Hernández Guizar\n\n\n\n\n\n\n\n\n\n\n\n\nD&D AI Assistant\n\n\n\n\n\nHow we tested a rules assistant on 21 questions, from spell details to ambiguous situations at the table.\n\n\n\n\n\nOct 15, 2025\n\n\nJuan Hernández Guizar\n\n\n\n\n\n\n\n\n\n\n\n\nBusiness Analytics Case Studies\n\n\n\n\n\nStatistical modeling and experimental design explorations\n\n\n\n\n\nJun 1, 2025\n\n\nJuan Hernández Guizar\n\n\n\n\n\n\n\n\n\n\n\n\nUC Merced Undergraduate Research & Projects\n\n\n\n\n\nMechanical engineering projects and research from undergraduate studies\n\n\n\n\n\nMay 1, 2018\n\n\nJuan Hernández Guizar\n\n\n\n\n\n\nNo matching items"
   }
 ]

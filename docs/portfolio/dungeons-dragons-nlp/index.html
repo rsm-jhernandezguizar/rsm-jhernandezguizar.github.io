@@ -2,15 +2,15 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.7.5">
+<meta name="generator" content="quarto-1.6.43">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="author" content="Juan Hernández Guizar">
 <meta name="dcterms.date" content="2025-10-15">
-<meta name="description" content="NLP analysis of Dungeons &amp; Dragons gameplay and storytelling">
+<meta name="description" content="How we tested a rules assistant on 21 questions, from spell details to ambiguous situations at the table.">
 
-<title>The Fellowship of Unstructured Data – Juan Hernández Guizar</title>
+<title>D&amp;D AI Assistant – Juan Hernández Guizar</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -39,10 +39,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-ff4371ef257df69894857e99c6ad0d06.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-d4d76bf8491c20bad77d141916dc28e1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-f735cf07a6910d811a1cbb5bbbcb55bb.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-6bd9cfa162949bde0a231f530c97869d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -72,7 +72,7 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 
 
-<link rel="stylesheet" href="../../styles.css">
+<link rel="stylesheet" href="../../styles.5c1623bfe2c0.css">
 </head>
 
 <body class="nav-fixed">
@@ -120,15 +120,8 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#overview" id="toc-overview" class="nav-link active" data-scroll-target="#overview">Overview</a>
-  <ul class="collapse">
-  <li><a href="#project-highlights" id="toc-project-highlights" class="nav-link" data-scroll-target="#project-highlights">Project Highlights</a></li>
-  </ul></li>
-  <li><a href="#explore-the-project" id="toc-explore-the-project" class="nav-link" data-scroll-target="#explore-the-project">Explore the Project</a>
-  <ul class="collapse">
-  <li><a href="#key-technologies" id="toc-key-technologies" class="nav-link" data-scroll-target="#key-technologies">Key Technologies</a></li>
-  <li><a href="#academic-context" id="toc-academic-context" class="nav-link" data-scroll-target="#academic-context">Academic Context</a></li>
-  </ul></li>
+  <li><a href="#how-we-tested-it" id="toc-how-we-tested-it" class="nav-link active" data-scroll-target="#how-we-tested-it">How we tested it</a></li>
+  <li><a href="#my-contribution" id="toc-my-contribution" class="nav-link" data-scroll-target="#my-contribution">My contribution</a></li>
   </ul>
 </nav>
     </div>
@@ -137,12 +130,12 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">The Fellowship of Unstructured Data</h1>
+<h1 class="title">D&amp;D AI Assistant</h1>
 </div>
 
 <div>
   <div class="description">
-    NLP analysis of Dungeons &amp; Dragons gameplay and storytelling
+    How we tested a rules assistant on 21 questions, from spell details to ambiguous situations at the table.
   </div>
 </div>
 
@@ -171,41 +164,31 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="overview" class="level2">
-<h2 class="anchored" data-anchor-id="overview">Overview</h2>
-<p>An innovative application of natural language processing to analyze Dungeons &amp; Dragons gameplay, exploring narrative patterns, character development, and storytelling dynamics through computational text analysis.</p>
-<section id="project-highlights" class="level3">
-<h3 class="anchored" data-anchor-id="project-highlights">Project Highlights</h3>
-<ul>
-<li><strong>Unstructured Data Analysis</strong>: Processing and analyzing free-form narrative text from D&amp;D sessions</li>
-<li><strong>NLP Techniques</strong>: Topic modeling, sentiment analysis, and text classification</li>
-<li><strong>Storytelling Insights</strong>: Quantifying narrative patterns and character arcs</li>
-<li><strong>Interactive Visualizations</strong>: Dynamic exploration of campaign data and themes</li>
-</ul>
+<p>A player casts <em>Silence</em>. How far does the spell reach, how long does it last, and what does the player need to cast it? Our team built an assistant to help Dungeons &amp; Dragons players answer questions like these without interrupting the game.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Watch the recorded demo">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Watch the recorded demo
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>We took the live chatbot offline to avoid ongoing hosting costs. <a href="https://www.youtube.com/watch?v=Sip9krNIcF4">Watch the team’s demo on YouTube</a> or <a href="https://rsm-jhernandezguizar.github.io/MGTA415_Unstructured_Fellowship/Final.html">read the project report</a>.</p>
+</div>
+</div>
+<section id="how-we-tested-it" class="level2">
+<h2 class="anchored" data-anchor-id="how-we-tested-it">How we tested it</h2>
+<p>We used LangChain to retrieve relevant passages before generating a response, a technique known as retrieval-augmented generation (RAG). CrewAI coordinated specialized agents for tasks such as looking up rules and recalling lore.</p>
+<p>Our <a href="https://rsm-jhernandezguizar.github.io/MGTA415_Unstructured_Fellowship/Final.html#chatbot-evaluation-criteria">evaluation</a> covered seven categories with three prompts each. A spell lookup tests whether the assistant can find exact details. A question about a made-up creature tests whether the assistant challenges a false premise. We also tested questions that required combining several rules or interpreting an ambiguous request.</p>
+<p><a href="https://rsm-jhernandezguizar.github.io/MGTA415_Unstructured_Fellowship/Final.html#chatbot-evaluation-graph">See the evaluation results</a></p>
 </section>
-</section>
-<section id="explore-the-project" class="level2">
-<h2 class="anchored" data-anchor-id="explore-the-project">Explore the Project</h2>
-<p>The complete analysis, including methodology, visualizations, and findings, is available at:</p>
-<p><strong><a href="https://rsm-jhernandezguizar.github.io/MGTA415_Unstructured_Fellowship/">🎲 View The Fellowship of Unstructured Data Project</a></strong></p>
-<section id="key-technologies" class="level3">
-<h3 class="anchored" data-anchor-id="key-technologies">Key Technologies</h3>
-<ul>
-<li>Natural Language Processing (NLP)</li>
-<li>Python (NLTK, spaCy, transformers)</li>
-<li>Topic modeling and text mining</li>
-<li>Sentiment analysis</li>
-<li>Interactive data visualization</li>
-</ul>
-</section>
-<section id="academic-context" class="level3">
-<h3 class="anchored" data-anchor-id="academic-context">Academic Context</h3>
-<p>This project was developed as part of advanced analytics coursework, demonstrating the application of unstructured data analysis techniques to creative and unconventional datasets. It showcases how modern NLP methods can reveal patterns in narrative storytelling.</p>
-<hr>
-<p><em>This project combines technical rigor with creative analysis, applying data science to the art of collaborative storytelling.</em></p>
+<section id="my-contribution" class="level2">
+<h2 class="anchored" data-anchor-id="my-contribution">My contribution</h2>
+<p>I updated the system architecture diagram and the <a href="https://rsm-jhernandezguizar.github.io/MGTA415_Unstructured_Fellowship/Roadmap.html">project roadmap</a>. The roadmap proposes ways to improve retrieval and reduce response times, including caching. Those ideas remain future work.</p>
 
 
-</section>
 </section>
 
 </main> <!-- /main -->
