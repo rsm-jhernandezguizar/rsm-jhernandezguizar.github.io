@@ -132,9 +132,11 @@ def make_story(data):
     story.append(HRFlowable(width="100%", thickness=0.5, color=colors.black))
     contacts = Table([[
         para(escape(data["location"])),
+        para(f'<link href="{escape(data["portfolio"], quote=True)}" color="#155777">'
+             f'{escape(data["portfolio"].split("://")[-1].rstrip("/"))}</link>'),
         para(f'<link href="mailto:{escape(data["email"], quote=True)}">'
              f'{escape(data["email"])}</link>', RIGHT),
-    ]], colWidths=[CONTENT_WIDTH / 2] * 2)
+    ]], colWidths=[150, CONTENT_WIDTH - 320, 170])
     contacts.setStyle(TABLE_STYLE)
     story.append(contacts)
     story.extend(section("EXPERIENCE"))
@@ -203,7 +205,7 @@ def build(output, font_dir=None):
     }
     if data["linkedin_label"] not in text or "linkedin.com/" in text.lower():
         raise ValueError("Use a short, visible LinkedIn label in the header.")
-    if not {data["linkedin"], "mailto:" + data["email"]}.issubset(links):
+    if not {data["portfolio"], data["linkedin"], "mailto:" + data["email"]}.issubset(links):
         raise ValueError("Check the résumé contact links.")
     company_dates = compact_dates(data["blue_origin"]["company_dates"])
     for expected in (data["blue_origin"]["role"], data["blue_origin"]["level"], company_dates):

@@ -217,55 +217,6 @@
     "text": "How I built it\n\nWhy I built it this way\nI wanted to make it easier to keep an exercise routine on busy days. Starting with today’s session keeps the next step clear, and manual logging means a workout can count even when I didn’t follow the plan. The name reflects that intent: build consistency through small steps, not a promise of a measurable daily gain.\n\n\nImplementation and AI assistance\nI chose an installable web app so I could use it from my phone without distributing it through an app store.\n\nReact keeps the interface in step with changes: starting a timed session, logging an exercise, or editing the weekly plan updates what the user sees. Components let me reuse controls across those screens.\nTypeScript gives exercise definitions, workout records, and weekly plans explicit shapes. It catches mismatched fields during development, before a change reaches the app. It does not validate stored data by itself.\nVite and GitLab Pages separate the build from hosting. Vite supports local development and packages the browser assets; GitLab Pages serves the result without an application server for the interface.\n\nWithout a connected account, IndexedDB stores records in the browser. A service worker caches the interface so it can reopen offline after an initial online load.\nI used AI assistance to refine the exercise flow, implement features, and develop checks for behavior such as manual logging. The AI supported development; it does not choose the workouts.\nThe public link opens the interface, not my account or exercise history."
   },
   {
-    "objectID": "Resume.html",
-    "href": "Resume.html",
-    "title": "Juan Hernández Guizar",
-    "section": "",
-    "text": "Aerospace Systems Engineer | Digital Twins & MBSE\n juanhg.email@gmail.com |  LinkedIn"
-  },
-  {
-    "objectID": "Resume.html#juan-hernández-guizar",
-    "href": "Resume.html#juan-hernández-guizar",
-    "title": "Juan Hernández Guizar",
-    "section": "",
-    "text": "Aerospace Systems Engineer | Digital Twins & MBSE\n juanhg.email@gmail.com |  LinkedIn"
-  },
-  {
-    "objectID": "Resume.html#professional-summary",
-    "href": "Resume.html#professional-summary",
-    "title": "Juan Hernández Guizar",
-    "section": "Professional Summary",
-    "text": "Professional Summary\nJuan is an aerospace systems engineer and technical leader specializing in digital twins, model-based systems engineering (MBSE), and data-driven decision-making. His work at Blue Origin connects system architecture and engineering models to support advanced space programs. He combines a mechanical engineering background with graduate training in business analytics."
-  },
-  {
-    "objectID": "Resume.html#education",
-    "href": "Resume.html#education",
-    "title": "Juan Hernández Guizar",
-    "section": "Education",
-    "text": "Education\nUniversity of California, San Diego | San Diego, CA\nMaster of Science in Business Analytics | December 2025\n\nFocus: Statistical modeling, machine learning, experimental design, data visualization\nRelevant coursework: Advanced analytics, causal inference, optimization, database management\n\nUniversity of California, Merced | Merced, CA\nBachelor of Science in Mechanical Engineering | May 2018\n\nFocus: Systems design, thermodynamics, materials science"
-  },
-  {
-    "objectID": "Resume.html#professional-experience",
-    "href": "Resume.html#professional-experience",
-    "title": "Juan Hernández Guizar",
-    "section": "Professional Experience",
-    "text": "Professional Experience\n\nBlue Origin | 10/22 – Present\n\nDigital Twin Lead, Advanced Systems\nEl Segundo, CA\n\nEngineering level — Aerospace Systems Engineer IV (Senior)\nEarlier roles: Aerospace Systems Engineer III (03/25 – 07/26); Aerospace Systems Engineer II (10/22 – 03/25).\n\nDigital twins: Lead digital twin initiatives for advanced space programs.\nMBSE: Develop and implement model-based systems engineering frameworks.\nSystems modeling: Connect system architecture to engineering models to support design decisions.\nCross-functional delivery: Collaborate with teams developing advanced space exploration systems.\nEngineering analytics: Apply data analysis to engineering workflows and decision-making.\n\n\n\nMercury Systems | 05/21 – 10/22\n\nSystems Engineering Manager\nTorrance, CA\n\nEarlier role: Senior Systems Engineer (05/21 – 02/22).\n\nTeam leadership: Managed 10 engineers across multiple aerospace programs.\nRequirements and verification: Oversaw systems requirements development, verification, and validation.\nProgram coordination: Worked with program management and customers to support delivery commitments.\nProcess improvement: Improved engineering workflows to support team efficiency and product quality.\nTechnical oversight: Led technical reviews and risk-mitigation activities.\n\n\n\nRockwell Collins | 05/18 – 05/21\n\nSystems Engineer\nCedar Rapids, IA · Now Collins Aerospace\n\n\nAgile delivery: Served as Scrum Master for avionics development teams.\nAvionics verification: Served as test lead for Embraer and Airbus integration programs.\nTest development: Developed test procedures and requirements for flight control systems.\nSystems integration: Conducted integration testing and troubleshooting.\nInternational collaboration: Worked with teams across multiple time zones."
-  },
-  {
-    "objectID": "Resume.html#technical-skills",
-    "href": "Resume.html#technical-skills",
-    "title": "Juan Hernández Guizar",
-    "section": "Technical Skills",
-    "text": "Technical Skills\nProgramming & Data Analysis: Python, R, SQL, Jupyter, pandas, NumPy, scikit-learn\nAnalytics & Visualization: Tableau, Power BI, ggplot2, matplotlib, statistical modeling\nSystems Engineering: MBSE, SysML, requirements management, verification & validation\nTools & Platforms: Git, Quarto, VS Code, Jira, Confluence, Cameo Systems Modeler\nMethodologies: Agile/Scrum, experimental design, A/B testing, regression analysis, machine learning"
-  },
-  {
-    "objectID": "Resume.html#portfolio-highlights",
-    "href": "Resume.html#portfolio-highlights",
-    "title": "Juan Hernández Guizar",
-    "section": "Portfolio Highlights",
-    "text": "Portfolio Highlights\n\nBusiness Analytics Case Studies: Statistical modeling, experimental design, and quantitative analysis across fundraising optimization, consumer preference modeling, and market analysis\nMachine Learning Applications: Clustering, classification, natural language processing, and predictive modeling\nData Visualization: Interactive dashboards and reports for business decision-making\n\nView Full Portfolio →\n\n\n\nFor a downloadable version:\n\n  Download PDF Resume \n\n\nLast updated: December 14, 2026"
-  },
-  {
     "objectID": "index.html#intro",
     "href": "index.html#intro",
     "title": "Juan Hernández Guizar.",
@@ -343,38 +294,80 @@
     "text": "Key Skills Demonstrated\n\nStatistical Modeling: Regression analysis, generalized linear models, Bayesian methods\nExperimental Design: A/B testing, causal inference, randomized controlled trials\nMachine Learning: Clustering, classification, model selection and validation\nProgramming: Python (pandas, scikit-learn, statsmodels, matplotlib)\nBusiness Application: Translating analytical findings into actionable insights\n\n\nThese case studies represent comprehensive analytical work completed as part of graduate-level business analytics training, demonstrating both technical depth and practical business acumen."
   },
   {
-    "objectID": "portfolio/spotify-group-project/index.html",
-    "href": "portfolio/spotify-group-project/index.html",
-    "title": "Spotify Music Trends & Predictive Analytics",
+    "objectID": "Resume.html",
+    "href": "Resume.html",
+    "title": "Juan Hernández Guizar",
     "section": "",
-    "text": "Can audio features distinguish a charting song from a comparison track? Our team explored Spotify’s Top 50 in the United States and Mexico. I developed the predictive analysis for the U.S. data and presented my models to the team and the class.\nExplore Spotify Predictive Analytics · View the notebook directly"
+    "text": "Aerospace Systems Engineer · Digital Twins & MBSE\n  \n    juanhg.email@gmail.com\n    LinkedIn\n     Download PDF\n  \n  rsm-jhernandezguizar.github.io"
   },
   {
-    "objectID": "portfolio/spotify-group-project/index.html#my-contribution",
-    "href": "portfolio/spotify-group-project/index.html#my-contribution",
-    "title": "Spotify Music Trends & Predictive Analytics",
-    "section": "My contribution",
-    "text": "My contribution\nI wrote a Python script to collect data from Spotify’s API and used GitHub Actions to save daily snapshots as CSV files. The daily collection has since stopped."
+    "objectID": "Resume.html#professional-summary",
+    "href": "Resume.html#professional-summary",
+    "title": "Juan Hernández Guizar",
+    "section": "Professional Summary",
+    "text": "Professional Summary\nJuan is an aerospace systems engineer and technical leader specializing in digital twins, model-based systems engineering (MBSE), and data-driven decision-making. His work at Blue Origin connects system architecture and engineering models to support advanced space programs. He combines a mechanical engineering background with graduate training in business analytics."
   },
   {
-    "objectID": "portfolio/spotify-group-project/index.html#where-the-data-came-from",
-    "href": "portfolio/spotify-group-project/index.html#where-the-data-came-from",
-    "title": "Spotify Music Trends & Predictive Analytics",
-    "section": "Where the data came from",
-    "text": "Where the data came from\nThe team gathered ten years of monthly Top 50 audio features from Kaggle and economic indicators such as unemployment and inflation from FRED. For the classifier, I used U.S. chart data from October 29 to November 26, 2024.\nI trained a logistic regression model using seven audio features, including tempo, energy and danceability. The chart observations were real. Because the dataset included only charting tracks, I simulated the comparison group."
+    "objectID": "Resume.html#education",
+    "href": "Resume.html#education",
+    "title": "Juan Hernández Guizar",
+    "section": "Education",
+    "text": "Education\nUniversity of California, San Diego | San Diego, CA\nMaster of Science in Business Analytics | December 2025\n\nFocus: Statistical modeling, machine learning, experimental design, data visualization\nRelevant coursework: Advanced analytics, causal inference, optimization, database management\n\nUniversity of California, Merced | Merced, CA\nBachelor of Science in Mechanical Engineering | May 2018\n\nFocus: Systems design, thermodynamics, materials science"
   },
   {
-    "objectID": "portfolio/spotify-group-project/index.html#what-the-test-showed",
-    "href": "portfolio/spotify-group-project/index.html#what-the-test-showed",
-    "title": "Spotify Music Trends & Predictive Analytics",
-    "section": "What the test showed",
-    "text": "What the test showed\nThe classifier correctly identified 361 of 363 real Top 50 observations. It also labeled 13 simulated examples as Top 50 tracks.\n\nClassification results for 726 validation examples\n\n\nData source\nPredicted Top 50\nPredicted outside Top 50\n\n\n\n\nReal Top 50\n361\n2\n\n\nSimulated\n13\n350\n\n\n\nThis test measures how well the model separated chart observations from the simulated group. To test whether it could identify future hits, I would need real songs from outside the chart and a later period reserved for testing.\nRead about the data sources · Explore the team’s findings"
+    "objectID": "Resume.html#professional-experience",
+    "href": "Resume.html#professional-experience",
+    "title": "Juan Hernández Guizar",
+    "section": "Professional Experience",
+    "text": "Professional Experience\n\nBlue Origin | 10/22 – Present\n\nDigital Twin Lead, Advanced Systems\nEl Segundo, CA\n\nEngineering level — Aerospace Systems Engineer IV (Senior)\nEarlier roles: Aerospace Systems Engineer III (03/25 – 07/26); Aerospace Systems Engineer II (10/22 – 03/25).\n\nDigital twins: Lead digital twin initiatives for advanced space programs. Reported savings from enterprise digital ecosystem work range from $750,000 to over $2 million per quarter.\nMBSE: Lead model-based systems engineering for Blue Origin’s aerobrake, using Cameo to connect system architecture, interfaces and safety analyses.\nHiring: Serve as a Bar Raiser and lead hiring teams through interview preparation and candidate debriefs.\nCross-functional delivery: Collaborate with teams developing advanced space exploration systems.\nEngineering analytics: Apply data analysis to engineering workflows and decision-making.\n\n\n\nMercury Systems | 05/21 – 10/22\n\nSystems Engineering Manager\nTorrance, CA\n\nEarlier role: Senior Systems Engineer (05/21 – 02/22).\n\nTeam leadership: Managed 10 engineers supporting three aerospace programs with budgets of $30 million, $40 million and $10 million.\nRequirements and verification: Oversaw systems requirements development, verification, and validation.\nProgram coordination: Worked with program management and customers to support delivery commitments.\nProcess improvement: Improved engineering workflows to support team efficiency and product quality.\nTechnical oversight: Led technical reviews and risk-mitigation activities.\n\n\n\nRockwell Collins | 05/18 – 05/21\n\nSystems Engineer\nCedar Rapids, IA · Now Collins Aerospace\n\n\nAgile delivery: Served as Scrum Master for avionics development teams.\nAvionics verification: Served as test lead for Embraer C-390 and Airbus C-295 integration programs.\nTest development: Developed test procedures and requirements for flight control systems.\nSystems integration: Conducted integration testing and troubleshooting.\nInternational collaboration: Worked with teams across multiple time zones."
+  },
+  {
+    "objectID": "Resume.html#technical-skills",
+    "href": "Resume.html#technical-skills",
+    "title": "Juan Hernández Guizar",
+    "section": "Technical Skills",
+    "text": "Technical Skills\nProgramming & Data Analysis: Python, R, SQL, Jupyter, pandas, NumPy, scikit-learn\nAnalytics & Visualization: Tableau, Power BI, ggplot2, matplotlib, statistical modeling\nSystems Engineering: MBSE, SysML, requirements management, verification & validation\nTools & Platforms: Git, Quarto, VS Code, Jira, Confluence, Cameo Systems Modeler\nMethodologies: Agile/Scrum, experimental design, A/B testing, regression analysis, machine learning"
+  },
+  {
+    "objectID": "Resume.html#portfolio-highlights",
+    "href": "Resume.html#portfolio-highlights",
+    "title": "Juan Hernández Guizar",
+    "section": "Portfolio Highlights",
+    "text": "Portfolio Highlights\n\nBusiness Analytics Case Studies: Statistical modeling, experimental design, and quantitative analysis across fundraising optimization, consumer preference modeling, and market analysis\nMachine Learning Applications: Clustering, classification, natural language processing, and predictive modeling\nData Visualization: Interactive dashboards and reports for business decision-making\n\nView Full Portfolio →\n\nLast updated: December 14, 2026"
   },
   {
     "objectID": "portfolio.html",
     "href": "portfolio.html",
     "title": "Portfolio",
     "section": "",
-    "text": "Live projects: Crea Circuitos · 1% cada día\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCrea Circuitos\n\n\n\n\n\nA Spanish-language learning site for first projects in electronics, Arduino, and AI.\n\n\n\n\n\nNov 24, 2026\n\n\nJuan Hernández Guizar\n\n\n\n\n\n\n\n\n\n\n\n\n1% cada día\n\n\n\n\n\nA mobile-first web app for fitting short exercise sessions into a daily routine.\n\n\n\n\n\nNov 24, 2026\n\n\nJuan Hernández Guizar\n\n\n\n\n\n\n\n\n\n\n\n\nSpotify Music Trends & Predictive Analytics\n\n\n\n\n\nI built and presented a classifier that compared Spotify Top 50 tracks with simulated examples.\n\n\n\n\n\nDec 10, 2025\n\n\nJuan Hernández Guizar\n\n\n\n\n\n\n\n\n\n\n\n\nD&D AI Assistant\n\n\n\n\n\nI designed the system architecture and set the team’s goals for a Dungeons & Dragons assistant.\n\n\n\n\n\nOct 15, 2025\n\n\nJuan Hernández Guizar\n\n\n\n\n\n\n\n\n\n\n\n\nBusiness Analytics Case Studies\n\n\n\n\n\nStatistical modeling and experimental design explorations\n\n\n\n\n\nJun 1, 2025\n\n\nJuan Hernández Guizar\n\n\n\n\n\n\n\n\n\n\n\n\nUC Merced Undergraduate Research & Projects\n\n\n\n\n\nMechanical engineering projects and research from undergraduate studies\n\n\n\n\n\nMay 1, 2018\n\n\nJuan Hernández Guizar\n\n\n\n\n\n\nNo matching items"
+    "text": "Live projects: Crea Circuitos · 1% cada día\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCrea Circuitos\n\n\n\n\n\nA Spanish-language learning site for first projects in electronics, Arduino, and AI.\n\n\n\n\n\nNov 24, 2026\n\n\nJuan Hernández Guizar\n\n\n\n\n\n\n\n\n\n\n\n\n1% cada día\n\n\n\n\n\nA mobile-first web app for fitting short exercise sessions into a daily routine.\n\n\n\n\n\nNov 24, 2026\n\n\nJuan Hernández Guizar\n\n\n\n\n\n\n\n\n\n\n\n\nSpotify Music Trends & Predictive Analytics\n\n\n\n\n\nA closer look at tempo, energy and danceability in a month of Spotify chart data.\n\n\n\n\n\nDec 10, 2025\n\n\nJuan Hernández Guizar\n\n\n\n\n\n\n\n\n\n\n\n\nD&D AI Assistant\n\n\n\n\n\nI designed the system architecture and set the team’s goals for a Dungeons & Dragons assistant.\n\n\n\n\n\nOct 15, 2025\n\n\nJuan Hernández Guizar\n\n\n\n\n\n\n\n\n\n\n\n\nBusiness Analytics Case Studies\n\n\n\n\n\nStatistical modeling and experimental design explorations\n\n\n\n\n\nJun 1, 2025\n\n\nJuan Hernández Guizar\n\n\n\n\n\n\n\n\n\n\n\n\nUC Merced Undergraduate Research & Projects\n\n\n\n\n\nMechanical engineering projects and research from undergraduate studies\n\n\n\n\n\nMay 1, 2018\n\n\nJuan Hernández Guizar\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "portfolio/spotify-group-project/index.html",
+    "href": "portfolio/spotify-group-project/index.html",
+    "title": "Spotify Music Trends & Predictive Analytics",
+    "section": "",
+    "text": "What do Spotify’s most popular songs have in common? Our team compared the Top 50 in the U.S. and Mexico. I analyzed the U.S. data and presented my findings to the team and our class.\nExplore the team’s analysis"
+  },
+  {
+    "objectID": "portfolio/spotify-group-project/index.html#my-contribution",
+    "href": "portfolio/spotify-group-project/index.html#my-contribution",
+    "title": "Spotify Music Trends & Predictive Analytics",
+    "section": "My contribution",
+    "text": "My contribution\nI wrote a Python script to collect chart data from Spotify’s API and set up GitHub Actions to save a daily snapshot. The team also gathered historical music data from Kaggle and economic indicators from FRED.\nI compared how often songs and artists appeared on each country’s chart. For the U.S. analysis, I used daily data from October 29 to November 26, 2024."
+  },
+  {
+    "objectID": "portfolio/spotify-group-project/index.html#what-i-tested",
+    "href": "portfolio/spotify-group-project/index.html#what-i-tested",
+    "title": "Spotify Music Trends & Predictive Analytics",
+    "section": "What I tested",
+    "text": "What I tested\nI ran a linear regression during the project. The published notebook documents a different question. Could a model use seven audio features to tell two groups of songs apart? I used logistic regression because each example belonged to one of two groups.\nOne group contained real Top 50 entries. We lacked comparable data for songs outside the chart, so I created a second group by simulating their audio features."
+  },
+  {
+    "objectID": "portfolio/spotify-group-project/index.html#what-the-results-mean",
+    "href": "portfolio/spotify-group-project/index.html#what-the-results-mean",
+    "title": "Spotify Music Trends & Predictive Analytics",
+    "section": "What the results mean",
+    "text": "What the results mean\nThe model correctly identified 361 of the 363 real chart entries in the validation set. It also mistook 13 simulated examples for chart entries.\n\nClassification results for 726 validation examples\n\n\nData source\nPredicted Top 50\nPredicted outside Top 50\n\n\n\n\nReal Top 50\n361\n2\n\n\nSimulated\n13\n350\n\n\n\nThe model may have learned patterns in how I generated the examples. To find out whether it could predict a future hit, I’d test it on real songs released later, including songs that never reached the Top 50.\nRead about the data sources · Explore the team’s findings"
   }
 ]

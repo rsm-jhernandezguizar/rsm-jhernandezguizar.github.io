@@ -15,9 +15,10 @@
     "level_start": "07/2026",
     "earlier_roles": "Earlier roles: Aerospace Systems Engineer III (03/2025 - 07/2026); Aerospace Systems Engineer II (10/2022 - 03/2025).",
     "bullets": [
-      "Lead digital twin and model-based systems engineering (MBSE) initiatives for advanced space programs.",
-      "Connect system architecture to engineering models in Cameo to help teams evaluate design decisions.",
-      "Apply data analysis to engineering workflows and work with teams across disciplines."
+      "Lead digital twin initiatives for advanced space programs. Reported savings from enterprise digital ecosystem work range from $750,000 to over $2 million per quarter.",
+      "Lead MBSE for Blue Origin’s aerobrake, modeling system architecture, interfaces and safety analyses in Cameo.",
+      "Develop AI applications for the Advanced Concepts &amp; Enterprise Engineering team.",
+      "Serve as a Bar Raiser and lead hiring teams through interview preparation and candidate debriefs."
     ]
   },
   "experience": [
@@ -27,7 +28,7 @@
       "location": "Torrance, CA",
       "dates": "05/2021 - 10/2022",
       "bullets": [
-        "Managed a team of 10 engineers across multiple aerospace programs.",
+        "Led a team of 10 direct reports supporting systems engineering scope in the Aviation Mission Common Server ($30M), JARVIS ($40M), and L-3 Helmet Mounted / Degraded Visual Environment ($10M) programs.",
         "Oversaw requirements development, verification and validation. Led technical reviews and coordinated delivery with program managers and customers.",
         "Automated updates between scheduling and project management tools to reduce meetings."
       ],
@@ -39,17 +40,17 @@
       "location": "Cedar Rapids, IA",
       "dates": "05/2018 - 05/2021",
       "bullets": [
-        "Served as test lead for Embraer and Airbus integration programs and as Scrum Master for avionics teams.",
+        "Test lead, Scrum Master, Cost Account Manager, and systems engineer for <link href=\"https://www.embraer.com/\" color=\"#35677a\"><u>Embraer C-390</u></link> and <link href=\"https://www.airbus.com/en\" color=\"#35677a\"><u>Airbus C-295</u></link> platforms.",
         "Developed flight control requirements and test procedures. Worked with international teams to troubleshoot integration issues."
       ]
     },
     {
       "role": "Mechanical Engineer Intern",
       "company": "Northrop Grumman",
-      "location": "Missouri",
+      "location": "Whiteman Air Force Base, MO",
       "dates": "10/2017 - 12/2017",
       "bullets": [
-        "Used Dassault Systèmes CATIA for mechanical engineering work."
+        "Performed classified survivability upgrades to the B-2 Spirit Bomber using Dassault Systèmes CATIA."
       ]
     },
     {
@@ -58,7 +59,7 @@
       "location": "Cedar Rapids, IA",
       "dates": "06/2016 - 10/2017",
       "bullets": [
-        "Tested system requirements in the Systems Integration Laboratory."
+        "Tested 500+ system requirements in the Systems Integration Laboratory (SIL) for the Embraer C-390 aircraft."
       ]
     }
   ],
@@ -99,5 +100,6 @@
         "Chapter Outreach Chair &amp; Treasurer: The Society of Hispanic Professional Engineers (SHPE)"
       ]
     }
-  ]
+  ],
+  "portfolio": "https://rsm-jhernandezguizar.github.io/"
 }

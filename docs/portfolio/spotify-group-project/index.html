@@ -8,7 +8,7 @@
 
 <meta name="author" content="Juan Hernández Guizar">
 <meta name="dcterms.date" content="2025-12-10">
-<meta name="description" content="I built and presented a classifier that compared Spotify Top 50 tracks with simulated examples.">
+<meta name="description" content="A closer look at tempo, energy and danceability in a month of Spotify chart data.">
 
 <title>Spotify Music Trends &amp; Predictive Analytics – Juan Hernández Guizar</title>
 <style>
@@ -72,7 +72,7 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 
 
-<link rel="stylesheet" href="../../styles.5c1623bfe2c0.css">
+<link rel="stylesheet" href="../../styles.da06e50a0b36.css">
 </head>
 
 <body class="nav-fixed">
@@ -121,8 +121,8 @@ ul.task-list li input[type="checkbox"] {
    
   <ul>
   <li><a href="#my-contribution" id="toc-my-contribution" class="nav-link active" data-scroll-target="#my-contribution">My contribution</a></li>
-  <li><a href="#where-the-data-came-from" id="toc-where-the-data-came-from" class="nav-link" data-scroll-target="#where-the-data-came-from">Where the data came from</a></li>
-  <li><a href="#what-the-test-showed" id="toc-what-the-test-showed" class="nav-link" data-scroll-target="#what-the-test-showed">What the test showed</a></li>
+  <li><a href="#what-i-tested" id="toc-what-i-tested" class="nav-link" data-scroll-target="#what-i-tested">What I tested</a></li>
+  <li><a href="#what-the-results-mean" id="toc-what-the-results-mean" class="nav-link" data-scroll-target="#what-the-results-mean">What the results mean</a></li>
   </ul>
 </nav>
     </div>
@@ -136,7 +136,7 @@ ul.task-list li input[type="checkbox"] {
 
 <div>
   <div class="description">
-    I built and presented a classifier that compared Spotify Top 50 tracks with simulated examples.
+    A closer look at tempo, energy and danceability in a month of Spotify chart data.
   </div>
 </div>
 
@@ -165,20 +165,21 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>Can audio features distinguish a charting song from a comparison track? Our team explored Spotify’s Top 50 in the United States and Mexico. I developed the predictive analysis for the U.S. data and presented my models to the team and the class.</p>
-<p><a href="https://rsm-aburda.github.io/MGTA-452-Final-Project/spotify-top-50.html">Explore Spotify Predictive Analytics</a> · <a href="https://rsm-aburda.github.io/MGTA-452-Final-Project/Predictive_Model%20(1).html">View the notebook directly</a></p>
+<p>What do Spotify’s most popular songs have in common? Our team compared the Top 50 in the U.S. and Mexico. I analyzed the U.S. data and presented my findings to the team and our class.</p>
+<p><a href="https://rsm-aburda.github.io/MGTA-452-Final-Project/spotify-top-50.html">Explore the team’s analysis</a></p>
 <section id="my-contribution" class="level2">
 <h2 class="anchored" data-anchor-id="my-contribution">My contribution</h2>
-<p>I wrote a Python script to collect data from Spotify’s API and used GitHub Actions to save daily snapshots as CSV files. The daily collection has since stopped.</p>
+<p>I wrote a Python script to collect chart data from Spotify’s API and set up GitHub Actions to save a daily snapshot. The team also gathered historical music data from Kaggle and economic indicators from FRED.</p>
+<p>I compared how often songs and artists appeared on each country’s chart. For the U.S. analysis, I used daily data from October 29 to November 26, 2024.</p>
 </section>
-<section id="where-the-data-came-from" class="level2">
-<h2 class="anchored" data-anchor-id="where-the-data-came-from">Where the data came from</h2>
-<p>The team gathered ten years of monthly Top 50 audio features from Kaggle and economic indicators such as unemployment and inflation from FRED. For the classifier, I used U.S. chart data from October 29 to November 26, 2024.</p>
-<p>I trained a logistic regression model using seven audio features, including tempo, energy and danceability. The chart observations were real. Because the dataset included only charting tracks, I simulated the comparison group.</p>
+<section id="what-i-tested" class="level2">
+<h2 class="anchored" data-anchor-id="what-i-tested">What I tested</h2>
+<p>I ran a linear regression during the project. The <a href="https://rsm-aburda.github.io/MGTA-452-Final-Project/Predictive_Model%20(1).html">published notebook</a> documents a different question. Could a model use seven audio features to tell two groups of songs apart? I used <strong>logistic regression</strong> because each example belonged to one of two groups.</p>
+<p>One group contained real Top 50 entries. We lacked comparable data for songs outside the chart, so I created a second group by simulating their audio features.</p>
 </section>
-<section id="what-the-test-showed" class="level2">
-<h2 class="anchored" data-anchor-id="what-the-test-showed">What the test showed</h2>
-<p>The classifier correctly identified 361 of 363 real Top 50 observations. It also labeled 13 simulated examples as Top 50 tracks.</p>
+<section id="what-the-results-mean" class="level2">
+<h2 class="anchored" data-anchor-id="what-the-results-mean">What the results mean</h2>
+<p>The model correctly identified 361 of the 363 real chart entries in the validation set. It also mistook 13 simulated examples for chart entries.</p>
 <table class="caption-top table">
 <caption>Classification results for 726 validation examples</caption>
 <thead>
@@ -201,7 +202,7 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
-<p>This test measures how well the model separated chart observations from the simulated group. To test whether it could identify future hits, I would need real songs from outside the chart and a later period reserved for testing.</p>
+<p>The model may have learned patterns in how I generated the examples. To find out whether it could predict a future hit, I’d test it on real songs released later, including songs that never reached the Top 50.</p>
 <p><a href="https://rsm-aburda.github.io/MGTA-452-Final-Project/project-data.html">Read about the data sources</a> · <a href="https://rsm-aburda.github.io/MGTA-452-Final-Project/findings.html">Explore the team’s findings</a></p>
 
 

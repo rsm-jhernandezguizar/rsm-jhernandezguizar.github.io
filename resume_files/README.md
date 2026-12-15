@@ -9,7 +9,7 @@ The current downloadable file is `Juan_Hernandez_Guizar_Resume.pdf`. The Decembe
 3. From the repository root, run `python scripts/build_resume_pdf.py`.
 4. Render and visually inspect the resulting one-page PDF before committing it.
 
-The generator creates `output/pdf/Juan_Hernandez_Guizar_Resume.pdf` and copies the candidate to the source and `docs/` download paths. Review it before publishing. The HTML résumé remains in `Resume.qmd`; keep its title and download link aligned when making changes. The public PDF adds internships and affiliations. Keep personal phone numbers, internal program details, budgets and unverified impact figures out of both current versions.
+The generator creates `output/pdf/Juan_Hernandez_Guizar_Resume.pdf` and copies the candidate to the source and `docs/` download paths. Review it before publishing. The HTML résumé remains in `Resume.qmd`; keep its title and download link aligned when making changes. The public PDF adds internships and affiliations. The draft retains author-approved experience and program figures from the previous public résumé. Verify how savings were measured before release. Keep personal phone numbers and work email out of both versions.
 
 ## Revision evidence
 

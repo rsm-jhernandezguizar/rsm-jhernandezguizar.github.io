@@ -1,7 +1,7 @@
 /* css styles */
 
-/* 
-Set the space-themed background from Unsplash 
+/*
+Set the space-themed background from Unsplash
 body {
     background-image: url('https://images.unsplash.com/photo-1610878180933-c3ce17c02471?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80');
     background-size: cover;
@@ -108,4 +108,46 @@ main strong > a {
 
 .home-experience-entry > p:last-child {
     margin-bottom: 0;
+}
+
+/* Résumé masthead and print contact line. */
+main:has(.resume-heading) #title-block-header {
+    border-top: 3px solid #155777;
+    padding-top: 1.1rem;
+    margin: 1rem 0 .35rem;
+}
+main:has(.resume-heading) h1 {
+    color: #1b263b;
+    font-size: clamp(1.85rem, 4vw, 2.4rem);
+    letter-spacing: -0.035em;
+    margin: 0 0 .35rem;
+}
+.resume-heading p {
+    color: #43576c;
+    margin: 0 0 .9rem;
+}
+.resume-links {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: .5rem 1.25rem;
+    font-size: .95rem;
+}
+.resume-links a {
+    color: #155777;
+    text-underline-offset: .2em;
+}
+.resume-pdf {
+    margin-left: auto;
+    white-space: nowrap;
+}
+.resume-pdf i { margin-right: .2rem; }
+.resume-print { display: none; }
+@media (max-width: 600px) {
+    .resume-links a:first-child { flex-basis: 100%; }
+    .resume-pdf { margin-left: 0; }
+}
+@media print {
+    .resume-pdf { display: none; }
+    .resume-print { display: block; }
 }
