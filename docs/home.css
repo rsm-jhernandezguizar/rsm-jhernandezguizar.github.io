@@ -359,6 +359,15 @@ body {
   font-size: .95rem;
   margin-block: .5rem;
 }
+.j-site .j-programs summary {
+  color: var(--link);
+  cursor: pointer;
+  width: fit-content;
+  padding-block: .35rem;
+}
+.j-site .j-programs summary:hover {
+  text-decoration: underline;
+}
 .j-path div {
   padding: 17px 0;
   border-bottom: 1px solid var(--edge);

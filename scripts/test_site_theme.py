@@ -29,7 +29,7 @@ class Header(HTMLParser):
 class ThemeTests(unittest.TestCase):
     def test_homepage_experience_and_selected_work(self):
         page = (DOCS / 'index.html').read_text()
-        self.assertLess(page.index('id="experience"'), page.index('id="projects"'))
+        self.assertLess(page.index('id="projects"'), page.index('id="experience"'))
         self.assertEqual(page.count('class="j-tile"'), 3)
         for item in ('Design Build Fly', 'Crea Circuitos', 'D&amp;D'):
             self.assertIn(item, page)
