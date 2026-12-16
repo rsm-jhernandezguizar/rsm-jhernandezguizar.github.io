@@ -6,9 +6,9 @@ date: 2025-12-10
 author: Juan Hernández Guizar
 ---
 
-What do songs in Spotify’s Top 50 have in common? Our team compared the U.S. and Mexican charts to see whether those patterns could help us predict which songs would make the list next.
+What do songs in Spotify’s Top 50 have in common? Our team compared the U.S. and Mexican charts. I tested whether features like tempo and energy could help identify songs on the U.S. chart.
 
-I analyzed the U.S. charts and presented my findings to our team and class.
+I presented my findings to our team and class.
 
 [Explore the team’s analysis](https://rsm-jhernandezguizar.github.io/MGTA-452-Final-Project/spotify-top-50.html)
 
@@ -20,22 +20,26 @@ I compared how often songs and artists appeared on each country’s chart. For t
 
 ## What I tested
 
-I tried linear regression to explore whether a song would reach the U.S. Top 50. The outcome had only two possibilities, in or out, so **logistic regression** was a natural fit for the [classification experiment](https://rsm-jhernandezguizar.github.io/MGTA-452-Final-Project/Predictive_Model%20(1).html). I used seven audio features, including tempo, energy and danceability.
+**The U.S. Top 50 entries came from Spotify.** We didn’t have matching data for songs outside the chart, so I built a comparison group in Python.
 
-We had real chart entries but lacked comparable data for songs outside the Top 50. I simulated audio features for the second group so I could test the model.
+For each example, Python randomly picked values for seven audio features, including tempo, energy and danceability. For instance, it might pair a tempo of 110 beats per minute with low energy. The numbers in this group didn’t come from real songs.
+
+I first tried linear regression. I then used **logistic regression** for the [classification experiment](https://rsm-jhernandezguizar.github.io/MGTA-452-Final-Project/Predictive_Model%20(1).html) to see if the model could tell the real chart entries from the examples I created.
 
 ## What the results mean
 
-The model correctly identified 361 of the 363 real chart entries in the validation set. It also mistook 13 simulated examples for chart entries.
+I tested the model on 363 real chart entries and 363 examples generated in Python.
 
-| Data source | Predicted Top 50 | Predicted outside Top 50 |
+| Group | Top 50 | Outside Top 50 |
 |:-------------------|---------------:|----------------------:|
-| Real Top 50 | 361 | 2 |
-| Simulated | 13 | 350 |
+| Real chart entries | 361 | 2 |
+| Python examples | 13 | 350 |
 
-: Classification results for 726 validation examples
+: How the model classified each group
 
-The model may have picked up clues from how I simulated the comparison group. To test whether it can predict future hits, I’d make predictions for a new set of real songs, then check which ones actually reached the Top 50.
+The model recognized 361 of the 363 real chart entries. It may have learned to spot the random combinations that Python created. **This test doesn’t tell us whether the model can predict a future hit.**
+
+The next step would be to make predictions for newly released songs and track which ones reach the Top 50.
 
 [Meet the team](https://rsm-jhernandezguizar.github.io/MGTA-452-Final-Project/team.html) · [Read about the data sources](https://rsm-jhernandezguizar.github.io/MGTA-452-Final-Project/project-data.html) · [Explore the team’s findings](https://rsm-jhernandezguizar.github.io/MGTA-452-Final-Project/findings.html)
 

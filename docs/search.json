@@ -347,7 +347,7 @@
     "href": "portfolio/spotify-group-project/index.html",
     "title": "Spotify Music Trends & Predictive Analytics",
     "section": "",
-    "text": "What do songs in Spotify’s Top 50 have in common? Our team compared the U.S. and Mexican charts to see whether those patterns could help us predict which songs would make the list next.\nI analyzed the U.S. charts and presented my findings to our team and class.\nExplore the team’s analysis"
+    "text": "What do songs in Spotify’s Top 50 have in common? Our team compared the U.S. and Mexican charts. I tested whether features like tempo and energy could help identify songs on the U.S. chart.\nI presented my findings to our team and class.\nExplore the team’s analysis"
   },
   {
     "objectID": "portfolio/spotify-group-project/index.html#my-contribution",
@@ -361,13 +361,13 @@
     "href": "portfolio/spotify-group-project/index.html#what-i-tested",
     "title": "Spotify Music Trends & Predictive Analytics",
     "section": "What I tested",
-    "text": "What I tested\nI tried linear regression to explore whether a song would reach the U.S. Top 50. The outcome had only two possibilities, in or out, so logistic regression was a natural fit for the classification experiment. I used seven audio features, including tempo, energy and danceability.\nWe had real chart entries but lacked comparable data for songs outside the Top 50. I simulated audio features for the second group so I could test the model."
+    "text": "What I tested\nThe U.S. Top 50 entries came from Spotify. We didn’t have matching data for songs outside the chart, so I built a comparison group in Python.\nFor each example, Python randomly picked values for seven audio features, including tempo, energy and danceability. For instance, it might pair a tempo of 110 beats per minute with low energy. The numbers in this group didn’t come from real songs.\nI first tried linear regression. I then used logistic regression for the classification experiment to see if the model could tell the real chart entries from the examples I created."
   },
   {
     "objectID": "portfolio/spotify-group-project/index.html#what-the-results-mean",
     "href": "portfolio/spotify-group-project/index.html#what-the-results-mean",
     "title": "Spotify Music Trends & Predictive Analytics",
     "section": "What the results mean",
-    "text": "What the results mean\nThe model correctly identified 361 of the 363 real chart entries in the validation set. It also mistook 13 simulated examples for chart entries.\n\nClassification results for 726 validation examples\n\n\nData source\nPredicted Top 50\nPredicted outside Top 50\n\n\n\n\nReal Top 50\n361\n2\n\n\nSimulated\n13\n350\n\n\n\nThe model may have picked up clues from how I simulated the comparison group. To test whether it can predict future hits, I’d make predictions for a new set of real songs, then check which ones actually reached the Top 50.\nMeet the team · Read about the data sources · Explore the team’s findings\nView the project and its contributors on GitHub"
+    "text": "What the results mean\nI tested the model on 363 real chart entries and 363 examples generated in Python.\n\nHow the model classified each group\n\n\nGroup\nTop 50\nOutside Top 50\n\n\n\n\nReal chart entries\n361\n2\n\n\nPython examples\n13\n350\n\n\n\nThe model recognized 361 of the 363 real chart entries. It may have learned to spot the random combinations that Python created. This test doesn’t tell us whether the model can predict a future hit.\nThe next step would be to make predictions for newly released songs and track which ones reach the Top 50.\nMeet the team · Read about the data sources · Explore the team’s findings\nView the project and its contributors on GitHub"
   }
 ]

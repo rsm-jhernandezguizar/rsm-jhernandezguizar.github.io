@@ -132,6 +132,10 @@ body.nav-fixed .navbar {
   min-height: 44px;
 }
 @media (min-width: 992px) {
+  /* Keep the About shortcut in the collapsed menu. */
+  #navbarCollapse .nav-item:has(> a[href$="#about"]) {
+    display: none;
+  }
   #navbarCollapse .navbar-nav {
     align-items: center;
     gap: 3.1vw;

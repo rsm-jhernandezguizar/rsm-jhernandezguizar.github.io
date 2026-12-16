@@ -21,7 +21,7 @@ resources:
       <a href="#home" class="j-mark" aria-label="Home">JHG<span>.</span></a>
       <button class="j-menu" aria-expanded="false" aria-controls="jhg-nav" aria-label="Menu" hidden><i class="bi bi-list" aria-hidden="true"></i></button>
       <nav id="jhg-nav" aria-label="Main">
-        <a href="#home">Home</a><a href="#experience">Experience</a><a href="portfolio.html">Projects</a><a href="#about">About</a><a href="Resume.html">Résumé</a>
+        <a href="#home">Home</a><a href="#experience">Experience</a><a href="portfolio.html">Projects</a><a class="about-shortcut" href="#about">About</a><a href="Resume.html">Résumé</a>
         <a href="#contact" class="j-connect">Contact <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
       </nav>
     </header>

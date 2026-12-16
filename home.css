@@ -389,6 +389,12 @@ body {
   color: #fff;
   padding: 4.2cqw var(--pad);
 }
+/* About sits beside Experience until the homepage stacks on small screens. */
+@container (width > 700px) {
+  .j-site nav .about-shortcut {
+    display: none;
+  }
+}
 @container (max-width:700px) {
   .j-site {
     --pad: 6cqw;
