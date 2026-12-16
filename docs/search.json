@@ -179,14 +179,14 @@
     "href": "portfolio/crea-circuitos-youtube/index.html",
     "title": "Crea Circuitos",
     "section": "",
-    "text": "Visit Crea Circuitos · Watch the YouTube introduction"
+    "text": "When I was learning electronics, I found few resources in Spanish. I started Crea Circuitos to give other beginners the lessons I wish I’d had.\nVisit Crea Circuitos · Watch the YouTube introduction"
   },
   {
     "objectID": "portfolio/crea-circuitos-youtube/index.html#how-it-works",
     "href": "portfolio/crea-circuitos-youtube/index.html#how-it-works",
     "title": "Crea Circuitos",
     "section": "How it works",
-    "text": "How it works\nI started Crea Circuitos on YouTube and expanded it into a learning site for Spanish-speaking beginners. Each resource sets out the prerequisites, shows what to expect, and gives learners something they can try on their own.\nThe virtual LED lab is a starting point: learners can turn a light on and off in their browser, observe the difference between an input and an output, and follow a short visual walkthrough. It is a conceptual demonstration and does not require hardware or simulate an electrical circuit.\nLearners can then try two rules for the same button or practice checking an AI answer against a source."
+    "text": "How it works\nCrea Circuitos began as a YouTube channel and grew into a learning site for Spanish-speaking beginners. Each resource sets out the prerequisites, shows what to expect, and gives learners something they can try on their own.\nThe virtual LED lab is a starting point: learners can turn a light on and off in their browser, observe the difference between an input and an output, and follow a short visual walkthrough. It is a conceptual demonstration and does not require hardware or simulate an electrical circuit.\nLearners can then try two rules for the same button or practice checking an AI answer against a source."
   },
   {
     "objectID": "portfolio/crea-circuitos-youtube/index.html#how-i-built-it",

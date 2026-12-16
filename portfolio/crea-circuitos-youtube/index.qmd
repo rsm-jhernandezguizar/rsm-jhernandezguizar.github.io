@@ -6,11 +6,13 @@ date: 2026-11-24
 author: Juan Hernández Guizar
 ---
 
+When I was learning electronics, I found few resources in Spanish. I started Crea Circuitos to give other beginners the lessons I wish I’d had.
+
 **[Visit Crea Circuitos](https://creacircuitos.com/)** · [Watch the YouTube introduction](https://www.youtube.com/watch?v=eatEHFuQ7H8)
 
 ## How it works
 
-I started Crea Circuitos on YouTube and expanded it into a learning site for Spanish-speaking beginners. Each resource sets out the prerequisites, shows what to expect, and gives learners something they can try on their own.
+Crea Circuitos began as a YouTube channel and grew into a learning site for Spanish-speaking beginners. Each resource sets out the prerequisites, shows what to expect, and gives learners something they can try on their own.
 
 The [virtual LED lab](https://creacircuitos.com/guias/tu-primer-led/) is a starting point: learners can turn a light on and off in their browser, observe the difference between an input and an output, and follow a short visual walkthrough. It is a conceptual demonstration and does not require hardware or simulate an electrical circuit.
 
