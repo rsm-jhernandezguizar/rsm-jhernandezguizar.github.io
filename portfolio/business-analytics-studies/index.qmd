@@ -8,9 +8,7 @@ author: Juan Hernández Guizar
 
 ## Overview
 
-A collection of case studies from advanced business analytics coursework, demonstrating proficiency in statistical modeling, experimental design, and quantitative analysis across diverse business contexts.
-
-These projects showcase various analytical techniques applied to real-world business problems, from fundraising optimization to consumer preference modeling.
+I completed these four studies in **MGTA 495, Marketing Analytics**, at UC San Diego in spring 2025. They explore how matching grants affect donations, how to model counts, how people weigh subscription features and how to classify observations.
 
 ## Case Studies
 

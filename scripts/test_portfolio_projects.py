@@ -36,3 +36,49 @@ class PortfolioProjectsTest(unittest.TestCase):
                 self.assertIn('id="how-i-built-it"', page)
                 self.assertIn("Why I built it this way", page)
                 self.assertIn("I used AI assistance", page)
+
+    def test_public_project_links_and_search(self):
+        search = json.loads((DOCS / "search.json").read_text(encoding="utf-8"))
+        self.assertFalse(any("File_Conversion" in entry["href"] for entry in search))
+        self.assertTrue(any("Karlan" in entry["text"] for entry in search))
+        for project, link in (
+            ("dungeons-dragons-nlp", "https://www.youtube.com/watch?v=Sip9krNIcF4"),
+            ("spotify-group-project", "https://rsm-jhernandezguizar.github.io/MGTA-452-Final-Project/findings.html"),
+        ):
+            route = f"portfolio/{project}/index.html"
+            page = (DOCS / route).read_text(encoding="utf-8")
+            self.assertIn(f'href="{link}"', page)
+            self.assertIn('id="my-contribution"', page)
+            self.assertTrue(any(entry["href"] == route for entry in search))
+
+    def test_spotify_archive_links(self):
+        page = (DOCS / "portfolio/spotify-group-project/index.html").read_text(encoding="utf-8")
+        project = "rsm-jhernandezguizar.github.io/MGTA-452-Final-Project"
+        for path in ("spotify-top-50.html", "Predictive_Model%20(1).html", "project-data.html",
+                     "findings.html", "team.html"):
+            self.assertIn(f'href="https://{project}/{path}"', page)
+        self.assertNotIn("rsm-aburda.github.io", page)
+
+    def test_current_resume_contact(self):
+        source = ROOT / "resume_files"
+        data = json.loads((source / "resume-content.json").read_text(encoding="utf-8"))
+        self.assertNotIn("phone", data)
+        for route in ("index.html", "Resume.html"):
+            page = (DOCS / route).read_text(encoding="utf-8")
+            self.assertIn(f'mailto:{data["email"]}', page)
+            self.assertNotIn("blinq.me", page)
+            self.assertIn(f'href="{data["linkedin"]}"', page)
+        self.assertEqual(data["linkedin_label"], "LinkedIn")
+        self.assertFalse((source / "juan_hernandez_resume.pdf").exists())
+        pdf = "Juan_Hernandez_Guizar_Resume.pdf"
+        self.assertEqual((source / pdf).read_bytes(), (DOCS / "resume_files" / pdf).read_bytes())
+
+    def test_project_evidence_and_retired_resume(self):
+        for path, destination in (
+            ("portfolio/dungeons-dragons-nlp/index.html", "https://rsm-jhernandezguizar.github.io/MGTA415_Unstructured_Fellowship/#architecture-overview"),
+            ("portfolio/spotify-group-project/index.html", "https://rsm-jhernandezguizar.github.io/MGTA-452-Final-Project/spotify-top-50.html"),
+        ):
+            with self.subTest(path=path):
+                self.assertIn(f'href="{destination}"', (DOCS / path).read_text(encoding="utf-8"))
+        for root in (ROOT, DOCS):
+            self.assertFalse((root / "resume_files/251229_JHG_Resume.pdf").exists())

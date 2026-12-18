@@ -1,9 +1,8 @@
-"""Rebuild the one-page PDF résumé from its editable, reviewed content."""
+"""Build a draft PDF for review without replacing the author-supplied download."""
 
 import argparse
 import json
 import re
-import shutil
 from html import escape
 from pathlib import Path
 
@@ -29,12 +28,12 @@ WIDTH, HEIGHT = 612, 792
 MARGIN = 36
 CONTENT_WIDTH = WIDTH - 2 * MARGIN
 BODY = ParagraphStyle(
-    "Body", fontName="ResumeSerif", fontSize=11, leading=12.25,
+    "Body", fontName="ResumeSerif", fontSize=11, leading=13.5,
     spaceBefore=0, spaceAfter=0,
 )
 RIGHT = ParagraphStyle("Right", parent=BODY, alignment=TA_RIGHT)
 BULLET = ParagraphStyle(
-    "Bullet", parent=BODY, leftIndent=18, firstLineIndent=0, bulletIndent=0,
+    "Bullet", parent=BODY, leading=13, leftIndent=18, firstLineIndent=0, bulletIndent=0,
     bulletFontName="ResumeSerif", bulletFontSize=11,
 )
 HEADING = ParagraphStyle("Heading", parent=BODY, fontName="ResumeSerif-Bold")
@@ -90,18 +89,16 @@ def para(text, style=BODY):
     return Paragraph(text, style, bulletText="\u2022" if style is BULLET else None)
 
 
-def row(left, right, *, right_width=97, left_style=BODY, right_url=None):
-    right_text = escape(right)
-    if right_url:
-        right_text = f'<link href="{escape(right_url, quote=True)}">{right_text}</link>'
+def row(left, right, *, right_width=97, left_style=BODY):
+    right_cell = right if isinstance(right, Paragraph) else para(escape(right), RIGHT)
     if left_style is BULLET:
         table = Table(
-            [[para("\u2022"), para(left), para(right_text, RIGHT)]],
+            [[para("\u2022"), para(left), right_cell]],
             colWidths=[18, CONTENT_WIDTH - right_width - 18, right_width],
         )
     else:
         table = Table(
-            [[para(left, left_style), para(right_text, RIGHT)]],
+            [[para(left, left_style), right_cell]],
             colWidths=[CONTENT_WIDTH - right_width, right_width],
         )
     table.setStyle(TABLE_STYLE)
@@ -120,22 +117,22 @@ def section(title):
     ]
 
 
+def header_link(label, url):
+    return f'<link href="{escape(url, quote=True)}" color="#155777"><u>{escape(label)}</u></link>'
+
+
 def make_story(data):
-    story = [row(
-        escape(data["name"]),
-        data["linkedin_label"],
-        right_width=260,
-        left_style=TITLE,
-        right_url=data["linkedin"],
-    )]
-    # Keep the original compact header while preserving working contact links.
+    links = " &nbsp;·&nbsp; ".join([
+        header_link(data["portfolio_label"], data["portfolio"]),
+        header_link(data["linkedin_label"], data["linkedin"]),
+    ])
+    story = [row(escape(data["name"]), para(links, RIGHT), right_width=150, left_style=TITLE)]
     story.append(HRFlowable(width="100%", thickness=0.5, color=colors.black))
     contacts = Table([[
         para(escape(data["location"])),
-        para(escape(data["phone"])),
         para(f'<link href="mailto:{escape(data["email"], quote=True)}">'
              f'{escape(data["email"])}</link>', RIGHT),
-    ]], colWidths=[235, 100, CONTENT_WIDTH - 335])
+    ]], colWidths=[CONTENT_WIDTH - 170, 170])
     contacts.setStyle(TABLE_STYLE)
     story.append(contacts)
     story.extend(section("EXPERIENCE"))
@@ -157,7 +154,10 @@ def make_story(data):
             f'{escape(job["company"])}, {escape(job["location"])}',
             compact_dates(job["dates"]),
         )
-        story.append(KeepTogether([heading, *bullets(job["bullets"])]))
+        entry = [heading]
+        if job.get("earlier_role"):
+            entry.append(para(escape(compact_dates(job["earlier_role"]))))
+        story.append(KeepTogether([*entry, *bullets(job["bullets"])]))
     story.extend(section("SPECIALIZED SKILLS &amp; AWARDS"))
     story.extend(bullets(data["skills"]))
     story.extend(section("PROFESSIONAL AFFILIATIONS"))
@@ -179,6 +179,9 @@ def make_story(data):
 
 
 def build(output, font_dir=None):
+    downloads = (ROOT / "resume_files" / NAME, ROOT / "docs/resume_files" / NAME)
+    if output.resolve() in {path.resolve() for path in downloads}:
+        raise ValueError("Choose a draft output path outside the approved résumé downloads.")
     register_fonts(font_dir)
     data = json.loads((ROOT / "resume_files/resume-content.json").read_text())
     output.parent.mkdir(parents=True, exist_ok=True)
@@ -186,15 +189,26 @@ def build(output, font_dir=None):
         # SimpleDocTemplate's frame adds 6 pt of padding inside these margins.
         str(output), pagesize=(WIDTH, HEIGHT), leftMargin=MARGIN - 6,
         rightMargin=MARGIN - 6, topMargin=29, bottomMargin=24,
-        title="Juan Hernandez Guizar - Resume",
-        author="Juan Hernandez Guizar", subject="Professional resume",
+        title="Juan Hernández Guizar - Resume",
+        author="Juan Hernández Guizar", subject="Professional resume",
         pageCompression=1,
     )
+
     doc.build(make_story(data))
     reader = PdfReader(output)
     if len(reader.pages) != 1:
         raise ValueError(f"Expected one page, generated {len(reader.pages)}; review layout.")
     text = reader.pages[0].extract_text()
+    links = {
+        ref.get_object().get("/A", {}).get("/URI")
+        for ref in reader.pages[0].get("/Annots", [])
+    }
+    if data["portfolio_label"] not in text or data["portfolio"].split("://")[-1].rstrip("/") in text:
+        raise ValueError("Use only the linked Portfolio label in the résumé.")
+    if data["linkedin_label"] not in text or "linkedin.com/" in text.lower():
+        raise ValueError("Use a short, visible LinkedIn label in the header.")
+    if not {data["portfolio"], data["linkedin"], "mailto:" + data["email"]}.issubset(links):
+        raise ValueError("Check the résumé contact links.")
     company_dates = compact_dates(data["blue_origin"]["company_dates"])
     for expected in (data["blue_origin"]["role"], data["blue_origin"]["level"], company_dates):
         if expected not in text:
@@ -216,11 +230,6 @@ def build(output, font_dir=None):
     )
     if text.count("\u2022") != expected_bullets:
         raise ValueError("Missing or malformed bullet points; review PDF text extraction.")
-    # The dated PDFs remain unchanged archives. Only this stable URL is current.
-    for target in (ROOT / "resume_files" / NAME, ROOT / "docs/resume_files" / NAME):
-        target.parent.mkdir(parents=True, exist_ok=True)
-        if target.resolve() != output.resolve():
-            shutil.copy2(output, target)
     print(f"Generated and checked: {output} (1 page)")
 
 

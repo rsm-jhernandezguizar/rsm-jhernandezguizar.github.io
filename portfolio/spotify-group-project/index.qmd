@@ -1,35 +1,46 @@
 ---
-title: "Spotify Music Recommendation Analysis"
-description: "Machine learning models for personalized music recommendations"
+title: "Spotify Music Trends & Predictive Analytics"
+description: "A closer look at tempo, energy and danceability in a month of Spotify chart data."
 image: /images/spotify-project.jpg
 date: 2025-12-10
 author: Juan Hernández Guizar
 ---
 
-## Overview
+What do songs in Spotify’s Top 50 have in common? Our team compared the U.S. and Mexican charts. I tested whether features like tempo and energy could help identify songs on the U.S. chart.
 
-This collaborative project explores music recommendation systems using Spotify data, applying advanced machine learning techniques to understand user preferences and improve playlist personalization.
+I presented my findings to our team and class.
 
-### Project Highlights
+[Explore the team’s analysis](https://rsm-jhernandezguizar.github.io/MGTA-452-Final-Project/spotify-top-50.html)
 
-- **Collaborative Work**: Group project showcasing teamwork and technical communication
-- **Data-Driven Insights**: Analysis of user listening patterns and music features
-- **Machine Learning**: Implementation of recommendation algorithms
-- **Interactive Visualizations**: Dynamic charts and dashboards for exploring results
+## My contribution
 
-## View Full Project
+I wrote a Python script to collect chart data from Spotify’s API and set up GitHub Actions to save a daily snapshot. The team also gathered historical music data from Kaggle and economic indicators from FRED.
 
-The complete analysis, including interactive visualizations and detailed methodology, is available at:
+I compared how often songs and artists appeared on each country’s chart. For the U.S. analysis, I used daily data from October 29 to November 26, 2024.
 
-**[🎵 View Spotify Project Website](https://rsm-aburda.github.io/MGTA-452-Final-Project/index.html)**
+## What I tested
 
-### Key Technologies
+**The U.S. Top 50 entries came from Spotify.** We didn’t have matching data for songs outside the chart, so I built a comparison group in Python.
 
-- Python for data analysis and modeling
-- Machine learning libraries (scikit-learn, etc.)
-- Interactive visualization frameworks
-- Spotify API integration
+For each example, Python randomly picked values for seven audio features, including tempo, energy and danceability. For instance, it might pair a tempo of 110 beats per minute with low energy. The numbers in this group didn’t come from real songs.
 
----
+I first tried linear regression. I then used **logistic regression** for the [classification experiment](https://rsm-jhernandezguizar.github.io/MGTA-452-Final-Project/Predictive_Model%20(1).html) to see if the model could tell the real chart entries from the examples I created.
 
-*This project demonstrates collaborative analytics work and the application of machine learning to real-world recommendation systems.*
+## What the results mean
+
+I tested the model on 363 real chart entries and 363 examples generated in Python.
+
+| Group | Top 50 | Outside Top 50 |
+|:-------------------|---------------:|----------------------:|
+| Real chart entries | 361 | 2 |
+| Python examples | 13 | 350 |
+
+: How the model classified each group
+
+The model recognized 361 of the 363 real chart entries. It may have learned to spot the random combinations that Python created. **This test doesn’t tell us whether the model can predict a future hit.**
+
+The next step would be to make predictions for newly released songs and track which ones reach the Top 50.
+
+[Meet the team](https://rsm-jhernandezguizar.github.io/MGTA-452-Final-Project/team.html) · [Read about the data sources](https://rsm-jhernandezguizar.github.io/MGTA-452-Final-Project/project-data.html) · [Explore the team’s findings](https://rsm-jhernandezguizar.github.io/MGTA-452-Final-Project/findings.html)
+
+[View the project and its contributors on GitHub](https://github.com/rsm-jhernandezguizar/MGTA-452-Final-Project)

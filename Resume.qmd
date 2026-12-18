@@ -1,12 +1,19 @@
 ---
-title: ""
+title: "Juan Hernández Guizar"
+pagetitle: "Résumé"
 ---
 
-## Juan Hernández Guizar
-
-**Aerospace Systems Engineer | Digital Twins & MBSE**
-
-<i class="bi bi-envelope"></i> [jhernandezguizar@ucsd.edu](mailto:jhernandezguizar@ucsd.edu) | <i class="bi bi-linkedin"></i> [LinkedIn](https://www.linkedin.com/in/juancarloshernandez8b7/)
+```{=html}
+<div class="resume-heading" id="juan-hernández-guizar">
+  <p>Aerospace Systems Engineer · <span class="text-nowrap">Digital Twins &amp; MBSE</span></p>
+  <div class="resume-links">
+    <a href="mailto:juanhg.email@gmail.com">juanhg.email@gmail.com</a>
+    <a href="https://www.linkedin.com/in/juancarloshernandez8b7/">LinkedIn</a>
+    <a class="resume-pdf" href="resume_files/Juan_Hernandez_Guizar_Resume.pdf" download="Juan_Hernandez_Guizar_Resume.pdf"><i class="bi bi-download" aria-hidden="true"></i> Download PDF</a>
+  </div>
+  <span class="resume-print">rsm-jhernandezguizar.github.io</span>
+</div>
+```
 
 ---
 
@@ -43,11 +50,13 @@ Juan is an aerospace systems engineer and technical leader specializing in digit
 
 :::
 
+Engineering level — **Aerospace Systems Engineer IV (Senior)**
+
 Earlier roles: **Aerospace Systems Engineer III** (03/25 – 07/26); **Aerospace Systems Engineer II** (10/22 – 03/25).
 
-- **Digital transformation:** Lead digital ecosystem initiatives for cislunar mission programs.
-- **MBSE:** Develop and implement model-based systems engineering frameworks.
-- **Systems modeling:** Support [Blue Origin's aerobrake](https://x.com/davill/status/1991294431446856116?t=mScDfhmBt8OWp4pM5gRJBA&s=19) technology through system models.
+- **Cost savings:** Lead enterprise-wide Digital Ecosystem initiatives that deliver $750,000 to over $2 million in quarterly savings.
+- **MBSE:** Lead model-based systems engineering for Blue Origin’s aerobrake, using Cameo to connect system architecture, interfaces and safety analyses.
+- **Hiring:** Serve as a Bar Raiser and lead hiring teams through interview preparation and candidate debriefs.
 - **Cross-functional delivery:** Collaborate with teams developing advanced space exploration systems.
 - **Engineering analytics:** Apply data analysis to engineering workflows and decision-making.
 
@@ -63,11 +72,12 @@ Earlier roles: **Aerospace Systems Engineer III** (03/25 – 07/26); **Aerospace
 
 Earlier role: **Senior Systems Engineer** (05/21 – 02/22).
 
-- **Team leadership:** Managed **10 engineers** across multiple aerospace defense programs.
+- **Team leadership:** Grew the Systems Engineering team from **6 to 10 engineers**.
+- **Automation:** Spearheaded automated integrations between scheduling and project management tools to reduce status sync meetings by **75%**.
+- **Program scope:** Supported three aerospace programs with budgets of $30 million, $40 million and $10 million.
 - **Requirements and verification:** Oversaw systems requirements development, verification, and validation.
-- **Program coordination:** Worked with program management and customers to support delivery commitments.
-- **Process improvement:** Improved engineering workflows to support team efficiency and product quality.
 - **Technical oversight:** Led technical reviews and risk-mitigation activities.
+- **Program coordination:** Worked with program management and customers to support delivery commitments.
 
 ### **[Rockwell Collins](https://www.rtx.com/collinsaerospace/)** | 05/18 – 05/21
 
@@ -79,8 +89,8 @@ Earlier role: **Senior Systems Engineer** (05/21 – 02/22).
 
 :::
 
-- **Agile delivery:** Served as Scrum Master for development teams on commercial aviation platforms.
-- **Avionics verification:** Served as test lead for **[Embraer](https://www.embraer.com/)** and **[Airbus](https://www.airbus.com/en)** integration programs.
+- **Agile delivery:** Served as Scrum Master for avionics development teams.
+- **Avionics verification:** Served as test lead for **[Embraer](https://www.embraer.com/) C-390** and **[Airbus](https://www.airbus.com/en) C-295** integration programs.
 - **Test development:** Developed test procedures and requirements for flight control systems.
 - **Systems integration:** Conducted integration testing and troubleshooting.
 - **International collaboration:** Worked with teams across multiple time zones.
@@ -111,13 +121,4 @@ Earlier role: **Senior Systems Engineer** (05/21 – 02/22).
 
 ---
 
-<div style="text-align: center; margin-top: 2rem; padding: 1.5rem; background-color: #f8f9fa; border-radius: 8px;">
-  <p style="margin-bottom: 0.75rem; font-weight: 500;">For a downloadable version:</p>
-  <a href="resume_files/Juan_Hernandez_Guizar_Resume.pdf" download="Juan_Hernandez_Guizar_Resume.pdf" class="btn btn-primary" style="padding: 0.5rem 1.5rem; text-decoration: none; display: inline-block;">
-    <i class="bi bi-download"></i> Download PDF Resume
-  </a>
-</div>
-
----
-
-_Last updated: November 15, 2026_
+_Last updated: December 14, 2026_

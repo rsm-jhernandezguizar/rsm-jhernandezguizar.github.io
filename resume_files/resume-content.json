@@ -1,11 +1,10 @@
 {
-  "name": "JUAN HERNANDEZ GUIZAR",
+  "name": "JUAN HERNÁNDEZ GUIZAR",
   "location": "Los Ángeles, CA",
-  "phone": "(323) 523-1042",
-  "email": "jhernandezguizar@rady.ucsd.edu",
-  "linkedin": "https://www.linkedin.com/in/juancarloshernandez8b7",
-  "linkedin_label": "www.linkedin.com/in/juancarloshernandez8b7",
-  "updated": "2026-11-15",
+  "email": "juanhg.email@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/juancarloshernandez8b7/",
+  "linkedin_label": "LinkedIn",
+  "updated": "2026-12-14",
   "blue_origin": {
     "company": "Blue Origin",
     "location": "El Segundo, CA",
@@ -16,10 +15,10 @@
     "level_start": "07/2026",
     "earlier_roles": "Earlier roles: Aerospace Systems Engineer III (03/2025 - 07/2026); Aerospace Systems Engineer II (10/2022 - 03/2025).",
     "bullets": [
-      "Spearhead enterprise-level Digital Ecosystem (DE) initiatives resulting in cost savings from $750k to $2M+ per quarter.",
-      "Lead MBSE on <link href=\"https://x.com/davill/status/1991294431446856116?t=mScDfhmBt8OWp4pM5gRJBA&amp;s=19\" color=\"#35677a\"><u>Blue Origin's aerobrake</u></link>, developing and presenting artifacts such as the FHA, FTA, STPA, CONOPS, system architecture, ICD, and BOM / MEL in Dassault Systèmes Cameo.",
-      "Drive use-case-specific Artificial Intelligence (AI) solutions for the Advanced Concepts &amp; Enterprise Engineering team.",
-      "Lead interview pre-briefs and debriefs and participate as a Bar Raiser to assess whether candidates raise the bar for Blue Origin."
+      "Lead enterprise-wide Digital Ecosystem initiatives that deliver $750,000 to over $2 million in quarterly savings.",
+      "Lead MBSE for Blue Origin’s aerobrake, modeling system architecture, interfaces and safety analyses in Cameo.",
+      "Develop AI applications for the Advanced Concepts &amp; Enterprise Engineering team.",
+      "Serve as a Bar Raiser and lead hiring teams through interview preparation and candidate debriefs."
     ]
   },
   "experience": [
@@ -27,21 +26,14 @@
       "role": "Systems Engineering Manager",
       "company": "Mercury Systems",
       "location": "Torrance, CA",
-      "dates": "02/2022 - 10/2022",
+      "dates": "05/2021 - 10/2022",
       "bullets": [
-        "Led a team of 10 direct reports supporting systems engineering scope in the Aviation Mission Common Server ($30M), JARVIS ($40M), and L-3 Helmet Mounted / Degraded Visual Environment ($10M) programs.",
-        "Spearheaded automated integrations between scheduling and project management tools to reduce status sync meetings by 75%.",
-        "Expanded the Systems Engineering team from 6 full-time engineers to 12 (100% growth) to align with business needs."
-      ]
-    },
-    {
-      "role": "Senior Systems Engineer",
-      "company": "Mercury Systems",
-      "location": "Torrance, CA",
-      "dates": "05/2021 - 02/2022",
-      "bullets": [
-        "Test lead, Scrum Master, and lead systems engineer on mission computer, power conversion, and data transfer programs."
-      ]
+        "Hired six engineers in about six months and led a team of 10.",
+        "Automated updates between scheduling and project management tools, reducing time spent in meetings by an estimated 75%.",
+        "Supported systems engineering for the Aviation Mission Common Server ($30M), JARVIS ($40M), and L-3 Helmet Mounted / Degraded Visual Environment ($10M) programs.",
+        "Oversaw requirements development, verification and validation. Led technical reviews and coordinated delivery with program managers and customers."
+      ],
+      "earlier_role": "Earlier role: Senior Systems Engineer (05/2021 - 02/2022)."
     },
     {
       "role": "Systems Engineer",
@@ -49,7 +41,8 @@
       "location": "Cedar Rapids, IA",
       "dates": "05/2018 - 05/2021",
       "bullets": [
-        "Test lead, Scrum Master, Cost Account Manager, and systems engineer for <link href=\"https://www.embraer.com/\" color=\"#35677a\"><u>Embraer C-390</u></link> and <link href=\"https://www.airbus.com/en\" color=\"#35677a\"><u>Airbus C-295</u></link> platforms."
+        "Test lead, Scrum Master, Cost Account Manager, and systems engineer for <link href=\"https://www.embraer.com/\" color=\"#35677a\"><u>Embraer C-390</u></link> and <link href=\"https://www.airbus.com/en\" color=\"#35677a\"><u>Airbus C-295</u></link> platforms.",
+        "Developed flight control requirements and test procedures. Worked with international teams to troubleshoot integration issues."
       ]
     },
     {
@@ -108,5 +101,7 @@
         "Chapter Outreach Chair &amp; Treasurer: The Society of Hispanic Professional Engineers (SHPE)"
       ]
     }
-  ]
+  ],
+  "portfolio_label": "Portfolio",
+  "portfolio": "https://rsm-jhernandezguizar.github.io/"
 }
