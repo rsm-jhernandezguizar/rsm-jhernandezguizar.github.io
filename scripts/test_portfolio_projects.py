@@ -74,11 +74,17 @@ class PortfolioProjectsTest(unittest.TestCase):
         self.assertEqual((source / pdf).read_bytes(), (DOCS / "resume_files" / pdf).read_bytes())
 
     def test_project_evidence_and_retired_resume(self):
-        for path, destination in (
-            ("portfolio/dungeons-dragons-nlp/index.html", "https://rsm-jhernandezguizar.github.io/MGTA415_Unstructured_Fellowship/#architecture-overview"),
-            ("portfolio/spotify-group-project/index.html", "https://rsm-jhernandezguizar.github.io/MGTA-452-Final-Project/spotify-top-50.html"),
+        dnd = (DOCS / "portfolio/dungeons-dragons-nlp/index.html").read_text(encoding="utf-8")
+        project = "https://juanhernandezguizar.com/MGTA415_Unstructured_Fellowship/"
+        for path in (
+            "#architecture-overview", "", "images/250805_Architecture.png", "Final.html",
+            "Final.html#chatbot-evaluation-criteria", "Final.html#chatbot-evaluation-graph",
+            "Roadmap.html",
         ):
             with self.subTest(path=path):
-                self.assertIn(f'href="{destination}"', (DOCS / path).read_text(encoding="utf-8"))
+                self.assertIn(f'href="{project}{path}"', dnd)
+        self.assertNotIn("https://rsm-jhernandezguizar.github.io/MGTA415_Unstructured_Fellowship/", dnd)
+        spotify = (DOCS / "portfolio/spotify-group-project/index.html").read_text(encoding="utf-8")
+        self.assertIn('href="https://rsm-jhernandezguizar.github.io/MGTA-452-Final-Project/spotify-top-50.html"', spotify)
         for root in (ROOT, DOCS):
             self.assertFalse((root / "resume_files/251229_JHG_Resume.pdf").exists())
