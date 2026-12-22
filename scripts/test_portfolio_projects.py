@@ -43,7 +43,7 @@ class PortfolioProjectsTest(unittest.TestCase):
         self.assertTrue(any("Karlan" in entry["text"] for entry in search))
         for project, link in (
             ("dungeons-dragons-nlp", "https://www.youtube.com/watch?v=Sip9krNIcF4"),
-            ("spotify-group-project", "https://rsm-jhernandezguizar.github.io/MGTA-452-Final-Project/findings.html"),
+            ("spotify-group-project", "https://juanhernandezguizar.com/MGTA-452-Final-Project/findings.html"),
         ):
             route = f"portfolio/{project}/index.html"
             page = (DOCS / route).read_text(encoding="utf-8")
@@ -53,10 +53,11 @@ class PortfolioProjectsTest(unittest.TestCase):
 
     def test_spotify_archive_links(self):
         page = (DOCS / "portfolio/spotify-group-project/index.html").read_text(encoding="utf-8")
-        project = "rsm-jhernandezguizar.github.io/MGTA-452-Final-Project"
+        project = "juanhernandezguizar.com/MGTA-452-Final-Project"
         for path in ("spotify-top-50.html", "Predictive_Model%20(1).html", "project-data.html",
                      "findings.html", "team.html"):
             self.assertIn(f'href="https://{project}/{path}"', page)
+        self.assertNotIn("https://rsm-jhernandezguizar.github.io/MGTA-452-Final-Project/", page)
         self.assertNotIn("rsm-aburda.github.io", page)
 
     def test_current_resume_contact(self):
@@ -85,6 +86,6 @@ class PortfolioProjectsTest(unittest.TestCase):
                 self.assertIn(f'href="{project}{path}"', dnd)
         self.assertNotIn("https://rsm-jhernandezguizar.github.io/MGTA415_Unstructured_Fellowship/", dnd)
         spotify = (DOCS / "portfolio/spotify-group-project/index.html").read_text(encoding="utf-8")
-        self.assertIn('href="https://rsm-jhernandezguizar.github.io/MGTA-452-Final-Project/spotify-top-50.html"', spotify)
+        self.assertIn('href="https://juanhernandezguizar.com/MGTA-452-Final-Project/spotify-top-50.html"', spotify)
         for root in (ROOT, DOCS):
             self.assertFalse((root / "resume_files/251229_JHG_Resume.pdf").exists())
