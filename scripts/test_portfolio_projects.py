@@ -51,6 +51,22 @@ class PortfolioProjectsTest(unittest.TestCase):
             self.assertIn('id="my-contribution"', page)
             self.assertTrue(any(entry["href"] == route for entry in search))
 
+    def test_legacy_project_fragments_are_preserved(self):
+        aliases = {
+            "dungeons-dragons-nlp": (
+                "overview", "academic-context", "project-highlights",
+                "explore-the-project", "key-technologies",
+            ),
+            "spotify-group-project": (
+                "overview", "project-highlights", "key-technologies", "view-full-project",
+            ),
+        }
+        for project, anchors in aliases.items():
+            page = (DOCS / f"portfolio/{project}/index.html").read_text(encoding="utf-8")
+            for anchor in anchors:
+                with self.subTest(project=project, anchor=anchor):
+                    self.assertEqual(page.count(f'id="{anchor}"'), 1)
+
     def test_spotify_archive_links(self):
         page = (DOCS / "portfolio/spotify-group-project/index.html").read_text(encoding="utf-8")
         project = "juanhernandezguizar.com/MGTA-452-Final-Project"
