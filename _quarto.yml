@@ -5,10 +5,12 @@ project:
     - portfolio/mision-15/index.html
   post-render:
     - python3 scripts/version_styles.py
+    - python3 scripts/normalize_sitemap.py
 
 website:
   title: "Juan Hernández Guizar"
   favicon: favicon.png
+  site-url: https://juanhernandezguizar.com/
   navbar:
     title: JHG
     left:
@@ -29,6 +31,7 @@ website:
 
 format:
   html:
+    canonical-url: true
     theme:
       - cosmo
       - brand
