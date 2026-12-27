@@ -1,0 +1,537 @@
+body {
+  margin: 0;
+  color-scheme: light dark;
+}
+#quarto-content {
+  container-type: inline-size;
+  display: block;
+  padding: 0;
+}
+#quarto-content main {
+  margin: 0;
+  padding: 0;
+}
+.j-site h2 {
+  border: 0;
+  padding: 0;
+}
+.j-site footer .j-actions {
+  margin: 0;
+}
+.j-site .j-about a {
+  color: var(--link);
+}
+.j-site .j-path h2 {
+  font-size: 24px;
+}
+.j-site .j-intro p a {
+  color: inherit;
+  text-decoration: none;
+}
+.j-site .j-intro p a:hover,
+.j-site .j-source:hover {
+  text-decoration: underline;
+}
+.j-site .j-tile small {
+  display: block;
+}
+.j-site .j-hero .j-eyebrow {
+  color: var(--pop);
+}
+.j-site .j-hero .j-source {
+  color: #adc4d6;
+}
+
+.j-site {
+  position: relative;
+  --pad: 6.2cqw;
+  font: 400 15px/1.5 var(--sans);
+  background: var(--page);
+  color: var(--ink);
+  text-align: left;
+  isolation: isolate;
+}
+.j-site * {
+  box-sizing: border-box;
+}
+.j-site [hidden] {
+  display: none !important;
+}
+.j-site :where(h1, h2, p, small, a, button, header, nav, footer) {
+  font-family: inherit;
+  color: inherit;
+  margin: 0;
+  letter-spacing: normal;
+}
+.j-site :where(header, .j-actions, .j-work) :where(a, button) {
+  text-decoration: none;
+  background: none;
+  border: none;
+  padding: 0;
+  font-size: inherit;
+  font-weight: 500;
+  line-height: 1.25;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-align: left;
+  border-radius: 0;
+}
+.j-site :is(a, button):focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 3px;
+}
+.j-hero {
+  isolation: isolate;
+  position: relative;
+  background: var(--navy);
+  color: #fff;
+  overflow: hidden;
+}
+.j-horizon {
+  position: absolute;
+  width: 112%;
+  max-width: none;
+  left: 23%;
+  top: 57%;
+  transform: translateY(-50%) rotate(-28deg);
+  mix-blend-mode: screen;
+  z-index: -3;
+  mask-image: linear-gradient(
+    to bottom,
+    transparent 3%,
+    black 27%,
+    black 72%,
+    transparent 96%
+  );
+}
+.j-mist {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background:
+    linear-gradient(
+      90deg,
+      #06111f 1%,
+      #06111ff0 30%,
+      #06111fc4 46%,
+      transparent 73%
+    ),
+    radial-gradient(ellipse at 72% 50%, #07578f26, transparent 58%);
+}
+.j-hero header {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: clamp(66px, 7.2cqw, 94px);
+  margin: 0 var(--pad);
+  border-bottom: 1px solid #ffffff29;
+}
+.j-site .j-mark {
+  position: relative;
+  font-size: 25px;
+  letter-spacing: -1.7px;
+  font-weight: 750;
+  gap: 0;
+  min-height: 44px;
+}
+.j-site :is(.j-mark, h1, footer h2) span {
+  color: var(--pop);
+}
+.j-site nav {
+  display: flex;
+  align-items: center;
+  gap: 3.1cqw;
+  font-size: clamp(14px, 1.24cqw, 17px);
+}
+.j-site nav :is(a, button) {
+  min-height: 40px;
+  color: #dfebf6;
+}
+.j-site nav :is(a, button):first-child,
+.j-site .j-hero :is(a, button):not(.j-main):hover {
+  color: var(--pop);
+}
+.j-site nav .j-connect,
+.j-site footer :is(a, button) {
+  border: 1px solid #ffffff80;
+  border-radius: 50px;
+  padding: 10px 18px;
+  color: #fff;
+}
+.j-site .j-menu {
+  display: none;
+}
+.j-intro {
+  padding: clamp(54px, 6.7cqw, 105px) var(--pad) clamp(68px, 7.7cqw, 130px);
+}
+.j-site .j-eyebrow,
+.j-site small,
+.j-source {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font:
+    500 clamp(11px, 1.04cqw, 14px)/1.45 "SFMono-Regular",
+    Consolas,
+    monospace;
+  letter-spacing: 0.095em;
+  text-transform: uppercase;
+}
+.j-eyebrow {
+  color: var(--pop);
+}
+.j-eyebrow b {
+  height: 1px;
+  width: 30px;
+  background: currentColor;
+}
+.j-site h1 {
+  font-size: 6.55cqw;
+  line-height: 0.99;
+  font-weight: 600;
+  letter-spacing: -0.061em;
+  margin: 2.1cqw 0 2cqw;
+  color: white;
+}
+.j-site .j-intro p {
+  font-size: clamp(16px, 1.68cqw, 23px);
+  line-height: 1.5;
+  max-width: 43cqw;
+  color: #d0dce9;
+  text-wrap: pretty;
+}
+.j-intro strong {
+  font-weight: 600;
+  color: white;
+}
+.j-actions {
+  display: flex;
+  align-items: center;
+  gap: 2.6cqw;
+  margin-top: 3cqw;
+  font-size: clamp(14px, 1.28cqw, 17px);
+}
+.j-site .j-main {
+  background: var(--pop);
+  border-radius: 40px;
+  color: #041728;
+  font-weight: 600;
+  padding: 0 21px;
+  min-height: 46px;
+  gap: 16px;
+}
+.j-site .j-main:hover {
+  background: #cdf7ff;
+}
+.j-site .j-res {
+  min-height: 44px;
+}
+.j-site .j-source {
+  text-decoration: none;
+  position: absolute;
+  right: var(--pad);
+  bottom: 19px;
+  color: #adc4d6;
+  text-transform: none;
+  letter-spacing: 0.015em;
+  font-size: 11px;
+}
+.j-site section {
+  padding: 4.5cqw var(--pad) 5.3cqw;
+}
+.j-bar,
+.j-site footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.j-site h2 {
+  font-size: clamp(27px, 3.3cqw, 50px);
+  line-height: 1.12;
+  letter-spacing: -0.045em;
+  font-weight: 600;
+}
+.j-site .j-bar :is(a, button) {
+  color: var(--link);
+  min-height: 44px;
+  font-size: clamp(14px, 1.3cqw, 18px);
+  font-weight: 500;
+}
+.j-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2cqw;
+  margin-top: 2.4cqw;
+}
+.j-site .j-tile {
+  display: block;
+  color: var(--ink);
+  text-align: left;
+  align-content: start;
+}
+.j-image {
+  overflow: hidden;
+  display: block;
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1.62;
+  border-radius: 12px;
+  background: #13202b;
+}
+.j-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.j-plane img {
+  position: absolute;
+  width: 206%;
+  height: auto;
+  max-width: none;
+  left: -52.3%;
+  top: -75.5%;
+}
+.j-lab {
+  background: #93bdee;
+  display: grid;
+  place-items: center;
+}
+.j-lab img {
+  width: 88%;
+  height: auto;
+  border-radius: 5px;
+  box-shadow: 0 6px 18px #1b416338;
+}
+.j-ai img {
+  width: 84%;
+  margin: 0 auto;
+  object-fit: contain;
+}
+.j-site small {
+  font-size: clamp(11px, 1.02cqw, 15px);
+  letter-spacing: 0.04em;
+  color: var(--mut);
+}
+.j-tile small {
+  margin: 1.65cqw 0 0.55cqw;
+}
+.j-title {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  font-size: clamp(19px, 2.12cqw, 32px);
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  gap: 4px;
+}
+.j-desc,
+.j-site .j-about p,
+.j-site .j-copy p {
+  display: block;
+  color: var(--mut);
+  font-weight: 400;
+  font-size: clamp(14px, 1.4cqw, 19px);
+  line-height: 1.55;
+  margin-top: 8px;
+}
+.j-about {
+  display: grid;
+  grid-template-columns: 1.28fr 1fr;
+  gap: 7cqw;
+  background: var(--paper);
+}
+.j-photo {
+  width: 92px;
+  height: 92px;
+  clip-path: circle(46%);
+  object-fit: cover;
+  margin-bottom: 12px;
+}
+.j-site .j-path .j-programs {
+  font-size: .95rem;
+  margin-block: .5rem;
+}
+.j-site .j-programs summary {
+  color: var(--link);
+  cursor: pointer;
+  width: fit-content;
+  padding-block: .35rem;
+}
+.j-site .j-programs summary:hover {
+  text-decoration: underline;
+}
+.j-path div {
+  padding: 17px 0;
+  border-bottom: 1px solid var(--edge);
+}
+.j-path .dates {
+  color: var(--mut);
+  float: right;
+  font-size: clamp(12px, 1.1cqw, 16px);
+}
+.j-path b {
+  font-size: clamp(16px, 1.6cqw, 23px);
+  letter-spacing: -0.02em;
+}
+.j-site .j-path p {
+  margin-top: 2px;
+}
+.j-site footer {
+  background: #071525;
+  color: #fff;
+  padding: 4.2cqw var(--pad);
+}
+/* About sits beside Experience until the homepage stacks on small screens. */
+@container (width > 700px) {
+  .j-site nav .about-shortcut {
+    display: none;
+  }
+}
+@container (max-width:700px) {
+  .j-site {
+    --pad: 6cqw;
+  }
+  .j-site .j-menu:not([hidden]) {
+    display: flex;
+    width: 44px;
+    height: 44px;
+    margin-right: -10px;
+  }
+  .j-site .j-menu i {
+    font-size: 26px;
+  }
+  .j-site nav {
+    display: grid;
+    position: absolute;
+    top: 100%;
+    width: 100%;
+    padding: 10px 18px;
+    background: #0d2036;
+    border-radius: 0 0 12px 12px;
+    gap: 0;
+  }
+  .j-site .j-menu:not([hidden]) + nav:not(.j-open) {
+    display: none;
+  }
+  .j-site .j-menu[hidden] + nav {
+    position: static;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .j-hero header:has(.j-menu[hidden]) {
+    height: auto;
+    flex-wrap: wrap;
+  }
+  .j-site nav :is(a, button),
+  .j-site nav .j-connect {
+    border: 0;
+    justify-content: space-between;
+    padding: 0;
+    min-height: 45px;
+  }
+  .j-site .j-intro {
+    padding: 45px var(--pad) clamp(148px, 44cqw, 210px);
+  }
+  .j-site .j-eyebrow {
+    font-size: 11px;
+    letter-spacing: 0.055em;
+    gap: 8px;
+  }
+  .j-eyebrow b {
+    width: 20px;
+  }
+  .j-site h1 {
+    font-size: 10.15cqw;
+    margin: 19px 0 18px;
+    line-height: 1.04;
+  }
+  .j-site .j-intro p {
+    max-width: 420px;
+    font-size: 16px;
+    line-height: 1.47;
+  }
+  .j-actions {
+    gap: 5cqw;
+    font-size: 14px;
+    margin-top: 23px;
+  }
+  .j-site .j-main {
+    padding: 0 15px;
+    gap: 8px;
+  }
+  .j-horizon {
+    top: auto;
+    bottom: clamp(80px, 23cqw, 115px);
+    left: -12%;
+    width: 154%;
+    transform: translateY(50%) rotate(-14deg);
+  }
+  .j-mist {
+    background: linear-gradient(
+      #06111f 12%,
+      #06111ff0 52%,
+      #06111fbd 68%,
+      transparent 81%,
+      transparent 91%,
+      #06111f 100%
+    );
+  }
+  .j-site .j-source {
+    bottom: 11px;
+    font-size: 11px;
+  }
+  .j-site section {
+    padding: 34px var(--pad) 42px;
+  }
+  .j-grid,
+  .j-about {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .j-grid {
+    margin-top: 19px;
+  }
+  .j-tile small {
+    margin: 16px 0 6px;
+  }
+  .j-title {
+    font-size: 23px;
+  }
+  .j-site .j-about p,
+  .j-desc {
+    font-size: 16px;
+  }
+  .j-site footer {
+    padding: 32px var(--pad);
+    flex-wrap: wrap;
+  }
+}
+@container (max-width:360px) {
+  .j-site .j-main {
+    padding: 0 12px;
+  }
+  .j-site .j-actions {
+    gap: 12px;
+    font-size: 13px;
+  }
+  .j-site h2 {
+    font-size: 23px;
+  }
+  .j-site .j-bar :is(a, button) {
+    font-size: 13px;
+    gap: 3px;
+  }
+}
+
+#title-block-header:empty {
+  display: none;
+}
