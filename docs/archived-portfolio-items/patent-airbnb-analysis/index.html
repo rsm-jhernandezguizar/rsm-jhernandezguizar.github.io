@@ -138,8 +138,21 @@ window.Quarto = {
 };
 </script>
 
-<link rel="stylesheet" href="../../styles.08eeb86eb3e8.css">
+<link rel="stylesheet" href="../../styles.45d5052cbd31.css">
 <link rel="canonical" href="https://juanhernandezguizar.com/archived-portfolio-items/patent-airbnb-analysis/">
+
+<meta property="og:title" content="Patent Success &amp; Airbnb Demand Analysis">
+<meta name="twitter:title" content="Patent Success &amp; Airbnb Demand Analysis">
+<meta property="og:description" content="Poisson and negative binomial regression case studies">
+<meta name="twitter:description" content="Poisson and negative binomial regression case studies">
+<meta property="og:image" content="https://juanhernandezguizar.com/images/assignment2.jpg">
+<meta name="twitter:image" content="https://juanhernandezguizar.com/images/assignment2.jpg">
+<meta property="og:image:alt" content="Illustration of analytical charts and research">
+<meta name="twitter:image:alt" content="Illustration of analytical charts and research">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:url" content="https://juanhernandezguizar.com/archived-portfolio-items/patent-airbnb-analysis/">
+<meta name="twitter:url" content="https://juanhernandezguizar.com/archived-portfolio-items/patent-airbnb-analysis/">
 </head>
 
 <body class="nav-fixed">
@@ -482,7 +495,7 @@ P\!\bigl(Y_i = y_i \mid \lambda\bigr)=
     y_i\log\lambda-\lambda-\log y_i!
   \bigr)
 \]</span></p>
-<p>with respect to () and setting the derivative to zero gives</p>
+<p>with respect to <span class="math inline">\(\lambda\)</span> and setting the derivative to zero gives</p>
 <p><span class="math display">\[
 \frac{\partial \ell}{\partial \lambda}
   \;=\;
@@ -502,7 +515,7 @@ P\!\bigl(Y_i = y_i \mid \lambda\bigr)=
 <pre><code>Optimiser MLE  λ̂ = 3.6847</code></pre>
 </div>
 </div>
-<p>The second cell tackles the same task numerically. <code>scipy.optimize.minimize_scalar</code> is instructed to minimise the negative log-likelihood (equivalently maximise ()), searching over the interval ([10^{-4},10]). Because the optimiser treats () as a scalar, we wrap it in a one-element list when passing it to <code>loglik_poisson</code>. After a quick line search it returns an <strong>Optimiser MLE</strong> of 3.6847, matching the analytic result to four decimal places—strong confirmation that the calculus and the numerical optimisation tell the same story.</p>
+<p>The second cell tackles the same task numerically. <code>scipy.optimize.minimize_scalar</code> is instructed to minimise the negative log-likelihood (equivalently maximise <span class="math inline">\(\ell\)</span>), searching over the interval <span class="math inline">\([10^{-4},10]\)</span>. Because the optimiser treats <span class="math inline">\(\lambda\)</span> as a scalar, we wrap it in a one-element list when passing it to <code>loglik_poisson</code>. After a quick line search it returns an <strong>Optimiser MLE</strong> of 3.6847, matching the analytic result to four decimal places—strong confirmation that the calculus and the numerical optimisation tell the same story.</p>
 </section>
 <section id="estimation-of-poisson-regression-model" class="level3">
 <h3 class="anchored" data-anchor-id="estimation-of-poisson-regression-model">Estimation of Poisson Regression Model</h3>
@@ -511,7 +524,7 @@ P\!\bigl(Y_i = y_i \mid \lambda\bigr)=
 <pre><code>poisson_regression_likelihood &lt;- function(beta, Y, X){
    ...
 }</code></pre>
-<p>A covariate (sometimes called a feature or explanatory variable) is simply an observed attribute we believe helps explain the outcome. Here our covariates are age, age ² (to capture curvature), a set of region dummies, and a binary flag for Blueprinty customer status. By stacking these in a matrix <span class="math inline">\(X\)</span> and multiplying by a coefficient vector <span class="math inline">\(\boldsymbol\beta\)</span>, we let each firm have its own mean rate <span class="math inline">\(\lambda_i=\exp(X_i^{!\top}\boldsymbol\beta)\)</span>—the exponential ensures every <span class="math inline">\(\lambda_i\)</span> stays positive.</p>
+<p>A covariate (sometimes called a feature or explanatory variable) is simply an observed attribute we believe helps explain the outcome. Here our covariates are age, age ² (to capture curvature), a set of region dummies, and a binary flag for Blueprinty customer status. By stacking these in a matrix <span class="math inline">\(X\)</span> and multiplying by a coefficient vector <span class="math inline">\(\boldsymbol\beta\)</span>, we let each firm have its own mean rate <span class="math inline">\(\lambda_i=\exp(X_i^{\!\top}\boldsymbol\beta)\)</span>—the exponential ensures every <span class="math inline">\(\lambda_i\)</span> stays positive.</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 47%">
@@ -636,7 +649,7 @@ H(\hat{\boldsymbol\beta})
          {\partial\boldsymbol\beta\,\partial\boldsymbol\beta^{\!\top}}
   \Biggr\rvert_{\;\boldsymbol\beta=\hat{\boldsymbol\beta}},
 \]</span></p>
-<p>and its negative inverse is the large-sample covariance of the MLEs, so ((_j)=).</p>
+<p>and its negative inverse is the large-sample covariance of the MLEs, so <span class="math inline">\(\operatorname{SE}(\beta_j)=\sqrt{[H^{-1}]_{jj}}\)</span>.</p>
 <div id="c2b750a0" class="cell" data-execution_count="11">
 <div class="cell-output cell-output-display" data-execution_count="11">
 <div>
@@ -1488,4 +1501,10 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 
 
 
+<script>
+// Quarto's search button only has an icon, so screen readers need a name for it.
+window.addEventListener('load', () => {
+  document.querySelector('.aa-DetachedSearchButton')?.setAttribute('aria-label', 'Search');
+});
+</script>
 </body></html>

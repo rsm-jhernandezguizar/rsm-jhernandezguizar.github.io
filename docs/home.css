@@ -532,6 +532,16 @@ body {
   }
 }
 
+/* Quarto still adds its page footer here; its empty side columns stack on phones. */
+.nav-footer :is(.nav-footer-left, .nav-footer-right) {
+  min-height: 0;
+}
+@media (max-width: 700px) {
+  .nav-footer :is(.nav-footer-left, .nav-footer-right) {
+    display: none;
+  }
+}
+
 #title-block-header:empty {
   display: none;
 }

@@ -103,7 +103,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 }</script>
 
 
-<link rel="stylesheet" href="../../styles.08eeb86eb3e8.css">
+<link rel="stylesheet" href="../../styles.45d5052cbd31.css">
 </head>
 
 <body class="nav-fixed">
@@ -613,4 +613,10 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 
 
 
+<script>
+// Quarto's search button only has an icon, so screen readers need a name for it.
+window.addEventListener('load', () => {
+  document.querySelector('.aa-DetachedSearchButton')?.setAttribute('aria-label', 'Search');
+});
+</script>
 </body></html>

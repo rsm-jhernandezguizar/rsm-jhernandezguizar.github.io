@@ -191,6 +191,8 @@ main.content :is(a, a:visited), .sidebar nav[role=doc-toc] ul > li > a.active {
 main.content a:hover { text-decoration-thickness: 2px; }
 main.content :is(.quarto-title-meta, .description, .metadata, blockquote),
 #TOC, #TOC .nav-link { color: var(--mut); }
+main.content caption { color: var(--mut); }
+#title-block-header.quarto-title-block.default .quarto-title-meta-heading { opacity: 1; }
 #TOC .nav-link:is(.active, :hover) {
   color: var(--link) !important;
   border-left-color: var(--link) !important;
@@ -209,10 +211,12 @@ main.content .quarto-post {
   border-bottom: 1px solid var(--edge);
 }
 .quarto-post .thumbnail img { border-radius: 12px; }
+/* Quarto adds links without text for fields a project does not use. */
+.quarto-post a:empty { display: none; }
 main.content .quarto-post .listing-title a { color: var(--ink); }
 main.content .quarto-post .listing-title a:hover { color: var(--link); }
 main.content .quarto-post .listing-description a, main.content .quarto-post .metadata a { color: var(--mut); }
-body.nav-fixed .nav-footer, body.nav-fixed footer.footer {
+body .nav-footer, body footer.footer {
   color: #dfebf6;
   background: #071525;
   border: none;
@@ -220,17 +224,24 @@ body.nav-fixed .nav-footer, body.nav-fixed footer.footer {
 .nav-footer-center { color: inherit; }
 @media screen and (prefers-color-scheme: dark) {
   /* Keep Quarto syntax colors and plot labels on their light canvas. */
-  main.content div.sourceCode, main.content .cell-output pre, main.content pre.sourceCode {
+  main.content div.sourceCode, main.content pre {
     background: #f0f4f8;
     color: #101d31;
     color-scheme: light;
   }
   main.content .cell-output pre { padding: .8rem; }
-  main.content :is(code:not(.sourceCode), .callout-body) { color: inherit; }
+  main.content .callout-body { color: inherit; }
+  /* Quarto keeps light backgrounds here, so set the text color with them. */
+  main.content .callout-style-default .callout-title-container { color: #101d31; }
+  main.content :is(p, li, td) code:not(.sourceCode) { background: var(--paper); color: var(--ink); }
   main.content .cell-output img { background: white; }
   .quarto-listing .quarto-post .listing-description { color: var(--mut); }
-  .aa-DetachedOverlay, #quarto-search-results { color-scheme: light; }
+  .aa-DetachedOverlay, #quarto-search-results { color-scheme: light; color: var(--ink); }
 }
+/* Quarto's blue is too light behind the white text of the selected result. */
+:is(.aa-DetachedOverlay, #quarto-search-results) li.aa-Item[aria-selected=true] .search-item:is(*, .search-result-more),
+:is(.aa-DetachedOverlay, #quarto-search-results) li.aa-Item[aria-selected=true] .search-item :is(.search-result-section, .search-result-text, .search-result-title-container, .search-result-text-container) { background-color: #0959ae; }
+:is(.aa-DetachedOverlay, #quarto-search-results) li.aa-Item[aria-selected=true] .search-item mark.search-match { background-color: #0b67c4; }
 @media print {
   :root, body { color-scheme: light; }
   #quarto-header, #title-block-header::before { display: none; }
